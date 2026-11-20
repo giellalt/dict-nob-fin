@@ -25074,7 +25074,7 @@ For the full license text, see the link above.</lic>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">yhdistellä</t>
+            <t pos="V"> eyhdistellä</t>
          </tg>
       </mg>
    </e>
@@ -25098,4 +25098,373 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
+   <e>
+      <lg>
+         <l pos="V">inngå</l>
+      </lg>
+      <mg>
+         <tg>
+            <t pos="V">solmia</t>
+            <t pos="V">tehdä</t>
+            <xg>
+               <x>inngå en fredsavtale</x>
+               <xt>solmia rauhansopimus</xt>
+            </xg>
+            <xg>
+               <x>inngå ekteskap</x>
+               <xt>solma avioliitto, mennä naimisiin</xt>
+            </xg>
+            <xg>
+               <x>inngå en avtale</x>
+               <xt>tehdä sopimus</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg>
+            <t pos="V">sisältyä</t>
+            <t pos="V">kuulua</t>
+            <t pos="V">olla osana</t>
+            <xg>
+               <x>Frokost inngår i prisen.</x>
+               <xt>Aamiainen sisältyy hintaan.</xt>
+            </xg>
+            <xg>
+               <x>inngå i ei gruppe</x>
+               <xt>kuulua ryhmään</xt>
+            </xg>
+            <xg>
+               <x>Rapporten inngår som en del av undersøkelsen</x>
+               <xt>Raportti on osa tutkimusta</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">utgjøre</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">muodostaa</t>
+            <t pos="V">olla</t>
+            <xg>
+               <x>Kvinner utgjør flertallet av de ansatte.</x>
+               <xt>Naiset muodostavat työntekijöiden enemmistön.</xt>
+            </xg>
+            <xg>
+               <x>Disse øyene utgjør en egen kommune.</x>
+               <xt>Nämä saaret muodostavat oman kuntansa.</xt>
+            </xg>
+            <xg>
+               <x>Dette utgjør en viktig del av arbeidet.</x>
+               <xt>Tämä on tärkeä osa työtä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">olla määrältään</t>
+            <t pos="V">olla yhteensä</t>
+            <xg>
+               <x>Utgiftene utgjør 10 000 kroner.</x>
+               <xt>Menot ovat yhteensä 10 000 kruunua.</xt>
+            </xg>
+            <xg>
+               <x>Andelen utgjør 20 prosent.</x>
+               <xt>Osuus on 20 prosenttia.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">aiheuttaa</t>
+            <t pos="V">merkitä</t>
+            <t pos="V">muodostaa</t>
+            <xg>
+               <x>Stoffet utgjør en fare for helsen.</x>
+               <xt>Aine on vaaraksi terveydelle.</xt>
+            </xg>
+            <xg>
+               <x>Dette kan utgjøre et problem.</x>
+               <xt>Tämä voi aiheuttaa ongelman.</xt>
+            </xg>
+            <xg>
+               <x>Kostnadene utgjør et hinder for deltakelse.</x>
+               <xt>Kustannukset muodostavat esteen osallistumiselle.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">innføre</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">ottaa käyttöön</t>
+            <t pos="V">saattaa voimaan</t>
+            <xg>
+               <x>Skolen har innført en ny undervisningsmetode.</x>
+               <xt>Koulu on ottanut käyttöön uuden opetusmenetelmän.</xt>
+            </xg>
+            <xg>
+               <x>Myndighetene innførte nye regler.</x>
+               <xt>Viranomaiset saattoivat voimaan uusia sääntöjä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">tuoda maahan</t>
+            <t pos="V">tuoda</t>
+            <xg>
+               <x>Bedriften innfører varer fra utlandet.</x>
+               <xt>Yritys tuo tavaroita ulkomailta.</xt>
+            </xg>
+            <xg>
+               <x>Det er forbudt å innføre disse plantene.</x>
+               <xt>Näiden kasvien tuonti maahan on kielletty.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">merkitä</t>
+            <t pos="V">kirjata</t>
+            <xg>
+               <x>Resultatene ble innført i protokollen.</x>
+               <xt>Tulokset kirjattiin pöytäkirjaan.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">perehdyttää</t>
+            <t pos="V">johdattaa</t>
+            <xg>
+               <x>Læreren innførte elevene i grammatikkens grunnbegreper.</x>
+               <xt>Opettaja perehdytti oppilaat kieliopin peruskäsitteisiin.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">trykke</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">painaa</t>
+            <xg>
+               <x>Trykk på knappen.</x>
+               <xt>Paina nappia.</xt>
+            </xg>
+            <xg>
+               <x>Skoen trykker mot hælen.</x>
+               <xt>Kenkä painaa kantapäätä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">puristaa</t>
+            <t pos="V">painaa</t>
+            <xg>
+               <x>Han trykket hånden min.</x>
+               <xt>Hän puristi kättäni.</xt>
+            </xg>
+            <xg>
+               <x>Hun trykket barnet inntil seg.</x>
+               <xt>Hän painoi lapsen itseään vasten.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">painaa</t>
+            <t pos="V">julkaista</t>
+            <xg>
+               <x>Boka ble trykt i Finland.</x>
+               <xt>Kirja painettiin Suomessa.</xt>
+            </xg>
+            <xg>
+               <x>Avisa trykte et innlegg om saken.</x>
+               <xt>Lehti julkaisi asiaa käsittelevän kirjoituksen.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">painaa</t>
+            <t pos="V">ahdistaa</t>
+            <xg>
+               <x>Hva er det som trykker deg?</x>
+               <xt>Mikä sinua painaa?</xt>
+            </xg>
+            <xg>
+               <x>Bekymringene trykket henne.</x>
+               <xt>Huolet ahdistivat häntä.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">kutte</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">leikata</t>
+            <t pos="V">pilkkoa</t>
+            <t pos="V">katkaista</t>
+            <xg>
+               <x>Kutt grønnsakene i små biter.</x>
+               <xt>Pilko vihannekset pieniksi paloiksi.</xt>
+            </xg>
+            <xg>
+               <x>Han kuttet tauet med en kniv.</x>
+               <xt>Hän katkaisi köyden veitsellä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">leikata</t>
+            <t pos="V">vähentää</t>
+            <t pos="V">supistaa</t>
+            <xg>
+               <x>Kommunen må kutte utgiftene.</x>
+               <xt>Kunnan on vähennettävä menoja.</xt>
+            </xg>
+            <xg>
+               <x>Bedriften kutter i bemanningen.</x>
+               <xt>Yritys supistaa henkilöstöä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">katkaista</t>
+            <xg>
+               <x>De kuttet strømmen.</x>
+               <xt>He katkaisivat sähköt.</xt>
+            </xg>
+            <xg>
+               <x>Hun kuttet kontakten med ham.</x>
+               <xt>Hän katkaisi yhteydenpidon mieheen.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>kutte ut</re>
+            <t pos="V">lopettaa</t>
+            <t pos="V">jättää pois</t>
+            <xg>
+               <x>Han har kuttet ut røyking.</x>
+               <xt>Hän on lopettanut tupakoinnin.</xt>
+            </xg>
+            <xg>
+               <x>Du kan kutte ut det siste avsnittet.</x>
+               <xt>Voit jättää viimeisen kappaleen pois.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">burde</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>plikt, råd eller anbefaling</re>
+            <t pos="V">pitäisi</t>
+            <xg>
+               <x>Du burde be om unnskyldning.</x>
+               <xt>Sinun pitäisi pyytää anteeksi.</xt>
+            </xg>
+            <xg>
+               <x>Du burde gå til legen.</x>
+               <xt>Sinun pitäisi mennä lääkäriin.</xt>
+            </xg>
+            <xg>
+               <x>Vi burde ha dratt tidligere.</x>
+               <xt>Meidän olisi pitänyt lähteä aikaisemmin.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>noe som er sannsynlig eller forventet</re>
+            <t pos="V">pitäisi</t>
+            <xg>
+               <x>Hun burde være hjemme nå.</x>
+               <xt>Hänen pitäisi olla nyt kotona.</xt>
+            </xg>
+            <xg>
+               <x>Dette burde være nok.</x>
+               <xt>Tämän pitäisi riittää.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">oppgi</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gi opplysninger om, angi</re>
+            <t pos="V">ilmoittaa</t>
+            <t pos="V">antaa</t>
+            <t pos="V">mainita</t>
+            <xg>
+               <x>Oppgi navn og adresse.</x>
+               <xt>Ilmoita nimesi ja osoitteesi.</xt>
+            </xg>
+            <xg>
+               <x>Du må oppgi en grunn for fraværet.</x>
+               <xt>Sinun on annettava syy poissaoloon.</xt>
+            </xg>
+            <xg>
+               <x>Hun oppga sykdom som årsak.</x>
+               <xt>Hän mainitsi syyksi sairauden.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gi avkall på, gå fra</re>
+            <t pos="V">luopua</t>
+            <t pos="V">hylätä</t>
+            <xg>
+               <x>De måtte oppgi planen.</x>
+               <xt>Heidän oli luovuttava suunnitelmasta.</xt>
+            </xg>
+            <xg>
+               <x>Vi har ikke oppgitt håpet.</x>
+               <xt>Emme ole luopuneet toivosta.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gi opp kampen eller motstanden</re>
+            <t pos="V">luovuttaa</t>
+            <t pos="V">antautua</t>
+            <xg>
+               <x>Hun nektet å oppgi kampen.</x>
+               <xt>Hän kieltäytyi luovuttamasta.</xt>
+            </xg>
+            <xg>
+               <x>Soldatene oppga all motstand.</x>
+               <xt>Sotilaat luopuivat kaikesta vastarinnasta.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
 </r>
+
+
+ 
