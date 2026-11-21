@@ -22419,6 +22419,52 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
+   <e>
+      <lg>
+         <l pos="V">opprette</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t>asettaa pystyyn</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t>perustaa</t>
+            <xg>
+               <x>opprette et selskap</x>
+               <xt>perustaa yritys</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t>luoda</t>
+            <xg>
+               <x>opprette ei fil</x>
+               <xt>luoda tiedosto</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t>avata</t>
+            <xg>
+               <x>opprette en konto</x>
+               <xt>avata tili</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t>muodustaa</t>
+            <xg>
+               <x>opprette en forbindelse</x>
+               <xt>muodustaa yhteys</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
    <e src="spl">
       <lg>
          <l pos="V">gjenopprette</l>
@@ -25460,6 +25506,76 @@ For the full license text, see the link above.</lic>
             <xg>
                <x>Soldatene oppga all motstand.</x>
                <xt>Sotilaat luopuivat kaikesta vastarinnasta.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">engasjere</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ansette, knytte til seg for et oppdrag</re>
+            <t pos="V">palkata</t>
+            <t pos="V">kiinnittää</t>
+            <xg>
+               <x>Bedriften engasjerte en konsulent.</x>
+               <xt>Yritys palkkasi konsultin.</xt>
+            </xg>
+            <xg>
+               <x>Teatret engasjerte en ny skuespiller.</x>
+               <xt>Teatteri kiinnitti uuden näyttelijän.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>vekke interesse eller begeistring hos</re>
+            <t pos="V">kiinnostaa</t>
+            <t pos="V">innostaa</t>
+            <xg>
+               <x>Saken engasjerer mange.</x>
+               <xt>Asia kiinnostaa monia.</xt>
+            </xg>
+            <xg>
+               <x>Læreren klarte å engasjere elevene.</x>
+               <xt>Opettaja onnistui innostamaan oppilaita.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>trekke med, få til å delta</re>
+            <t pos="V">ottaa mukaan</t>
+            <t pos="V">saada osallistumaan</t>
+            <xg>
+               <x>Vi ønsker å engasjere foreldrene i skolens arbeid.</x>
+               <xt>Haluamme saada vanhemmat osallistumaan koulun toimintaan.</xt>
+            </xg>
+            <xg>
+               <x>Kommunen engasjerte innbyggerne i planleggingen.</x>
+               <xt>Kunta otti asukkaat mukaan suunnitteluun.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>engasjere seg: delta aktivt, gå inn for en sak</re>
+            <t pos="V">osallistua</t>
+            <t pos="V">paneutua</t>
+            <t pos="V">sitoutua</t>
+            <xg>
+               <x>Hun engasjerer seg i lokalpolitikken.</x>
+               <xt>Hän osallistuu aktiivisesti paikallispolitiikkaan.</xt>
+            </xg>
+            <xg>
+               <x>Han engasjerte seg sterkt i arbeidet med prosjektet.</x>
+               <xt>Hän paneutui innokkaasti projektityöhön.</xt>
+            </xg>
+            <xg>
+               <x>De har engasjert seg i arbeidet for miljøet.</x>
+               <xt>He ovat sitoutuneet ympäristötyöhön.</xt>
             </xg>
          </tg>
       </mg>
