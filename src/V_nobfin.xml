@@ -56,7 +56,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">varoitella</t>
             <xg>
-               <x>Hun pleide å advare oss mot svindlere.</x><!-- _oc -->
+               <x>Hun pleide å advare oss mot svindlere.</x>
                <xt>Hän varoitteli meitä huijareista.</xt>
             </xg>
          </tg>
@@ -70,7 +70,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">varoittaa</t>
             <xg>
-               <x>Politiet advarte oss mot svindlere.</x><!-- _oc -->
+               <x>Politiet advarte oss mot svindlere.</x>
                <xt>Poliisi varoitti meitä huijareista.</xt>
             </xg>
          </tg>
@@ -227,7 +227,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ilmiantaa</t>
             <xg>
-               <x>Han anga naboen til politiet.</x><!-- _oc -->
+               <x>Han anga naboen til politiet.</x>
                <xt>Hän ilmiantoi naapurinsa poliisille.</xt>
             </xg>
          </tg>
@@ -241,7 +241,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ilmiantaa</t>
             <xg>
-               <x>Hun anga tyven til politiet.</x><!-- _oc -->
+               <x>Hun anga tyven til politiet.</x>
                <xt>Hän ilmiantoi varkaan poliisille.</xt>
             </xg>
          </tg>
@@ -265,7 +265,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">hyökätä</t>
             <xg>
-               <x>Ulven angrep sauene.</x><!-- _oc -->
+               <x>Ulven angrep sauene.</x>
                <xt>Susi hyökkäsi lampaiden kimppuun.</xt>
             </xg>
          </tg>
@@ -283,7 +283,7 @@ For the full license text, see the link above.</lic>
                <xt>Et voi alentua tähän tasoon!</xt>
             </xg>
             <xg>
-               <x>Han senket seg til å spre rykter.</x><!-- _oc -->
+               <x>Han senket seg til å spre rykter.</x>
                <xt>Hän alentui levittämään juoruja.</xt>
             </xg>
          </tg>
@@ -297,11 +297,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">syyttää</t>
             <xg>
-               <x>Skatten på bil synker, skatten på alkohol og energi øker.</x>
-               <xt>Autovero alenee, alkoholin ja energian verotus kiristyy.</xt>
-            </xg>
-            <xg>
-               <x>Hun anklaget ham for tyveri.</x><!-- _oc -->
+               <x>Hun anklaget ham for tyveri.</x>
                <xt>Hän syytti miestä varkaudesta.</xt>
             </xg>
          </tg>
@@ -315,7 +311,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">saapua</t>
             <xg>
-               <x>De ankom Bergen sent på kvelden.</x><!-- _oc -->
+               <x>De ankom Bergen sent på kvelden.</x>
                <xt>He saapuivat Bergeniin myöhään illalla.</xt>
             </xg>
          </tg>
@@ -339,11 +335,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pyytää</t>
             <xg>
-               <x>Tjærekapitalismen undertrykte folk i Kainuu på 1800-tallet.</x>
-               <xt>Tervakapitalismi alisti 1800-luvun kainuulaisia.</xt>
-            </xg>
-            <xg>
-               <x>Jeg ba henne om hjelp.</x><!-- _oc -->
+               <x>Jeg ba henne om hjelp.</x>
                <xt>Pyysin häneltä apua.</xt>
             </xg>
          </tg>
@@ -449,7 +441,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vihjata</t>
             <xg>
-               <x>Hun antydet at det kunne bli endringer.</x><!-- _oc -->
+               <x>Hun antydet at det kunne bli endringer.</x>
                <xt>Hän vihjasi mahdollisista muutoksista.</xt>
             </xg>
          </tg>
@@ -463,7 +455,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vihjata</t>
             <xg>
-               <x>Han antydet at prisene kunne stige.</x><!-- _oc -->
+               <x>Han antydet at prisene kunne stige.</x>
                <xt>Hän vihjasi hintojen mahdollisesta noususta.</xt>
             </xg>
          </tg>
@@ -607,7 +599,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">päättää</t>
             <xg>
-               <x>Styret avgjorde saken i går.</x><!-- _oc -->
+               <x>Styret avgjorde saken i går.</x>
                <xt>Hallitus päätti asiasta eilen.</xt>
             </xg>
          </tg>
@@ -631,7 +623,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">luopua</t>
             <xg>
-               <x>Hun gikk av som styreleder.</x><!-- _oc -->
+               <x>Hun gikk av som styreleder.</x>
                <xt>Hän luopui hallituksen puheenjohtajan tehtävästä.</xt>
             </xg>
          </tg>
@@ -745,7 +737,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">poistaa</t>
             <xg>
-               <x>De avskrev beløpet fra regnskapet.</x><!-- _oc -->
+               <x>De avskrev beløpet fra regnskapet.</x>
                <xt>He poistivat summan kirjanpidosta.</xt>
             </xg>
          </tg>
@@ -809,7 +801,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">heijastua</t>
             <xg>
-               <x>Uroen avspeiler seg i prisene.</x><!-- _oc -->
+               <x>Uroen avspeiler seg i prisene.</x>
                <xt>Levottomuus heijastuu hintoihin.</xt>
             </xg>
          </tg>
@@ -833,7 +825,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kieltäytyä</t>
             <xg>
-               <x>Hun avsto fra å kommentere saken.</x><!-- _oc -->
+               <x>Hun avsto fra å kommentere saken.</x>
                <xt>Hän kieltäytyi kommentoimasta asiaa.</xt>
             </xg>
          </tg>
@@ -847,7 +839,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">luopua</t>
             <xg>
-               <x>Han avsto fra å kreve erstatning.</x><!-- _oc -->
+               <x>Han avsto fra å kreve erstatning.</x>
                <xt>Hän luopui korvausvaatimuksesta.</xt>
             </xg>
          </tg>
@@ -861,7 +853,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">luopua</t>
             <xg>
-               <x>De avsto fra å bruke forkjøpsretten.</x><!-- _oc -->
+               <x>De avsto fra å bruke forkjøpsretten.</x>
                <xt>He luopuivat etuosto-oikeudestaan.</xt>
             </xg>
          </tg>
@@ -885,7 +877,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sopia</t>
             <xg>
-               <x>Vi avtalte et møte.</x><!-- _oc -->
+               <x>Vi avtalte et møte.</x>
                <xt>Sovimme tapaamisesta.</xt>
             </xg>
          </tg>
@@ -929,7 +921,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">poiketa</t>
             <xg>
-               <x>Resultatet avviker fra prognosen.</x><!-- _oc -->
+               <x>Resultatet avviker fra prognosen.</x>
                <xt>Tulos poikkeaa ennusteesta.</xt>
             </xg>
          </tg>
@@ -1033,7 +1025,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">koputtaa</t>
             <xg>
-               <x>Noen banket på døra.</x><!-- _oc -->
+               <x>Noen banket på døra.</x>
                <xt>Joku koputti oveen.</xt>
             </xg>
          </tg>
@@ -1047,7 +1039,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pohjautua</t>
             <xg>
-               <x>Filmen er basert på en roman.</x><!-- _oc -->
+               <x>Filmen er basert på en roman.</x>
                <xt>Elokuva pohjautuu romaaniin.</xt>
             </xg>
          </tg>
@@ -1071,7 +1063,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pyytää</t>
             <xg>
-               <x>Jeg ba læreren om råd.</x><!-- _oc -->
+               <x>Jeg ba læreren om råd.</x>
                <xt>Pyysin opettajalta neuvoa.</xt>
             </xg>
          </tg>
@@ -1166,7 +1158,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sijaita</t>
             <xg>
-               <x>Hotellet befinner seg like ved stasjonen.</x><!-- _oc -->
+               <x>Hotellet befinner seg like ved stasjonen.</x>
                <xt>Hotelli sijaitsee aivan aseman vieressä.</xt>
             </xg>
          </tg>
@@ -1250,7 +1242,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">rajoittua</t>
             <xg>
-               <x>Utstillingen begrenser seg til første etasje.</x><!-- _oc -->
+               <x>Utstillingen begrenser seg til første etasje.</x>
                <xt>Näyttely rajoittuu ensimmäiseen kerrokseen.</xt>
             </xg>
          </tg>
@@ -1354,7 +1346,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kärsiä</t>
             <xg>
-               <x>Rapporten er beheftet med alvorlige feil.</x><!-- _oc -->
+               <x>Rapporten er beheftet med alvorlige feil.</x>
                <xt>Raportti kärsii vakavista virheistä.</xt>
             </xg>
          </tg>
@@ -1408,7 +1400,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valittaa</t>
             <xg>
-               <x>Kunden beklaget seg over støyen.</x><!-- _oc -->
+               <x>Kunden beklaget seg over støyen.</x>
                <xt>Asiakas valitti melusta.</xt>
             </xg>
          </tg>
@@ -1462,7 +1454,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">huolestua</t>
             <xg>
-               <x>Hun ble bekymret for sønnen sin.</x><!-- _oc -->
+               <x>Hun ble bekymret for sønnen sin.</x>
                <xt>Hän huolestui pojastaan.</xt>
             </xg>
          </tg>
@@ -1506,7 +1498,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">palkita</t>
             <xg>
-               <x>Hun ble belønnet for innsatsen sin.</x><!-- _oc -->
+               <x>Hun ble belønnet for innsatsen sin.</x>
                <xt>Hänet palkittiin työstään.</xt>
             </xg>
          </tg>
@@ -1530,7 +1522,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valtuuttaa</t>
             <xg>
-               <x>Styret ga henne fullmakt til å inngå avtalen.</x><!-- _oc -->
+               <x>Styret bemyndiget henne å inngå avtalen.</x>
                <xt>Hallitus valtuutti hänet tekemään sopimuksen.</xt>
             </xg>
          </tg>
@@ -1564,7 +1556,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">oikeuttaa</t>
             <xg>
-               <x>Billetten gir rett til én reise.</x><!-- _oc -->
+               <x>Billetten berettiger den reisende til én reise.</x>
                <xt>Lippu oikeuttaa yhteen matkaan.</xt>
             </xg>
          </tg>
@@ -1608,7 +1600,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">koskea</t>
             <xg>
-               <x>Ikke rør ledningen!</x><!-- _oc -->
+               <x>Ikke berør ledningen!</x>
                <xt>Älä koske johtoon!</xt>
             </xg>
          </tg>
@@ -1628,7 +1620,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">riistää</t>
             <xg>
-               <x>Krigen berøvet dem hjemmet.</x><!-- _oc -->
+               <x>Krigen berøvet dem hjemmet.</x>
                <xt>Sota riisti heiltä kodin.</xt>
             </xg>
          </tg>
@@ -1692,7 +1684,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kuvata</t>
             <xg>
-               <x>Hun beskrev situasjonen som alvorlig.</x><!-- _oc -->
+               <x>Hun beskrev situasjonen som alvorlig.</x>
                <xt>Hän kuvasi tilannetta vakavaksi.</xt>
             </xg>
          </tg>
@@ -1706,7 +1698,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suojata</t>
             <xg>
-               <x>Denne jakka beskytter mot vinden.</x><!-- _oc -->
+               <x>Denne jakka beskytter mot vinden.</x>
                <xt>Tämä takki suojaa tuulelta.</xt>
             </xg>
          </tg>
@@ -1720,7 +1712,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suojella</t>
             <xg>
-               <x>Vaksinen beskytter barna mot sykdommen.</x><!-- _oc -->
+               <x>Vaksinen beskytter barna mot sykdommen.</x>
                <xt>Rokote suojelee lapsia taudilta.</xt>
             </xg>
          </tg>
@@ -1764,7 +1756,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">päättää</t>
             <xg>
-               <x>Kommunen bestemmer hvor skolen skal ligge.</x><!-- _oc -->
+               <x>Kommunen bestemmer hvor skolen skal ligge.</x>
                <xt>Kunta päättää koulun sijainnista.</xt>
             </xg>
          </tg>
@@ -1778,7 +1770,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">määräytyä</t>
             <xg>
-               <x>Prisen bestemmes av etterspørselen.</x><!-- _oc -->
+               <x>Prisen bestemmes av etterspørselen.</x>
                <xt>Hinta määräytyy kysynnän perusteella.</xt>
             </xg>
          </tg>
@@ -1812,8 +1804,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kiistellä</t>
             <xg>
-               <x>De bestred hverandres påstander om eierskapet.</x><!-- _oc -->
-               <xt>He kiistelivät omistusoikeudesta.</xt>
+               <x>De bestred hverandres påstander om eierskapet.</x>
+               <xt>He kiistelivät toistensa väitteet omistusoikeudesta.</xt>
             </xg>
          </tg>
       </mg>
@@ -1846,7 +1838,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kyläillä</t>
             <xg>
-               <x>Vi besøkte bestemor på søndag.</x><!-- _oc -->
+               <x>Vi besøkte bestemor på søndag.</x>
                <xt>Kyläilimme sunnuntaina isoäidin luona.</xt>
             </xg>
          </tg>
@@ -1860,7 +1852,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">käydä</t>
             <xg>
-               <x>Jeg besøkte museet i går.</x><!-- _oc -->
+               <x>Jeg besøkte museet i går.</x>
                <xt>Kävin eilen museossa.</xt>
             </xg>
          </tg>
@@ -1874,7 +1866,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vierailla</t>
             <xg>
-               <x>Kongen besøkte Finland.</x><!-- _oc -->
+               <x>Kongen besøkte Finland.</x>
                <xt>Kuningas vieraili Suomessa.</xt>
             </xg>
          </tg>
@@ -1898,7 +1890,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">maksaa</t>
             <xg>
-               <x>Vi betalte for middagen.</x><!-- _oc -->
+               <x>Vi betalte for middagen.</x>
                <xt>Maksoimme illallisesta.</xt>
             </xg>
          </tg>
@@ -1912,7 +1904,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">johtua</t>
             <xg>
-               <x>Forsinkelsen skyldes snøværet.</x><!-- _oc -->
+               <x>Forsinkelsen skyldes snøværet.</x>
                <xt>Viivästys johtuu lumisateesta.</xt>
             </xg>
          </tg>
@@ -1965,7 +1957,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">painottua</t>
             <xg>
-               <x>Kurset legger mest vekt på muntlig norsk.</x><!-- _oc -->
+               <x>Kurset betoner muntlig norsk.</x>
                <xt>Kurssi painottuu suulliseen norjan kieleen.</xt>
             </xg>
          </tg>
@@ -2111,13 +2103,13 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="V">binde</l>
+         <l pos="V">koble</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kytkeä</t>
             <xg>
-               <x>Hun koblet skriveren til datamaskinen.</x><!-- _oc -->
+               <x>Hun kobla skriveren til datamaskinen.</x>
                <xt>Hän kytki tulostimen tietokoneeseen.</xt>
             </xg>
          </tg>
@@ -2131,7 +2123,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sitoa</t>
             <xg>
-               <x>Han bandt båten til brygga.</x><!-- _oc -->
+               <x>Han bandt båten til brygga.</x>
                <xt>Hän sitoi veneen laituriin.</xt>
             </xg>
          </tg>
@@ -2165,7 +2157,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sekoittaa</t>
             <xg>
-               <x>Hun blandet saltet med sukkeret.</x><!-- _oc -->
+               <x>Hun blandet sammen saltet og sukkeret.</x>
                <xt>Hän sekoitti suolan sokeriin.</xt>
             </xg>
          </tg>
@@ -2518,7 +2510,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">piitata</t>
             <xg>
-               <x>Han bryr seg ikke om advarslene.</x><!-- _oc -->
+               <x>Han bryr seg ikke om advarslene.</x>
                <xt>Hän ei piittaa varoituksista.</xt>
             </xg>
          </tg>
@@ -2532,7 +2524,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">välittää</t>
             <xg>
-               <x>Jeg bryr meg om deg.</x><!-- _oc -->
+               <x>Jeg bryr meg om deg.</x>
                <xt>Välitän sinusta.</xt>
             </xg>
          </tg>
@@ -2596,7 +2588,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">murtautua</t>
             <xg>
-               <x>Noen brøt seg inn i butikken.</x><!-- _oc -->
+               <x>Noen brøt seg inn i butikken.</x>
                <xt>Joku murtautui kauppaan.</xt>
             </xg>
          </tg>
@@ -2700,7 +2692,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sortua</t>
             <xg>
-               <x>Han bukket under for fristelsen.</x><!-- _oc -->
+               <x>Han bukket under for fristelsen.</x>
                <xt>Hän sortui kiusaukseen.</xt>
             </xg>
          </tg>
@@ -2734,7 +2726,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">muuttaa</t>
             <xg>
-               <x>De byttet til en mindre leilighet.</x><!-- _oc -->
+               <x>De byttet til en mindre leilighet.</x>
                <xt>He muuttivat pienempään asuntoon.</xt>
             </xg>
          </tg>
@@ -2742,13 +2734,13 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="V">byttes ut</l>
+         <l pos="V">avløses</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaihtua</t>
             <xg>
-               <x>Regnet ble avløst av snø.</x><!-- _oc -->
+               <x>Regnet ble avløst av snø.</x>
                <xt>Sade vaihtui lumeksi.</xt>
             </xg>
          </tg>
@@ -2843,7 +2835,7 @@ For the full license text, see the link above.</lic>
             <re>fysisk</re>
             <t pos="V">taipua</t>
             <xg>
-               <x>Til slutt bøyde hun seg for flertallets vilje.</x><!-- _oc -->
+               <x>Til slutt bøyde hun seg for flertallets vilje.</x>
                <xt>Lopulta hän taipui enemmistön tahtoon.</xt>
             </xg>
          </tg>
@@ -2874,7 +2866,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">muodostua</t>
             <xg>
-               <x>Det dannes is av vannet som renner ned langs veggen.</x><!-- _oc -->
+               <x>Det dannes is av vannet som renner ned langs veggen.</x>
                <xt>Seinää pitkin valuvasta vedestä muodostuu jäätä.</xt>
             </xg>
          </tg>
@@ -2908,7 +2900,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">väitellä</t>
             <xg>
-               <x>De debatterte skolepolitikk.</x><!-- _oc -->
+               <x>De debatterte skolepolitikk.</x>
                <xt>He väittelivät koulupolitiikasta.</xt>
             </xg>
          </tg>
@@ -3052,7 +3044,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valtuuttaa</t>
             <xg>
-               <x>Styret delegerte oppgaven til lederen.</x><!-- _oc -->
+               <x>Styret delegerte oppgaven til lederen.</x>
                <xt>Hallitus valtuutti johtajan hoitamaan tehtävän.</xt>
             </xg>
          </tg>
@@ -3066,7 +3058,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">osallistua</t>
             <xg>
-               <x>Hun deltok i møtet.</x><!-- _oc -->
+               <x>Hun deltok i møtet.</x>
                <xt>Hän osallistui kokoukseen.</xt>
             </xg>
          </tg>
@@ -3220,7 +3212,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">keskustella</t>
             <xg>
-               <x>Vi diskuterte forslaget.</x><!-- _oc -->
+               <x>Vi diskuterte forslaget.</x>
                <xt>Keskustelimme ehdotuksesta.</xt>
             </xg>
          </tg>
@@ -3234,7 +3226,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kinastella</t>
             <xg>
-               <x>De diskuterte hvem som skulle betale.</x><!-- _oc -->
+               <x>De diskuterte hvem som skulle betale.</x>
                <xt>He kinastelivat maksuvuorosta.</xt>
             </xg>
          </tg>
@@ -3338,7 +3330,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">hyötyä</t>
             <xg>
-               <x>Alle drar fordel av endringen.</x><!-- _oc -->
+               <x>Alle drar fordel av endringen.</x>
                <xt>Kaikki hyötyvät muutoksesta.</xt>
             </xg>
          </tg>
@@ -3406,6 +3398,10 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pyöriä</t>
+            <xg>
+               <x>Hjulet dreier rundt akselen.</x>
+               <xt>Pyörä pyörii akselinsa ympäri.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -3416,10 +3412,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vieriä</t>
-            <xg>
-               <x>Steinen rullet ned i grøfta.</x><!-- _oc -->
-               <xt>Kivi vieri ojaan.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -3531,7 +3523,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">neuvotella</t>
             <xg>
-               <x>Partene drøftet lønna.</x><!-- _oc -->
+               <x>Partene drøftet lønna.</x>
                <xt>Osapuolet neuvottelivat palkasta.</xt>
             </xg>
          </tg>
@@ -3565,7 +3557,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">haaveilla</t>
             <xg>
-               <x>Hun drømmer om sitt eget hus.</x><!-- _oc -->
+               <x>Hun drømmer om sitt eget hus.</x>
                <xt>Hän haaveilee omasta talosta.</xt>
             </xg>
          </tg>
@@ -3579,7 +3571,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">uneksia</t>
             <xg>
-               <x>Han drømmer om å bli pilot.</x><!-- _oc -->
+               <x>Han drømmer om å bli pilot.</x>
                <xt>Hän uneksii lentäjän ammatista.</xt>
             </xg>
          </tg>
@@ -3593,7 +3585,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tuoksua</t>
             <xg>
-               <x>Det dufter kaffe her.</x><!-- _oc -->
+               <x>Det dufter kaffe her.</x>
                <xt>Täällä tuoksuu kahvilta.</xt>
             </xg>
          </tg>
@@ -3607,7 +3599,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kelvata</t>
             <xg>
-               <x>Denne esken duger til oppbevaring.</x><!-- _oc -->
+               <x>Denne esken duger til oppbevaring.</x>
                <xt>Tämä laatikko kelpaa säilytykseen.</xt>
             </xg>
          </tg>
@@ -3691,7 +3683,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kuolla</t>
             <xg>
-               <x>Han døde av lungebetennelse.</x><!-- _oc -->
+               <x>Han døde av lungebetennelse.</x>
                <xt>Hän kuoli keuhkokuumeeseen.</xt>
             </xg>
          </tg>
@@ -3705,7 +3697,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tuomita</t>
             <xg>
-               <x>Retten dømte ham til to års fengsel.</x><!-- _oc -->
+               <x>Retten dømte ham til to års fengsel.</x>
                <xt>Oikeus tuomitsi hänet kahdeksi vuodeksi vankeuteen.</xt>
             </xg>
          </tg>
@@ -3799,8 +3791,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">muuntaa</t>
             <xg>
-               <x>Anlegget omdanner sollys til strøm.</x><!-- _oc -->
-               <xt>Laitos muuntaa auringonvalon sähköksi.</xt>
+               <x>De endret teksten til en dialog.</x>
+               <xt>He muunsivat tekstin vuoropuheluksi.</xt>
             </xg>
          </tg>
       </mg>
@@ -3813,7 +3805,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">muuttaa</t>
             <xg>
-               <x>Hun endret svaret fra ja til nei.</x><!-- _oc -->
+               <x>Hun endret svaret fra ja til nei.</x>
                <xt>Hän muutti vastauksensa myöntävästä kieltäväksi.</xt>
             </xg>
          </tg>
@@ -3857,7 +3849,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">julistautua</t>
             <xg>
-               <x>Han erklærte seg som vinner.</x><!-- _oc -->
+               <x>Han erklærte seg som vinner.</x>
                <xt>Hän julistautui voittajaksi.</xt>
             </xg>
          </tg>
@@ -3901,7 +3893,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">korvata</t>
             <xg>
-               <x>Vi erstattet sukkeret med honning.</x><!-- _oc -->
+               <x>Vi erstattet sukkeret med honning.</x>
                <xt>Korvasimme sokerin hunajalla.</xt>
             </xg>
          </tg>
@@ -4169,8 +4161,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ihastua</t>
             <xg>
-               <x>Hun ble fascinert av byen.</x><!-- _oc -->
-               <xt>Hän ihastui kaupunkiin.</xt>
+               <x>Barn fascineres ofte av insekter.</x>
+               <xt>Lapset ihastuvat usein hyönteisiin.</xt>
             </xg>
          </tg>
       </mg>
@@ -4223,8 +4215,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">syttyä</t>
             <xg>
-               <x>Det tok fyr i gardinene.</x><!-- _oc -->
-               <xt>Verhot syttyivät tuleen.</xt>
+               <x>Det fatnet i veden.</x>
+               <xt>Puut syttyivät tuleen.</xt>
             </xg>
          </tg>
       </mg>
@@ -4288,7 +4280,7 @@ For the full license text, see the link above.</lic>
             <re>transitiv, sette noe fast</re>
             <t pos="V">kiinnittää</t>
             <xg>
-               <x>Hun festet bildet til veggen.</x><!-- _oc -->
+               <x>Hun festet bildet til veggen.</x>
                <xt>Hän kiinnitti kuvan seinään.</xt>
             </xg>
          </tg>
@@ -4522,7 +4514,7 @@ For the full license text, see the link above.</lic>
                <xt>Lahden keskusta tulvi rajusti keskiviikkona.</xt>
             </xg>
             <xg>
-               <x>Elva flommet over veien.</x><!-- _oc -->
+               <x>Elva flommet over veien.</x>
                <xt>Joki tulvi tielle.</xt>
             </xg>
          </tg>
@@ -4556,7 +4548,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">paeta</t>
             <xg>
-               <x>De flyktet fra byen.</x><!-- _oc -->
+               <x>De flyktet fra byen.</x>
                <xt>He pakenivat kaupungista.</xt>
             </xg>
          </tg>
@@ -4590,7 +4582,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">siirtyä</t>
             <xg>
-               <x>Hun flyttet seg til den andre siden av bordet.</x><!-- _oc -->
+               <x>Hun flyttet seg til den andre siden av bordet.</x>
                <xt>Hän siirtyi pöydän toiselle puolelle.</xt>
             </xg>
          </tg>
@@ -4604,7 +4596,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">muuttaa</t>
             <xg>
-               <x>De flyttet fra Tromsø til Oslo.</x><!-- _oc -->
+               <x>De flyttet fra Tromsø til Oslo.</x>
                <xt>He muuttivat Tromssasta Osloon.</xt>
             </xg>
          </tg>
@@ -4658,8 +4650,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">muuttua</t>
             <xg>
-               <x>Vannet ble til is.</x><!-- _oc -->
-               <xt>Vesi muuttui jääksi.</xt>
+               <x>Bygda forandret seg til en småby.</x>
+               <xt>Kylä muuttui pikkukaupungiksi.</xt>
             </xg>
          </tg>
       </mg>
@@ -4722,8 +4714,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">varautua</t>
             <xg>
-               <x>Vi forberedte oss på strømbrudd.</x><!-- _oc -->
-               <xt>Varauduimme sähkökatkoon.</xt>
+               <x>De måtte forberede seg for en kald vinter.</x>
+               <xt>Heidän oli varauduttava kylmään talveen.</xt>
             </xg>
          </tg>
       </mg>
@@ -4756,7 +4748,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pysytellä</t>
             <xg>
-               <x>Hun forble i bakgrunnen.</x><!-- _oc -->
+               <x>Hun forble i bakgrunnen.</x>
                <xt>Hän pysytteli taka-alalla.</xt>
             </xg>
          </tg>
@@ -4770,7 +4762,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pysyä</t>
             <xg>
-               <x>Han forble ved makten.</x><!-- _oc -->
+               <x>Han forble ved makten.</x>
                <xt>Hän pysyi vallassa.</xt>
             </xg>
          </tg>
@@ -4824,7 +4816,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kieltää</t>
             <xg>
-               <x>Hun forbød barna å gå ut.</x><!-- _oc -->
+               <x>Hun forbød barna å gå ut.</x>
                <xt>Hän kielsi lapsia lähtemästä ulos.</xt>
             </xg>
          </tg>
@@ -4838,7 +4830,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">jakaantua</t>
             <xg>
-               <x>Deltakerne fordelte seg på tre grupper.</x><!-- _oc -->
+               <x>Deltakerne fordelte seg på tre grupper.</x>
                <xt>Osallistujat jakaantuivat kolmeen ryhmään.</xt>
             </xg>
          </tg>
@@ -4852,7 +4844,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">jakautua</t>
             <xg>
-               <x>Utgiftene fordeler seg på to budsjettposter.</x><!-- _oc -->
+               <x>Utgiftene fordeler seg på to budsjettposter.</x>
                <xt>Menot jakautuvat kahteen budjettikohtaan.</xt>
             </xg>
          </tg>
@@ -4886,8 +4878,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">paneutua</t>
             <xg>
-               <x>Hun fordypet seg i saken.</x><!-- _oc -->
-               <xt>Hän paneutui asiaan.</xt>
+               <x>Hun vil fordype seg i emnet.</x>
+               <xt>Hän haluaa paneutua aiheeseen.</xt>
             </xg>
          </tg>
       </mg>
@@ -4980,7 +4972,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">luennoida</t>
             <xg>
-               <x>Hun foreleser om finsk historie.</x><!-- _oc -->
+               <x>Hun foreleser om finsk historie.</x>
                <xt>Hän luennoi Suomen historiasta.</xt>
             </xg>
          </tg>
@@ -4994,7 +4986,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">rakastua</t>
             <xg>
-               <x>Jeg forelsket meg i henne.</x><!-- _oc -->
+               <x>Jeg forelsket meg i henne.</x>
                <xt>Rakastuin häneen.</xt>
             </xg>
          </tg>
@@ -5008,7 +5000,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">yhdistää</t>
             <xg>
-               <x>Hun forente nye ideer med gamle tradisjoner.</x><!-- _oc -->
+               <x>Hun forente nye ideer med gamle tradisjoner.</x>
                <xt>Hän yhdisti uudet ideat vanhoihin perinteisiin.</xt>
             </xg>
          </tg>
@@ -5022,7 +5014,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">yhtyä</t>
             <xg>
-               <x>Stemmen hennes forente seg med de andres.</x><!-- _oc -->
+               <x>Stemmen hennes forente seg med de andres.</x>
                <xt>Hänen äänensä yhtyi muiden ääniin.</xt>
             </xg>
          </tg>
@@ -5036,8 +5028,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">yhdistyä</t>
             <xg>
-               <x>Gangveien går sammen med sykkelveien ved krysset.</x><!-- _oc -->
-               <xt>Kävelytie yhdistyy pyörätiehen risteyksessä.</xt>
+               <x>Elvene forenes til én elv ved dalbunnen.</x>
+               <xt>Joet yhdistyvät yhdeksi joeksi laakson pohjalla.</xt>
             </xg>
          </tg>
       </mg>
@@ -5060,7 +5052,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ehdottaa</t>
             <xg>
-               <x>Hun foreslo en løsning for styret.</x><!-- _oc -->
+               <x>Hun foreslo en løsning for styret.</x>
                <xt>Hän ehdotti hallitukselle ratkaisua.</xt>
             </xg>
          </tg>
@@ -5124,7 +5116,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">neuvotella</t>
             <xg>
-               <x>De forhandler om en ny avtale.</x><!-- _oc -->
+               <x>De forhandler om en ny avtale.</x>
                <xt>He neuvottelevat uudesta sopimuksesta.</xt>
             </xg>
          </tg>
@@ -5138,7 +5130,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suhtautua</t>
             <xg>
-               <x>Hvordan forholder du deg til forslaget?</x><!-- _oc -->
+               <x>Hvordan forholder du deg til forslaget?</x>
                <xt>Miten suhtaudut ehdotukseen?</xt>
             </xg>
          </tg>
@@ -5162,7 +5154,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tiedustella</t>
             <xg>
-               <x>Hun forhørte seg på hotellet om det var ledige rom.</x><!-- _oc -->
+               <x>Hun forhørte seg på hotellet om det var ledige rom.</x>
                <xt>Hän tiedusteli hotellista, oliko siellä vapaita huoneita.</xt>
             </xg>
          </tg>
@@ -5237,7 +5229,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">selittyä</t>
             <xg>
-               <x>Forskjellen kan forklares med alderen på deltakerne.</x><!-- _oc -->
+               <x>Forskjellen kan forklares med alderen på deltakerne.</x>
                <xt>Ero selittyy osallistujien iällä.</xt>
             </xg>
          </tg>
@@ -5341,7 +5333,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">välittää</t>
             <xg>
-               <x>Kan du formidle beskjeden til henne?</x><!-- _oc -->
+               <x>Kan du formidle beskjeden til henne?</x>
                <xt>Voitko välittää viestin hänelle?</xt>
             </xg>
          </tg>
@@ -5465,7 +5457,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">lupautua</t>
             <xg>
-               <x>Hun forpliktet seg til å hjelpe oss.</x><!-- _oc -->
+               <x>Hun forpliktet seg til å hjelpe oss.</x>
                <xt>Hän lupautui auttamaan meitä.</xt>
             </xg>
          </tg>
@@ -5479,7 +5471,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sitoutua</t>
             <xg>
-               <x>De forpliktet seg til avtalen.</x><!-- _oc -->
+               <x>De forpliktet seg til avtalen.</x>
                <xt>He sitoutuivat sopimukseen.</xt>
             </xg>
          </tg>
@@ -5493,7 +5485,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">velvoittaa</t>
             <xg>
-               <x>Kontrakten forplikter oss til å betale i tide.</x><!-- _oc -->
+               <x>Kontrakten forplikter oss til å betale i tide.</x>
                <xt>Sopimus velvoittaa meidät maksamaan ajallaan.</xt>
             </xg>
          </tg>
@@ -5739,7 +5731,7 @@ For the full license text, see the link above.</lic>
                <xt>Arastelen edelleen kertoa millaista musiikkia kuuntelen.</xt>
             </xg>
             <xg>
-               <x>Hun fortalte om reisen sin.</x><!-- _oc -->
+               <x>Hun fortalte om reisen sin.</x>
                <xt>Hän kertoi matkastaan.</xt>
             </xg>
          </tg>
@@ -5897,7 +5889,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">luopua</t>
             <xg>
-               <x>Påtalemyndigheten frafalt tiltalen.</x><!-- _oc -->
+               <x>Påtalemyndigheten frafalt tiltalen.</x>
                <xt>Syyttäjä luopui syytteestä.</xt>
             </xg>
          </tg>
@@ -5931,7 +5923,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ilmetä</t>
             <xg>
-               <x>Dette framgår av rapporten.</x><!-- _oc -->
+               <x>Dette framgår av rapporten.</x>
                <xt>Tämä ilmenee raportista.</xt>
             </xg>
          </tg>
@@ -5965,7 +5957,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">luopua</t>
             <xg>
-               <x>Han frasa seg vervet.</x><!-- _oc -->
+               <x>Han frasa seg vervet.</x>
                <xt>Hän luopui tehtävästään.</xt>
             </xg>
          </tg>
@@ -5979,8 +5971,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">poiketa</t>
             <xg>
-               <x>De fravek regelen.</x><!-- _oc -->
-               <xt>He poikkesivat säännöstä.</xt>
+               <x>De ville ikke fravike regelen.</x>
+               <xt>He eivät halunneet poiketa säännöstä.</xt>
             </xg>
          </tg>
       </mg>
@@ -6073,7 +6065,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vapauttaa</t>
             <xg>
-               <x>Retten frifant henne for bedrageri.</x><!-- _oc -->
+               <x>Retten frifant henne for bedrageri.</x>
                <xt>Oikeus vapautti hänet petossyytteestä.</xt>
             </xg>
          </tg>
@@ -6097,7 +6089,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">houkuttaa</t>
             <xg>
-               <x>Tilbudet fristet meg til å kjøpe en ny sykkel.</x><!-- _oc -->
+               <x>Tilbudet fristet meg til å kjøpe en ny sykkel.</x>
                <xt>Tarjous houkutti minut ostamaan uuden polkupyörän.</xt>
             </xg>
          </tg>
@@ -6121,8 +6113,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vapautua</t>
             <xg>
-               <x>Hun ble fritatt for gebyret.</x><!-- _oc -->
-               <xt>Hän vapautui maksusta.</xt>
+               <x>Barn fritas for avgiften.</x>
+               <xt>Lapset vapautuvat maksusta.</xt>
             </xg>
          </tg>
       </mg>
@@ -6135,7 +6127,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">turhautua</t>
             <xg>
-               <x>Hun ble frustrert over ventingen.</x><!-- _oc -->
+               <x>Hun ble frustrert over ventingen.</x>
                <xt>Hän turhautui odottamiseen.</xt>
             </xg>
          </tg>
@@ -6234,7 +6226,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">täyttää</t>
             <xg>
-               <x>Hun fylte glasset med vann.</x><!-- _oc -->
+               <x>Hun fylte glasset med vann.</x>
                <xt>Hän täytti lasin vedellä.</xt>
             </xg>
          </tg>
@@ -6288,7 +6280,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">mahtua</t>
             <xg>
-               <x>Alle fikk plass i bilen.</x><!-- _oc -->
+               <x>Alle fikk plass i bilen.</x>
                <xt>Kaikki mahtuivat autoon.</xt>
             </xg>
          </tg>
@@ -6322,8 +6314,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tartuttaa</t>
             <xg>
-               <x>Barnet smittet broren sin med influensa.</x><!-- _oc -->
-               <xt>Lapsi tartutti veljeensä influenssan.</xt>
+               <x>Dårlig håndhygiene kan få sykdommen til å smitte fra én pasient til en annen.</x>
+               <xt>Huonon käsihygienian takia potilas voi tartuttaa taudin toiseen potilaaseen.</xt>
             </xg>
          </tg>
       </mg>
@@ -6512,7 +6504,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tuntea</t>
             <xg>
-               <x>Jeg følte meg trøtt.</x><!-- _oc -->
+               <x>Jeg følte meg trøtt.</x>
                <xt>Tunsin itseni väsyneeksi.</xt>
             </xg>
          </tg>
@@ -6626,7 +6618,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kieltää</t>
             <xg>
-               <x>Kommunen ga ham avslag på søknaden om dispensasjon.</x><!-- _oc -->
+               <x>Kommunen ga ham avslag på søknaden om dispensasjon.</x>
                <xt>Kunta kielsi häneltä poikkeusluvan.</xt>
             </xg>
          </tg>
@@ -6640,7 +6632,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">perehdyttää</t>
             <xg>
-               <x>Hun ga oss en innføring i systemet.</x><!-- _oc -->
+               <x>Hun ga oss ei innføring i systemet.</x>
                <xt>Hän perehdytti meidät järjestelmään.</xt>
             </xg>
          </tg>
@@ -6674,7 +6666,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">antautua</t>
             <xg>
-               <x>Soldatene ga opp og overga seg til fienden.</x><!-- _oc -->
+               <x>Soldatene ga opp og overga seg til fienden.</x>
                <xt>Sotilaat antautuivat viholliselle.</xt>
             </xg>
          </tg>
@@ -6688,8 +6680,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">neuvoa</t>
             <xg>
-               <x>Hun rådet meg til å vente.</x><!-- _oc -->
-               <xt>Hän neuvoi minua odottamaan.</xt>
+               <x>Legen ga meg et råd: Vent med å trene.</x>
+               <xt>Lääkäri neuvoi minua odottamaan ennen kuin aloitan harjoittelun.</xt>
             </xg>
          </tg>
       </mg>
@@ -6702,8 +6694,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">väistyä</t>
             <xg>
-               <x>Fotgjengeren vek til side for syklisten.</x><!-- _oc -->
-               <xt>Jalankulkija väistyi pyöräilijän tieltä.</xt>
+               <x>Bilene måtte gi vei for ambulansen.</x>
+               <xt>Autojen oli väistyttävä ambulanssin tieltä.</xt>
             </xg>
          </tg>
       </mg>
@@ -6734,7 +6726,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">avioitua</t>
             <xg>
-               <x>Hun giftet seg med en kollega.</x><!-- _oc -->
+               <x>Hun giftet seg med en kollega.</x>
                <xt>Hän avioitui työtoverinsa kanssa.</xt>
             </xg>
          </tg>
@@ -6788,7 +6780,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">piiloutua</t>
             <xg>
-               <x>Hun gjemte seg bak døra.</x><!-- _oc -->
+               <x>Hun gjemte seg bak døra.</x>
                <xt>Hän piiloutui oven taakse.</xt>
             </xg>
          </tg>
@@ -6946,7 +6938,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kätkeytyä</t>
             <xg>
-               <x>Barnet gjemte seg under bordet.</x><!-- _oc -->
+               <x>Barnet gjømte seg under bordet.</x>
                <xt>Lapsi kätkeytyi pöydän alle.</xt>
             </xg>
          </tg>
@@ -6960,7 +6952,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">piiloutua</t>
             <xg>
-               <x>Barnet gjemte seg i skapet.</x><!-- _oc -->
+               <x>Barnet gjømte seg i skapet.</x>
                <xt>Lapsi piiloutui kaappiin.</xt>
             </xg>
          </tg>
@@ -6994,7 +6986,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">salata</t>
             <xg>
-               <x>Hun gjemte sannheten for familien sin.</x><!-- _oc -->
+               <x>Hun gjømte sannheten for familien sin.</x>
                <xt>Hän salasi totuuden perheeltään.</xt>
             </xg>
          </tg>
@@ -7018,7 +7010,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">asioida</t>
             <xg>
-               <x>Jeg gjør forretninger med flere leverandører.</x><!-- _oc -->
+               <x>Jeg gjør forretninger med flere leverandører.</x>
                <xt>Asioin useiden toimittajien kanssa.</xt>
             </xg>
          </tg>
@@ -7061,10 +7053,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tilittää</t>
-            <xg>
-               <x>Kassereren gjorde opp og overførte inntektene til klubben.</x><!-- _oc -->
-               <xt>Rahastonhoitaja tilitti tulot seuralle.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -7076,7 +7064,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">huomauttaa</t>
             <xg>
-               <x>Hun gjorde meg oppmerksom på feilen.</x><!-- _oc -->
+               <x>Hun gjorde meg oppmerksom på feilen.</x>
                <xt>Hän huomautti minulle virheestä.</xt>
             </xg>
          </tg>
@@ -7090,7 +7078,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kapinoida</t>
             <xg>
-               <x>Soldatene gjorde opprør mot ledelsen.</x><!-- _oc -->
+               <x>Soldatene gjorde opprør mot ledelsen.</x>
                <xt>Sotilaat kapinoivat johtoa vastaan.</xt>
             </xg>
          </tg>
@@ -7143,10 +7131,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">valmentaa</t>
-            <xg>
-               <x>Treneren gjorde laget klart til finalen.</x><!-- _oc -->
-               <xt>Valmentaja valmensi joukkueen loppuotteluun.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -7158,7 +7142,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valmistautua</t>
             <xg>
-               <x>Hun gjorde seg klar til intervjuet.</x><!-- _oc -->
+               <x>Hun gjorde seg klar til intervjuet.</x>
                <xt>Hän valmistautui haastatteluun.</xt>
             </xg>
          </tg>
@@ -7172,7 +7156,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">varustautua</t>
             <xg>
-               <x>De gjorde seg klare for en lang vinter.</x><!-- _oc -->
+               <x>De gjorde seg klare for en lang vinter.</x>
                <xt>He varustautuivat pitkään talveen.</xt>
             </xg>
          </tg>
@@ -7186,7 +7170,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">syyllistyä</t>
             <xg>
-               <x>Han gjorde seg skyldig i bedrageri.</x><!-- _oc -->
+               <x>Han gjorde seg skyldig i bedrageri.</x>
                <xt>Hän syyllistyi petokseen.</xt>
             </xg>
          </tg>
@@ -7260,7 +7244,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">iloita</t>
             <xg>
-               <x>Vi gledet oss over seieren.</x><!-- _oc -->
+               <x>Vi gledet oss over seieren.</x>
                <xt>Iloitsimme voitosta.</xt>
             </xg>
          </tg>
@@ -7274,7 +7258,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ilahtua</t>
             <xg>
-               <x>Hun ble glad for gaven.</x><!-- _oc -->
+               <x>Hun gledet seg over gaven.</x>
                <xt>Hän ilahtui lahjasta.</xt>
             </xg>
          </tg>
@@ -7308,8 +7292,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">liukastua</t>
             <xg>
-               <x>Hun gled på isen.</x><!-- _oc -->
-               <xt>Hän liukastui jäällä.</xt>
+               <x>Hun gled på isen og falt.</x>
+               <xt>Hän liukastui jäällä ja kaatui.</xt>
             </xg>
          </tg>
       </mg>
@@ -7432,7 +7416,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">onnitella</t>
             <xg>
-               <x>Jeg gratulerte henne med seieren.</x><!-- _oc -->
+               <x>Jeg gratulerte henne med seieren.</x>
                <xt>Onnittelin häntä voitosta.</xt>
             </xg>
          </tg>
@@ -7456,7 +7440,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pärjätä</t>
             <xg>
-               <x>Hun greier seg med lite penger.</x><!-- _oc -->
+               <x>Hun greier seg med lite penger.</x>
                <xt>Hän pärjää vähällä rahalla.</xt>
             </xg>
          </tg>
@@ -7470,7 +7454,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">selviytyä</t>
             <xg>
-               <x>De greide seg gjennom krisen.</x><!-- _oc -->
+               <x>De greide seg gjennom krisen.</x>
                <xt>He selviytyivät kriisistä.</xt>
             </xg>
          </tg>
@@ -7484,7 +7468,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kyetä</t>
             <xg>
-               <x>Hun greide å løse problemet.</x><!-- _oc -->
+               <x>Hun greide å løse problemet.</x>
                <xt>Hän kykeni ratkaisemaan ongelman.</xt>
             </xg>
          </tg>
@@ -7498,7 +7482,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pystyä</t>
             <xg>
-               <x>Han greide ikke å svare.</x><!-- _oc -->
+               <x>Han greide ikke å svare.</x>
                <xt>Hän ei pystynyt vastaamaan.</xt>
             </xg>
          </tg>
@@ -7532,7 +7516,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">puuttua</t>
             <xg>
-               <x>Læreren grep inn i krangelen.</x><!-- _oc -->
+               <x>Læreren grep inn i krangelen.</x>
                <xt>Opettaja puuttui riitaan.</xt>
             </xg>
          </tg>
@@ -7586,7 +7570,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tarttua</t>
             <xg>
-               <x>Barnet grep tak i hånda mi.</x><!-- _oc -->
+               <x>Barnet grep tak i hånda mi.</x>
                <xt>Lapsi tarttui käteeni.</xt>
             </xg>
          </tg>
@@ -7730,7 +7714,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suostua</t>
             <xg>
-               <x>Hun gikk med på forslaget.</x><!-- _oc -->
+               <x>Hun gikk med på forslaget.</x>
                <xt>Hän suostui ehdotukseen.</xt>
             </xg>
          </tg>
@@ -7794,8 +7778,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">liittoutua</t>
             <xg>
-               <x>De slo seg sammen med naboene.</x><!-- _oc -->
-               <xt>He liittoutuivat naapureidensa kanssa.</xt>
+               <x>De gikk sammen med naboene for å stanse utbyggingen.</x>
+               <xt>He liittoutuivat naapureidensa kanssa estääkseen rakennushankkeen.</xt>
             </xg>
          </tg>
       </mg>
@@ -7808,7 +7792,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">eksyä</t>
             <xg>
-               <x>Vi gikk oss vill i skogen.</x><!-- _oc -->
+               <x>Vi gikk oss vill i skogen.</x>
                <xt>Eksyimme metsään.</xt>
             </xg>
          </tg>
@@ -7832,7 +7816,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">käydä</t>
             <xg>
-               <x>Jeg gikk til legen i går.</x><!-- _oc -->
+               <x>Jeg gikk til legen i går.</x>
                <xt>Kävin eilen lääkärissä.</xt>
             </xg>
          </tg>
@@ -7856,8 +7840,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tylsistyä</t>
             <xg>
-               <x>Barna kjedet seg etter hvert med spillet.</x><!-- _oc -->
-               <xt>Lapset tylsistyivät vähitellen peliin.</xt>
+               <x>Barna hadde det kjedelig etter flere dager på hytta.</x>
+               <xt>Lapset tylsistyivät mökillä muutaman päivän jälkeen.</xt>
             </xg>
          </tg>
       </mg>
@@ -7980,7 +7964,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kamppailla</t>
             <xg>
-               <x>Hun måtte hanskes med mange problemer.</x><!-- _oc -->
+               <x>Hun måtte hanskes med mange problemer.</x>
                <xt>Hän joutui kamppailemaan monien ongelmien kanssa.</xt>
             </xg>
          </tg>
@@ -8004,7 +7988,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ajautua</t>
             <xg>
-               <x>Selskapet havnet i en krise.</x><!-- _oc -->
+               <x>Selskapet havnet i en krise.</x>
                <xt>Yritys ajautui kriisiin.</xt>
             </xg>
          </tg>
@@ -8018,7 +8002,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">joutua</t>
             <xg>
-               <x>Han havnet i fengsel.</x><!-- _oc -->
+               <x>Han havnet i fengsel.</x>
                <xt>Hän joutui vankilaan.</xt>
             </xg>
          </tg>
@@ -8113,20 +8097,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="V">henholde seg</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">pitäytyä</t>
-            <xg>
-               <x>Vi holder oss til avtalen.</x><!-- _oc -->
-               <xt>Pitäydymme sopimuksessa.</xt>
-            </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="V">henrette</l>
       </lg>
       <mg>
@@ -8213,7 +8183,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kostaa</t>
             <xg>
-               <x>Hun hevnet seg på ham for sviket.</x><!-- _oc -->
+               <x>Hun hevnet seg på ham for sviket.</x>
                <xt>Hän kosti miehelle petoksen.</xt>
             </xg>
          </tg>
@@ -8286,7 +8256,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">auttaa</t>
             <xg>
-               <x>Hun hjalp meg med leksene.</x><!-- _oc -->
+               <x>Hun hjalp meg med leksene.</x>
                <xt>Hän auttoi minua läksyissä.</xt>
             </xg>
          </tg>
@@ -8310,8 +8280,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">oikeuttaa</t>
             <xg>
-               <x>Vedtaket gir dem rett til refusjon.</x><!-- _oc -->
-               <xt>Päätös oikeuttaa heidät hyvitykseen.</xt>
+               <x>Loven hjemler erstatning for slike skader.</x>
+               <xt>Laki oikeuttaa korvaukseen tällaisista vahingoista.</xt>
             </xg>
          </tg>
       </mg>
@@ -8324,7 +8294,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">perustua</t>
             <xg>
-               <x>Avgjørelsen har hjemmel i loven.</x><!-- _oc -->
+               <x>Vedtaket hjemles i loven.</x>
                <xt>Päätös perustuu lakiin.</xt>
             </xg>
          </tg>
@@ -8342,7 +8312,7 @@ For the full license text, see the link above.</lic>
                <xt>Meidän pitää hakata puita.</xt>
             </xg>
             <xg>
-               <x>Han hogg et merke i treet.</x><!-- _oc -->
+               <x>Han hogg et merke i treet.</x>
                <xt>Hän hakkasi puuhun merkin.</xt>
             </xg>
          </tg>
@@ -8406,7 +8376,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">askaroida</t>
             <xg>
-               <x>Hun holdt på med husarbeidet hele dagen.</x><!-- _oc -->
+               <x>Hun holdt på med husarbeidet hele dagen.</x>
                <xt>Hän askaroi kotitöiden parissa koko päivän.</xt>
             </xg>
          </tg>
@@ -8420,7 +8390,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">puuhata</t>
             <xg>
-               <x>De holdt på med et nytt prosjekt.</x><!-- _oc -->
+               <x>De holdt på med et nytt prosjekt.</x>
                <xt>He puuhasivat uuden projektin parissa.</xt>
             </xg>
          </tg>
@@ -8608,7 +8578,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kuulostaa</t>
             <xg>
-               <x>Det høres ut som en god idé.</x><!-- _oc -->
+               <x>Det høres ut som en god idé.</x>
                <xt>Se kuulostaa hyvältä idealta.</xt>
             </xg>
          </tg>
@@ -8632,8 +8602,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sopia</t>
             <xg>
-               <x>Jakka passer til kjolen.</x><!-- _oc -->
-               <xt>Takki sopii mekkoon.</xt>
+               <x>Jakka høver godt til kjolen.</x>
+               <xt>Takki sopii hyvin mekkoon.</xt>
             </xg>
          </tg>
       </mg>
@@ -8716,7 +8686,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tiedottaa</t>
             <xg>
-               <x>Skolen informerte foreldrene om endringen.</x><!-- _oc -->
+               <x>Skolen informerte foreldrene om endringen.</x>
                <xt>Koulu tiedotti muutoksesta vanhemmille.</xt>
             </xg>
          </tg>
@@ -8730,7 +8700,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sisällyttää</t>
             <xg>
-               <x>Vi inkluderte frokosten i prisen.</x><!-- _oc -->
+               <x>Vi inkluderte frokosten i prisen.</x>
                <xt>Sisällytimme aamiaisen hintaan.</xt>
             </xg>
          </tg>
@@ -8764,7 +8734,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sisältyä</t>
             <xg>
-               <x>Prisen inneholder moms.</x><!-- _oc -->
+               <x>Prisen inneholder moms.</x>
                <xt>Hintaan sisältyy arvonlisävero.</xt>
             </xg>
          </tg>
@@ -8828,8 +8798,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">liittää</t>
             <xg>
-               <x>Hun la en kopi av passet ved søknaden.</x><!-- _oc -->
-               <xt>Hän liitti hakemukseen kopion passistaan.</xt>
+               <x>Kommunen innlemmet bygda i skolekretsen.</x>
+               <xt>Kunta liitti kylän koulupiiriin.</xt>
             </xg>
          </tg>
       </mg>
@@ -8861,10 +8831,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">myöntyä</t>
-            <xg>
-               <x>Til slutt ga han etter for kravet.</x><!-- _oc -->
-               <xt>Lopulta hän myöntyi vaatimukseen.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -8876,8 +8842,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">myöntää</t>
             <xg>
-               <x>Han innrømmet feilen overfor legen.</x><!-- _oc -->
-               <xt>Hän myönsi lääkärille tehneensä virheen.</xt>
+               <x>Han måtte innrømme overfor legen at han hadde gjort en feil.</x>
+               <xt>Hänen oli myönnettävä lääkärille tehneensä virheen.</xt>
             </xg>
          </tg>
       </mg>
@@ -8920,7 +8886,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kirjoittautua</t>
             <xg>
-               <x>Hun skrev seg inn ved universitetet.</x><!-- _oc -->
+               <x>Hun lot seg innskrive ved universitetet.</x>
                <xt>Hän kirjoittautui yliopistoon.</xt>
             </xg>
          </tg>
@@ -9044,7 +9010,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">esittäytyä</t>
             <xg>
-               <x>Jeg introduserte meg for de nye kollegene.</x><!-- _oc -->
+               <x>Jeg introduserte meg selv for de nye kollegene.</x>
                <xt>Esittäydyin uusille työtovereille.</xt>
             </xg>
          </tg>
@@ -9058,7 +9024,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">investoida</t>
             <xg>
-               <x>De investerte i ny teknologi.</x><!-- _oc -->
+               <x>De investerte i ny teknologi.</x>
                <xt>He investoivat uuteen tekniikkaan.</xt>
             </xg>
          </tg>
@@ -9086,7 +9052,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ironisoida</t>
             <xg>
-               <x>Han ironiserte over politikernes løfter.</x><!-- _oc -->
+               <x>Han ironiserte over politikernes løfter.</x>
                <xt>Hän ironisoi poliitikkojen lupauksista.</xt>
             </xg>
          </tg>
@@ -9120,7 +9086,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">eristäytyä</t>
             <xg>
-               <x>Han isolerte seg fra vennene sine.</x><!-- _oc -->
+               <x>Han isolerte seg fra vennene sine.</x>
                <xt>Hän eristäytyi ystävistään.</xt>
             </xg>
          </tg>
@@ -9134,7 +9100,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">eristää</t>
             <xg>
-               <x>Pasienten ble isolert fra de andre.</x><!-- _oc -->
+               <x>Pasienten ble isolert fra de andre.</x>
                <xt>Potilas eristettiin muista.</xt>
             </xg>
          </tg>
@@ -9158,7 +9124,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">intoilla</t>
             <xg>
-               <x>Hun ivret for den nye planen.</x><!-- _oc -->
+               <x>Hun ivret for den nye planen.</x>
                <xt>Hän intoili uudesta suunnitelmasta.</xt>
             </xg>
          </tg>
@@ -9272,7 +9238,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">säätää</t>
             <xg>
-               <x>Hun justerte temperaturen til tjue grader.</x><!-- _oc -->
+               <x>Hun justerte temperaturen til tjue grader.</x>
                <xt>Hän sääti lämpötilan kahteenkymmeneen asteeseen.</xt>
             </xg>
          </tg>
@@ -9360,7 +9326,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">heittäytyä</t>
             <xg>
-               <x>Hun kastet seg inn i debatten.</x><!-- _oc -->
+               <x>Hun kastet seg inn i debatten.</x>
                <xt>Hän heittäytyi mukaan keskusteluun.</xt>
             </xg>
          </tg>
@@ -9428,7 +9394,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">taistella</t>
             <xg>
-               <x>De kjempet mot fattigdom.</x><!-- _oc -->
+               <x>De kjempet mot fattigdom.</x>
                <xt>He taistelivat köyhyyttä vastaan.</xt>
             </xg>
          </tg>
@@ -9462,7 +9428,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tuntua</t>
             <xg>
-               <x>Stoffet kjennes mykt.</x><!-- _oc -->
+               <x>Stoffet kjennes mykt.</x>
                <xt>Kangas tuntuu pehmeältä.</xt>
             </xg>
          </tg>
@@ -9521,7 +9487,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kannella</t>
             <xg>
-               <x>Han klaget på klassekameraten til læreren.</x><!-- _oc -->
+               <x>Han klaget på klassekameraten til læreren.</x>
                <xt>Hän kanteli luokkatoveristaan opettajalle.</xt>
             </xg>
          </tg>
@@ -9535,7 +9501,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valittaa</t>
             <xg>
-               <x>Naboene klaget over støyen.</x><!-- _oc -->
+               <x>Naboene klaget over støyen.</x>
                <xt>Naapurit valittivat melusta.</xt>
             </xg>
          </tg>
@@ -9559,7 +9525,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">selvitä</t>
             <xg>
-               <x>Bildet klarnet for meg etter samtalen.</x><!-- _oc -->
+               <x>Bildet klarnet for meg etter samtalen.</x>
                <xt>Asia selvisi minulle keskustelun jälkeen.</xt>
             </xg>
          </tg>
@@ -9583,7 +9549,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kiivetä</t>
             <xg>
-               <x>Katten klatret opp i treet.</x><!-- _oc -->
+               <x>Katten klatret opp i treet.</x>
                <xt>Kissa kiipesi puuhun.</xt>
             </xg>
          </tg>
@@ -9597,8 +9563,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kivuta</t>
             <xg>
-               <x>Vi klatret opp på taket.</x><!-- _oc -->
-               <xt>Kivusimme katolle.</xt>
+               <x>Vi skal klatre opp på taket.</x>
+               <xt>Aiomme kivuta katolle.</xt>
             </xg>
          </tg>
       </mg>
@@ -9611,7 +9577,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">riisuuntua</t>
             <xg>
-               <x>Han kledde av seg til undertøyet.</x><!-- _oc -->
+               <x>Han kledde av seg til undertøyet.</x>
                <xt>Hän riisuuntui alusvaatteisilleen.</xt>
             </xg>
          </tg>
@@ -9625,7 +9591,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pukeutua</t>
             <xg>
-               <x>Hun kledde på seg en varm jakke.</x><!-- _oc -->
+               <x>Hun kledde på seg en varm jakke.</x>
                <xt>Hän pukeutui lämpimään takkiin.</xt>
             </xg>
          </tg>
@@ -9848,7 +9814,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">liittyä</t>
             <xg>
-               <x>Hun knyttet seg til en lokal gruppe.</x><!-- _oc -->
+               <x>Hun knyttet seg til en lokal gruppe.</x>
                <xt>Hän liittyi paikalliseen ryhmään.</xt>
             </xg>
          </tg>
@@ -9882,7 +9848,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kytkeytyä</t>
             <xg>
-               <x>Telefonen koblet seg til nettet.</x><!-- _oc -->
+               <x>Telefonen koblet seg til nettet.</x>
                <xt>Puhelin kytkeytyi verkkoon.</xt>
             </xg>
          </tg>
@@ -9921,7 +9887,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">törmätä</t>
             <xg>
-               <x>Bilen kolliderte med en buss.</x><!-- _oc -->
+               <x>Bilen kolliderte med en buss.</x>
                <xt>Auto törmäsi bussiin.</xt>
             </xg>
          </tg>
@@ -9945,7 +9911,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">koskea</t>
             <xg>
-               <x>Jeg kom borti den varme plata.</x><!-- _oc -->
+               <x>Jeg kom borti den varme plata.</x>
                <xt>Koskin vahingossa kuumaan levyyn.</xt>
             </xg>
          </tg>
@@ -9959,7 +9925,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kotiutua</t>
             <xg>
-               <x>Hun kom hjem fra sykehuset i går.</x><!-- _oc -->
+               <x>Hun kom hjem fra sykehuset i går.</x>
                <xt>Hän kotiutui sairaalasta eilen.</xt>
             </xg>
          </tg>
@@ -9983,7 +9949,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">toipua</t>
             <xg>
-               <x>Han kom seg etter operasjonen.</x><!-- _oc -->
+               <x>Han kom seg etter operasjonen.</x>
                <xt>Hän toipui leikkauksesta.</xt>
             </xg>
          </tg>
@@ -10006,10 +9972,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">päätyä</t>
-            <xg>
-               <x>Saken kom til å bli behandlet i retten.</x><!-- _oc -->
-               <xt>Asia päätyi oikeuden käsiteltäväksi.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -10041,7 +10003,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kommunikoida</t>
             <xg>
-               <x>Vi kommuniserer med kundene på e-post.</x><!-- _oc -->
+               <x>Vi kommuniserer med kundene på e-post.</x>
                <xt>Kommunikoimme asiakkaiden kanssa sähköpostitse.</xt>
             </xg>
          </tg>
@@ -10165,7 +10127,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kilpailla</t>
             <xg>
-               <x>De konkurrerer om førsteplassen.</x><!-- _oc -->
+               <x>De konkurrerer om førsteplassen.</x>
                <xt>He kilpailevat ykkössijasta.</xt>
             </xg>
          </tg>
@@ -10179,7 +10141,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kisata</t>
             <xg>
-               <x>De konkurrerer om en plass på laget.</x><!-- _oc -->
+               <x>De konkurrerer om en plass på laget.</x>
                <xt>He kisaavat paikasta joukkueessa.</xt>
             </xg>
          </tg>
@@ -10193,7 +10155,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">otella</t>
             <xg>
-               <x>De konkurrerte om tittelen.</x><!-- _oc -->
+               <x>De konkurrerte om tittelen.</x>
                <xt>He ottelivat mestaruudesta.</xt>
             </xg>
          </tg>
@@ -10207,7 +10169,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">keskittyä</t>
             <xg>
-               <x>Jeg må konsentrere meg om arbeidet.</x><!-- _oc -->
+               <x>Jeg må konsentrere meg om arbeidet.</x>
                <xt>Minun on keskityttävä työhön.</xt>
             </xg>
          </tg>
@@ -10241,7 +10203,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">neuvotella</t>
             <xg>
-               <x>Vi konsulterte en jurist om saken.</x><!-- _oc -->
+               <x>Vi konsulterte en jurist om saken.</x>
                <xt>Neuvottelimme asiasta juristin kanssa.</xt>
             </xg>
          </tg>
@@ -10333,7 +10295,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">inttää</t>
             <xg>
-               <x>De kranglet om hvem som hadde rett.</x><!-- _oc -->
+               <x>De kranglet om hvem som hadde rett.</x>
                <xt>He inttivät siitä, kuka oli oikeassa.</xt>
             </xg>
          </tg>
@@ -10347,7 +10309,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">riidellä</t>
             <xg>
-               <x>De kranglet om pengene.</x><!-- _oc -->
+               <x>De kranglet om pengene.</x>
                <xt>He riitelivät rahoista.</xt>
             </xg>
          </tg>
@@ -10491,7 +10453,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">huipentua</t>
             <xg>
-               <x>Festivalen kulminerte i en stor konsert.</x><!-- _oc -->
+               <x>Festivalen kulminerte i en stor konsert.</x>
                <xt>Festivaali huipentui suureen konserttiin.</xt>
             </xg>
          </tg>
@@ -10550,7 +10512,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ilmoittaa</t>
             <xg>
-               <x>Kommunen kunngjorde at veien skulle stenges.</x><!-- _oc -->
+               <x>Kommunen kunngjorde at veien skulle stenges.</x>
                <xt>Kunta ilmoitti tien sulkemisesta.</xt>
             </xg>
          </tg>
@@ -10574,7 +10536,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pätevöityä</t>
             <xg>
-               <x>Hun kvalifiserte seg som lærer.</x><!-- _oc -->
+               <x>Hun kvalifiserte seg som lærer.</x>
                <xt>Hän pätevöityi opettajaksi.</xt>
             </xg>
          </tg>
@@ -10793,7 +10755,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">paikata</t>
             <xg>
-               <x>Hun lappet hullet med en tøybit.</x><!-- _oc -->
+               <x>Hun lappet hullet med en tøybit.</x>
                <xt>Hän paikkasi reiän kangastilkulla.</xt>
             </xg>
          </tg>
@@ -10847,7 +10809,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tekeytyä</t>
             <xg>
-               <x>Han lot som om han var syk.</x><!-- _oc -->
+               <x>Han lot som om han var syk.</x>
                <xt>Hän tekeytyi sairaaksi.</xt>
             </xg>
          </tg>
@@ -10871,7 +10833,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">nauraa</t>
             <xg>
-               <x>De lo av vitsen.</x><!-- _oc -->
+               <x>De lo av vitsen.</x>
                <xt>He nauroivat vitsille.</xt>
             </xg>
          </tg>
@@ -10995,7 +10957,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">asettua</t>
             <xg>
-               <x>Katten la seg på sofaen.</x><!-- _oc -->
+               <x>Katten la seg på sofaen.</x>
                <xt>Kissa asettui sohvalle.</xt>
             </xg>
          </tg>
@@ -11039,7 +11001,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vuokrata</t>
             <xg>
-               <x>Vi leide hytta av en venn.</x><!-- _oc -->
+               <x>Vi leide hytta av en venn.</x>
                <xt>Vuokrasimme mökin ystävältä.</xt>
             </xg>
          </tg>
@@ -11053,8 +11015,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">leikkiä</t>
             <xg>
-               <x>Barnet lekte med dukka.</x><!-- _oc -->
-               <xt>Lapsi leikki nukella.</xt>
+               <x>Barnet liker å leike med dukka.</x>
+               <xt>Lapsi leikkii mielellään nukella.</xt>
             </xg>
          </tg>
       </mg>
@@ -11087,7 +11049,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">nojata</t>
             <xg>
-               <x>Hun lente seg mot veggen.</x><!-- _oc -->
+               <x>Hun lente seg mot veggen.</x>
                <xt>Hän nojasi seinään.</xt>
             </xg>
          </tg>
@@ -11101,7 +11063,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">nojautua</t>
             <xg>
-               <x>Han lente seg mot gelenderet.</x><!-- _oc -->
+               <x>Han lente seg mot gelenderet.</x>
                <xt>Hän nojautui kaiteeseen.</xt>
             </xg>
          </tg>
@@ -11115,7 +11077,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">haikailla</t>
             <xg>
-               <x>Hun lengtet etter barndomshjemmet.</x><!-- _oc -->
+               <x>Hun lengtet etter barndomshjemmet.</x>
                <xt>Hän haikaili lapsuudenkotinsa perään.</xt>
             </xg>
          </tg>
@@ -11159,7 +11121,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">elää</t>
             <xg>
-               <x>De lever av fiske.</x><!-- _oc -->
+               <x>De lever av fiske.</x>
                <xt>He elävät kalastuksesta.</xt>
             </xg>
          </tg>
@@ -11173,7 +11135,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kärsiä</t>
             <xg>
-               <x>Hun lider av migrene.</x><!-- _oc -->
+               <x>Hun lider av migrene.</x>
                <xt>Hän kärsii migreenistä.</xt>
             </xg>
          </tg>
@@ -11187,7 +11149,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kärsiä</t>
             <xg>
-               <x>Avlingene led under tørken.</x><!-- _oc -->
+               <x>Avlingene led under tørken.</x>
                <xt>Sato kärsi kuivuudesta.</xt>
             </xg>
          </tg>
@@ -11231,7 +11193,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tykätä</t>
             <xg>
-               <x>Jeg liker deg.</x><!-- _oc -->
+               <x>Jeg liker deg.</x>
                <xt>Tykkään sinusta.</xt>
             </xg>
          </tg>
@@ -11245,7 +11207,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">rinnastaa</t>
             <xg>
-               <x>Hun likestilte forslaget med et forbud.</x><!-- _oc -->
+               <x>Hun likestilte forslaget med et forbud.</x>
                <xt>Hän rinnasti ehdotuksen kieltoon.</xt>
             </xg>
          </tg>
@@ -11279,7 +11241,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">luetella</t>
             <xg>
-               <x>Hun listet opp grunnene til avslaget for oss.</x><!-- _oc -->
+               <x>Hun listet opp grunnene til avslaget for oss.</x>
                <xt>Hän luetteli meille hylkäyksen syyt.</xt>
             </xg>
          </tg>
@@ -11463,7 +11425,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valehdella</t>
             <xg>
-               <x>Han løy for foreldrene sine om hvor han hadde vært.</x><!-- _oc -->
+               <x>Han løy for foreldrene sine om hvor han hadde vært.</x>
                <xt>Hän valehteli vanhemmilleen siitä, missä oli ollut.</xt>
             </xg>
          </tg>
@@ -11477,7 +11439,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">menestyä</t>
             <xg>
-               <x>Hun lyktes i næringslivet.</x><!-- _oc -->
+               <x>Hun lyktes i næringslivet.</x>
                <xt>Hän menestyi liike-elämässä.</xt>
             </xg>
          </tg>
@@ -11491,7 +11453,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">onnistua</t>
             <xg>
-               <x>Hun lyktes med forsøket.</x><!-- _oc -->
+               <x>Hun lyktes med forsøket.</x>
                <xt>Hän onnistui kokeessa.</xt>
             </xg>
          </tg>
@@ -11575,7 +11537,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">lainata</t>
             <xg>
-               <x>Jeg lånte bort boka til en venn.</x><!-- _oc -->
+               <x>Jeg lånte bort boka til en venn.</x>
                <xt>Lainasin kirjan ystävälleni.</xt>
             </xg>
          </tg>
@@ -11589,7 +11551,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">lainata</t>
             <xg>
-               <x>Jeg lånte boka av en venn.</x><!-- _oc -->
+               <x>Jeg lånte boka av en venn.</x>
                <xt>Lainasin kirjan ystävältäni.</xt>
             </xg>
          </tg>
@@ -11613,7 +11575,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kouluttaa</t>
             <xg>
-               <x>De lærer henne opp til å bli sjåfør.</x><!-- _oc -->
+               <x>De lærer henne opp til å bli sjåfør.</x>
                <xt>He kouluttavat hänet kuljettajaksi.</xt>
             </xg>
          </tg>
@@ -11737,7 +11699,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">irrottaa</t>
             <xg>
-               <x>Hun løste båten fra brygga.</x><!-- _oc -->
+               <x>Hun løste båten fra brygga.</x>
                <xt>Hän irrotti veneen laiturista.</xt>
             </xg>
          </tg>
@@ -11771,7 +11733,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">irrottaa</t>
             <xg>
-               <x>Han løsrev bildet fra rammen.</x><!-- _oc -->
+               <x>Han løsgjorde bildet fra rammen.</x>
                <xt>Hän irrotti kuvan kehyksestä.</xt>
             </xg>
          </tg>
@@ -11795,7 +11757,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">irrota</t>
             <xg>
-               <x>Knappen løsnet fra jakka.</x><!-- _oc -->
+               <x>Knappen løsnet fra jakka.</x>
                <xt>Nappi irtosi takista.</xt>
             </xg>
          </tg>
@@ -11809,7 +11771,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">irtaantua</t>
             <xg>
-               <x>Båten løsnet fra brygga.</x><!-- _oc -->
+               <x>Båten løsnet fra brygga.</x>
                <xt>Vene irtaantui laiturista.</xt>
             </xg>
          </tg>
@@ -11823,7 +11785,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">lohjeta</t>
             <xg>
-               <x>En bit løsnet fra steinen.</x><!-- _oc -->
+               <x>En bit løsnet fra steinen.</x>
                <xt>Kivestä lohkesi pala.</xt>
             </xg>
          </tg>
@@ -11877,7 +11839,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">puuttua</t>
             <xg>
-               <x>Jeg mangler nøkkelen.</x><!-- _oc -->
+               <x>Jeg mangler nøkkelen.</x>
                <xt>Minulta puuttuu avain.</xt>
             </xg>
          </tg>
@@ -11911,8 +11873,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">syrjäytyä</t>
             <xg>
-               <x>Flere unge blir marginalisert i arbeidslivet.</x><!-- _oc -->
-               <xt>Yhä useampi nuori syrjäytyy työelämästä.</xt>
+               <x>Flere unge risikerer å marginaliseres i arbeidslivet.</x>
+               <xt>Yhä useampi nuori on vaarassa syrjäytyä työelämästä.</xt>
             </xg>
          </tg>
       </mg>
@@ -11955,7 +11917,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">viitata</t>
             <xg>
-               <x>Symbolet markerer en fotnote.</x><!-- _oc -->
+               <x>Symbolet markerer en fotnote.</x>
                <xt>Merkki viittaa alaviitteeseen.</xt>
             </xg>
          </tg>
@@ -12009,7 +11971,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ilmoittaa</t>
             <xg>
-               <x>Hun meddelte oss at møtet var avlyst.</x><!-- _oc -->
+               <x>Hun meddelte oss at møtet var avlyst.</x>
                <xt>Hän ilmoitti meille kokouksen perumisesta.</xt>
             </xg>
          </tg>
@@ -12023,7 +11985,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tiedottaa</t>
             <xg>
-               <x>Kommunen meddelte innbyggerne at veien var stengt.</x><!-- _oc -->
+               <x>Kommunen meddelte innbyggerne at veien var stengt.</x>
                <xt>Kunta tiedotti asukkaille tien sulkemisesta.</xt>
             </xg>
          </tg>
@@ -12037,7 +11999,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">viestiä</t>
             <xg>
-               <x>Ledelsen meddelte de ansatte at det ville bli endringer.</x><!-- _oc -->
+               <x>Ledelsen meddelte de ansatte at det ville bli endringer.</x>
                <xt>Johto viesti työntekijöille tulevista muutoksista.</xt>
             </xg>
          </tg>
@@ -12081,8 +12043,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ilmiantaa</t>
             <xg>
-               <x>Hun meldte svindleren til politiet.</x><!-- _oc -->
-               <xt>Hän ilmiantoi huijarin poliisille.</xt>
+               <x>Hun meldte svindleren til myndighetene.</x>
+               <xt>Hän ilmiantoi huijarin viranomaisille.</xt>
             </xg>
          </tg>
       </mg>
@@ -12165,7 +12127,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">muistua</t>
             <xg>
-               <x>Jeg mintes plutselig navnet hennes.</x><!-- _oc -->
+               <x>Jeg mintes plutselig navnet hennes.</x>
                <xt>Hänen nimensä muistui yhtäkkiä mieleeni.</xt>
             </xg>
          </tg>
@@ -12229,8 +12191,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">epäonnistua</t>
             <xg>
-               <x>Vi mislyktes med forsøket.</x><!-- _oc -->
-               <xt>Epäonnistuimme kokeessa.</xt>
+               <x>De kan mislykkes med forsøket.</x>
+               <xt>He voivat epäonnistua kokeessa.</xt>
             </xg>
          </tg>
       </mg>
@@ -12269,7 +12231,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">epäillä</t>
             <xg>
-               <x>Politiet mistenker ham for tyveri.</x><!-- _oc -->
+               <x>Politiet mistenker ham for tyveri.</x>
                <xt>Poliisi epäilee häntä varkaudesta.</xt>
             </xg>
          </tg>
@@ -12283,7 +12245,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">syyttää</t>
             <xg>
-               <x>Han beskyldte meg for å lyve.</x><!-- _oc -->
+               <x>Han beskyldte meg for å lyve.</x>
                <xt>Hän syytti minua valehtelusta.</xt>
             </xg>
          </tg>
@@ -12501,7 +12463,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vietellä</t>
             <xg>
-               <x>Han forførte henne med smiger.</x><!-- _oc -->
+               <x>Han forførte henne med smiger.</x>
                <xt>Hän vietteli naisen imartelulla.</xt>
             </xg>
          </tg>
@@ -12535,7 +12497,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kieltäytyä</t>
             <xg>
-               <x>Hun nektet å ta imot pengene.</x><!-- _oc -->
+               <x>Hun nektet å ta imot pengene.</x>
                <xt>Hän kieltäytyi ottamasta rahoja vastaan.</xt>
             </xg>
          </tg>
@@ -12619,8 +12581,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">nauttia</t>
             <xg>
-               <x>Vi nøt utsikten.</x><!-- _oc -->
-               <xt>Nautimme maisemasta.</xt>
+               <x>Her kan vi nyte utsikten fra toppen.</x>
+               <xt>Täällä voimme nauttia huipulta avautuvasta näköalasta.</xt>
             </xg>
          </tg>
       </mg>
@@ -12653,7 +12615,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ulottua</t>
             <xg>
-               <x>Gjerdet når helt ned til veien.</x><!-- _oc -->
+               <x>Gjerdet når helt ned til veien.</x>
                <xt>Aita ulottuu tielle asti.</xt>
             </xg>
          </tg>
@@ -12707,7 +12669,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tyytyä</t>
             <xg>
-               <x>Vi nøyde oss med et enkelt måltid.</x><!-- _oc -->
+               <x>Vi nøyde oss med et enkelt måltid.</x>
                <xt>Tyydyimme yksinkertaiseen ateriaan.</xt>
             </xg>
          </tg>
@@ -12811,7 +12773,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">seurustella</t>
             <xg>
-               <x>Hun omgås folk fra mange land.</x><!-- _oc -->
+               <x>Hun omgås folk fra mange land.</x>
                <xt>Hän seurustelee eri maista kotoisin olevien ihmisten kanssa.</xt>
             </xg>
          </tg>
@@ -12825,7 +12787,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">menehtyä</t>
             <xg>
-               <x>Han omkom i en ulykke.</x><!-- _oc -->
+               <x>Han omkom i en ulykke.</x>
                <xt>Hän menehtyi onnettomuudessa.</xt>
             </xg>
          </tg>
@@ -12968,10 +12930,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kehoittaa</t>
-            <xg>
-               <x>Legen oppfordret ham til å hvile.</x><!-- _oc -->
-               <xt>Lääkäri kehotti häntä lepäämään.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -12983,7 +12941,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kehottaa</t>
             <xg>
-               <x>Politiet oppfordret oss til å vente.</x><!-- _oc -->
+               <x>Politiet oppfordret oss til å vente.</x>
                <xt>Poliisi kehotti meitä odottamaan.</xt>
             </xg>
          </tg>
@@ -12997,7 +12955,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">käyttäytyä</t>
             <xg>
-               <x>Han oppførte seg som et barn.</x><!-- _oc -->
+               <x>Han oppførte seg som et barn.</x>
                <xt>Hän käyttäytyi kuin lapsi.</xt>
             </xg>
          </tg>
@@ -13121,8 +13079,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">koitua</t>
             <xg>
-               <x>Forsinkelsen førte til ekstra utgifter for oss.</x><!-- _oc -->
-               <xt>Viivästyksestä koitui meille lisäkuluja.</xt>
+               <x>Det kan oppstå ekstra utgifter for oss ved en forsinkelse.</x>
+               <xt>Viivästyksestä voi koitua meille lisäkuluja.</xt>
             </xg>
          </tg>
       </mg>
@@ -13135,8 +13093,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">esiintyä</t>
             <xg>
-               <x>Hun opptrådte som gjestesolist.</x><!-- _oc -->
-               <xt>Hän esiintyi vierailevana solistina.</xt>
+               <x>Hun skal opptre som gjestesolist.</x>
+               <xt>Hän esiintyy vierailevana solistina.</xt>
             </xg>
          </tg>
       </mg>
@@ -13219,7 +13177,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vakuuttua</t>
             <xg>
-               <x>Hun ble overbevist om at planen kunne fungere.</x><!-- _oc -->
+               <x>Hun ble overbevist om at planen kunne fungere.</x>
                <xt>Hän vakuuttui suunnitelman toimivuudesta.</xt>
             </xg>
          </tg>
@@ -13253,7 +13211,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">antautua</t>
             <xg>
-               <x>De overga seg til politiet.</x><!-- _oc -->
+               <x>De overga seg til politiet.</x>
                <xt>He antautuivat poliisille.</xt>
             </xg>
          </tg>
@@ -13267,7 +13225,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">luovuttaa</t>
             <xg>
-               <x>De overga dokumentene til politiet.</x><!-- _oc -->
+               <x>De overga dokumentene til politiet.</x>
                <xt>He luovuttivat asiakirjat poliisille.</xt>
             </xg>
          </tg>
@@ -13341,7 +13299,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kääntää</t>
             <xg>
-               <x>Hun oversatte brevet til finsk.</x><!-- _oc -->
+               <x>Hun oversatte brevet til finsk.</x>
                <xt>Hän käänsi kirjeen suomeksi.</xt>
             </xg>
          </tg>
@@ -13365,7 +13323,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ylipuhua</t>
             <xg>
-               <x>De overtalte meg til å bli med.</x><!-- _oc -->
+               <x>De overtalte meg til å bli med.</x>
                <xt>He ylipuhuivat minut lähtemään mukaan.</xt>
             </xg>
          </tg>
@@ -13499,7 +13457,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">soveltua</t>
             <xg>
-               <x>Rommet passer til møter.</x><!-- _oc -->
+               <x>Rommet passer til møter.</x>
                <xt>Huone soveltuu kokouksiin.</xt>
             </xg>
          </tg>
@@ -13513,7 +13471,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">viitata</t>
             <xg>
-               <x>Hun pekte på et tidligere vedtak som begrunnelse.</x><!-- _oc -->
+               <x>Hun pekte på et tidligere vedtak som begrunnelse.</x>
                <xt>Hän viittasi perusteluissaan aiempaan päätökseen.</xt>
             </xg>
          </tg>
@@ -13630,7 +13588,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kärsiä</t>
             <xg>
-               <x>Pasienten lider av søvnløshet.</x><!-- _oc -->
+               <x>Pasienten lider av søvnløshet.</x>
                <xt>Potilas kärsii unettomuudesta.</xt>
             </xg>
          </tg>
@@ -13794,7 +13752,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">saarnata</t>
             <xg>
-               <x>Presten prekte om tilgivelse.</x><!-- _oc -->
+               <x>Presten prekte om tilgivelse.</x>
                <xt>Pappi saarnasi anteeksiannosta.</xt>
             </xg>
          </tg>
@@ -13808,7 +13766,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">esitellä</t>
             <xg>
-               <x>Hun presenterte kollegaen sin for oss.</x><!-- _oc -->
+               <x>Hun presenterte kollegaen sin for oss.</x>
                <xt>Hän esitteli työtoverinsa meille.</xt>
             </xg>
          </tg>
@@ -13852,7 +13810,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">painostaa</t>
             <xg>
-               <x>De presset ham til å si opp.</x><!-- _oc -->
+               <x>De presset ham til å si opp.</x>
                <xt>He painostivat häntä irtisanoutumaan.</xt>
             </xg>
          </tg>
@@ -13936,7 +13894,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">protestoida</t>
             <xg>
-               <x>De protesterte mot vedtaket.</x><!-- _oc -->
+               <x>De protesterte mot vedtaket.</x>
                <xt>He protestoivat päätöstä vastaan.</xt>
             </xg>
          </tg>
@@ -13960,7 +13918,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tinkiä</t>
             <xg>
-               <x>Hun prutet på prisen.</x><!-- _oc -->
+               <x>Hun prutet på prisen.</x>
                <xt>Hän tinki hinnasta.</xt>
             </xg>
          </tg>
@@ -14164,7 +14122,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vedota</t>
             <xg>
-               <x>Han påberopte seg taushetsplikten.</x><!-- _oc -->
+               <x>Han påberopte seg taushetsplikten.</x>
                <xt>Hän vetosi vaitiolovelvollisuuteen.</xt>
             </xg>
          </tg>
@@ -14178,7 +14136,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valittaa</t>
             <xg>
-               <x>Hun påklaget vedtaket.</x><!-- _oc -->
+               <x>Hun påklaget vedtaket.</x>
                <xt>Hän valitti päätöksestä.</xt>
             </xg>
          </tg>
@@ -14202,7 +14160,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">määrätä</t>
             <xg>
-               <x>Retten påla selskapet å betale erstatning.</x><!-- _oc -->
+               <x>Retten påla selskapet å betale erstatning.</x>
                <xt>Oikeus määräsi yrityksen maksamaan korvauksia.</xt>
             </xg>
          </tg>
@@ -14226,8 +14184,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">muistuttaa</t>
             <xg>
-               <x>Hun påminnet oss om fristen.</x><!-- _oc -->
-               <xt>Hän muistutti meitä määräajasta.</xt>
+               <x>Hun ville påminne oss om fristen.</x>
+               <xt>Hän halusi muistuttaa meitä määräajasta.</xt>
             </xg>
          </tg>
       </mg>
@@ -14260,7 +14218,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">moittia</t>
             <xg>
-               <x>Han påtalte at de kom for sent.</x><!-- _oc -->
+               <x>Han påtalte at de kom for sent.</x>
                <xt>Hän moitti heitä myöhästymisestä.</xt>
             </xg>
          </tg>
@@ -14314,7 +14272,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">raportoida</t>
             <xg>
-               <x>Hun rapporterte om skadene.</x><!-- _oc -->
+               <x>Hun rapporterte om skadene.</x>
                <xt>Hän raportoi vahingoista.</xt>
             </xg>
          </tg>
@@ -14382,7 +14340,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">reagoida</t>
             <xg>
-               <x>Hvordan reagerte hun på nyheten?</x><!-- _oc -->
+               <x>Hvordan reagerte hun på nyheten?</x>
                <xt>Miten hän reagoi uutiseen?</xt>
             </xg>
          </tg>
@@ -14476,7 +14434,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ilmoittautua</t>
             <xg>
-               <x>Jeg registrerte meg til kurset.</x><!-- _oc -->
+               <x>Jeg registrerte meg til kurset.</x>
                <xt>Ilmoittauduin kurssille.</xt>
             </xg>
          </tg>
@@ -14530,7 +14488,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">laskea</t>
             <xg>
-               <x>Vi regnet utgiftene inn i budsjettet.</x><!-- _oc -->
+               <x>Vi regnet utgiftene inn i budsjettet.</x>
                <xt>Laskimme menot mukaan budjettiin.</xt>
             </xg>
          </tg>
@@ -14670,7 +14628,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ylettää</t>
             <xg>
-               <x>Jeg rekker ikke opp til øverste hylle.</x><!-- _oc -->
+               <x>Jeg rekker ikke opp til øverste hylle.</x>
                <xt>En yletä ylimmälle hyllylle.</xt>
             </xg>
          </tg>
@@ -14884,7 +14842,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kohdistua</t>
             <xg>
-               <x>Kritikken retter seg mot ledelsen.</x><!-- _oc -->
+               <x>Kritikken retter seg mot ledelsen.</x>
                <xt>Kritiikki kohdistuu johtoon.</xt>
             </xg>
          </tg>
@@ -14898,7 +14856,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suuntautua</t>
             <xg>
-               <x>Kampanjen retter seg mot unge velgere.</x><!-- _oc -->
+               <x>Kampanjen retter seg mot unge velgere.</x>
                <xt>Kampanja suuntautuu nuoriin äänestäjiin.</xt>
             </xg>
          </tg>
@@ -14952,7 +14910,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">palautua</t>
             <xg>
-               <x>Pakka kom i retur til avsenderen.</x><!-- _oc -->
+               <x>Pakka ble returnert til avsenderen.</x>
                <xt>Paketti palautui lähettäjälle.</xt>
             </xg>
          </tg>
@@ -15016,7 +14974,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">soitella</t>
             <xg>
-               <x>Hun ringer ofte til mora si.</x><!-- _oc -->
+               <x>Hun ringer ofte til mora si.</x>
                <xt>Hän soittelee usein äidilleen.</xt>
             </xg>
          </tg>
@@ -15030,7 +14988,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">soittaa</t>
             <xg>
-               <x>Jeg ringte legen.</x><!-- _oc -->
+               <x>Jeg ringte legen.</x>
                <xt>Soitin lääkärille.</xt>
             </xg>
          </tg>
@@ -15225,7 +15183,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suistua</t>
             <xg>
-               <x>Bilen rullet av veien.</x><!-- _oc -->
+               <x>Bilen rullet av veien.</x>
                <xt>Auto suistui tieltä.</xt>
             </xg>
          </tg>
@@ -15374,7 +15332,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">neuvotella</t>
             <xg>
-               <x>Hun rådførte seg med en jurist.</x><!-- _oc -->
+               <x>Hun rådførte seg med en jurist.</x>
                <xt>Hän neuvotteli juristin kanssa.</xt>
             </xg>
          </tg>
@@ -15408,7 +15366,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">karata</t>
             <xg>
-               <x>Fangen rømte fra fengselet.</x><!-- _oc -->
+               <x>Fangen rømte fra fengselet.</x>
                <xt>Vanki karkasi vankilasta.</xt>
             </xg>
          </tg>
@@ -15443,7 +15401,7 @@ For the full license text, see the link above.</lic>
                <xt>Katso, mutta älä koske!</xt>
             </xg>
             <xg>
-               <x>Ikke rør glasset.</x><!-- _oc -->
+               <x>Ikke rør glasset.</x>
                <xt>Älä koske lasiin.</xt>
             </xg>
          </tg>
@@ -15557,7 +15515,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kasautua</t>
             <xg>
-               <x>Arbeidet samlet seg opp for henne.</x><!-- _oc -->
+               <x>Arbeidet samlet seg opp for henne.</x>
                <xt>Työt kasautuivat hänelle.</xt>
             </xg>
          </tg>
@@ -15571,7 +15529,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kertyä</t>
             <xg>
-               <x>Det samlet seg støv på hylla.</x><!-- _oc -->
+               <x>Det samlet seg opp støv på hylla.</x>
                <xt>Hyllylle kertyi pölyä.</xt>
             </xg>
          </tg>
@@ -15634,10 +15592,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">koostua</t>
-            <xg>
-               <x>Gruppa består av fem medlemmer.</x><!-- _oc -->
-               <xt>Ryhmä koostuu viidestä jäsenestä.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -15649,7 +15603,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">verrata</t>
             <xg>
-               <x>Hun sammenlignet resultatet med fjorårets.</x><!-- _oc -->
+               <x>Hun sammenlignet resultatet med fjorårets.</x>
                <xt>Hän vertasi tulosta viimevuotiseen.</xt>
             </xg>
          </tg>
@@ -15663,7 +15617,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vertailla</t>
             <xg>
-               <x>Vi sammenlignet årets priser med fjorårets.</x><!-- _oc -->
+               <x>Vi sammenliknet årets priser med fjorårets.</x>
                <xt>Vertailimme tämän vuoden hintoja viime vuoden hintoihin.</xt>
             </xg>
          </tg>
@@ -15677,7 +15631,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">puhella</t>
             <xg>
-               <x>Hun samtalte med naboen om hagen.</x><!-- _oc -->
+               <x>Hun samtalte med naboen om hagen.</x>
                <xt>Hän puheli naapurin kanssa puutarhasta.</xt>
             </xg>
          </tg>
@@ -15711,7 +15665,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">panostaa</t>
             <xg>
-               <x>Kommunen satser på kollektivtransport.</x><!-- _oc -->
+               <x>Kommunen satser på kollektivtransport.</x>
                <xt>Kunta panostaa joukkoliikenteeseen.</xt>
             </xg>
          </tg>
@@ -15725,7 +15679,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">satsata</t>
             <xg>
-               <x>De satser på ungdomsarbeid.</x><!-- _oc -->
+               <x>De satser på ungdomsarbeid.</x>
                <xt>He satsaavat nuorisotyöhön.</xt>
             </xg>
          </tg>
@@ -15809,7 +15763,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">lähettää</t>
             <xg>
-               <x>Jeg sendte henne et bilde.</x><!-- _oc -->
+               <x>Jeg sendte henne et bilde.</x>
                <xt>Lähetin hänelle kuvan.</xt>
             </xg>
          </tg>
@@ -15837,7 +15791,7 @@ For the full license text, see the link above.</lic>
                <xt>Hallitus alentaa pienituloisten päivähoitomaksuja.</xt>
             </xg>
             <xg>
-               <x>De senket prisen til ti euro.</x><!-- _oc -->
+               <x>De senket prisen til ti euro.</x>
                <xt>He alensivat hinnan kymmeneen euroon.</xt>
             </xg>
          </tg>
@@ -15881,8 +15835,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">eristää</t>
             <xg>
-               <x>De separerte kalven fra mora.</x><!-- _oc -->
-               <xt>He eristivät vasikan emästään.</xt>
+               <x>De separerte de syke kalvene fra de friske.</x>
+               <xt>He eristivät sairaat vasikat terveistä.</xt>
             </xg>
          </tg>
       </mg>
@@ -15894,10 +15848,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">erota</t>
-            <xg>
-               <x>Hun ble separert fra mannen sin.</x><!-- _oc -->
-               <xt>Hän erosi miehestään.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -15919,7 +15869,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kiinnittää</t>
             <xg>
-               <x>Han satte kroken fast i veggen.</x><!-- _oc -->
+               <x>Han satte kroken fast i veggen.</x>
                <xt>Hän kiinnitti koukun seinään.</xt>
             </xg>
          </tg>
@@ -15953,7 +15903,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">perehtyä</t>
             <xg>
-               <x>Hun satte seg inn i regelverket.</x><!-- _oc -->
+               <x>Hun satte seg inn i regelverket.</x>
                <xt>Hän perehtyi sääntöihin.</xt>
             </xg>
          </tg>
@@ -16067,7 +16017,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sanoa</t>
             <xg>
-               <x>Hva sa hun om planen?</x><!-- _oc -->
+               <x>Hva sa hun om planen?</x>
                <xt>Mitä hän sanoi suunnitelmasta?</xt>
             </xg>
          </tg>
@@ -16091,7 +16041,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">rinnastaa</t>
             <xg>
-               <x>Han sidestilte kritikken med et angrep.</x><!-- _oc -->
+               <x>Han sidestilte kritikken med et angrep.</x>
                <xt>Hän rinnasti arvostelun hyökkäykseen.</xt>
             </xg>
          </tg>
@@ -16145,7 +16095,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tähdätä</t>
             <xg>
-               <x>Hun siktet mot midten av skiva.</x><!-- _oc -->
+               <x>Hun siktet mot midten av skiva.</x>
                <xt>Hän tähtäsi taulun keskelle.</xt>
             </xg>
          </tg>
@@ -16179,7 +16129,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suuttua</t>
             <xg>
-               <x>Hun ble sint på meg.</x><!-- _oc -->
+               <x>Hun ble sint på meg.</x>
                <xt>Hän suuttui minulle.</xt>
             </xg>
          </tg>
@@ -16323,7 +16273,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vaihtaa</t>
             <xg>
-               <x>Hun skiftet til tørre klær.</x><!-- _oc -->
+               <x>Hun skiftet til tørre klær.</x>
                <xt>Hän vaihtoi kuiviin vaatteisiin.</xt>
             </xg>
          </tg>
@@ -16347,7 +16297,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">eriytyä</t>
             <xg>
-               <x>Den nye gruppa skilte seg ut fra hovedgruppa.</x><!-- _oc -->
+               <x>Den nye gruppa skilte seg ut fra hovedgruppa.</x>
                <xt>Uusi ryhmä eriytyi pääryhmästä.</xt>
             </xg>
          </tg>
@@ -16361,7 +16311,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">erottua</t>
             <xg>
-               <x>Den røde døra skiller seg ut fra resten.</x><!-- _oc -->
+               <x>Den røde døra skiller seg ut fra resten.</x>
                <xt>Punainen ovi erottuu muista.</xt>
             </xg>
          </tg>
@@ -16395,8 +16345,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">erota</t>
             <xg>
-               <x>De skilte lag med reisefølget.</x><!-- _oc -->
-               <xt>He erosivat matkaseurueesta.</xt>
+               <x>Hun vil skilles fra mannen sin.</x>
+               <xt>Hän haluaa erota miehestään.</xt>
             </xg>
          </tg>
       </mg>
@@ -16435,7 +16385,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ajoittua</t>
             <xg>
-               <x>Det skjedde mot slutten av 1800-tallet.</x><!-- _oc -->
+               <x>Det skjedde mot slutten av 1800-tallet.</x>
                <xt>Tapahtuma ajoittui 1800-luvun loppupuolelle.</xt>
             </xg>
          </tg>
@@ -16459,7 +16409,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">haukkua</t>
             <xg>
-               <x>Hun skjelte ham ut fordi han kom for sent.</x><!-- _oc -->
+               <x>Hun skjelte ham ut fordi han kom for sent.</x>
                <xt>Hän haukkui miestä myöhästymisestä.</xt>
             </xg>
          </tg>
@@ -16483,7 +16433,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">täristä</t>
             <xg>
-               <x>Han skalv av kulde.</x><!-- _oc -->
+               <x>Han skalv av kulde.</x>
                <xt>Hän tärisi kylmästä.</xt>
             </xg>
          </tg>
@@ -16647,8 +16597,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kauhistua</t>
             <xg>
-               <x>Hun ble forskrekket over nyheten.</x><!-- _oc -->
-               <xt>Hän kauhistui uutisesta.</xt>
+               <x>Hun ble slått av skrekk da hun hørte nyheten.</x>
+               <xt>Hän kauhistui kuullessaan uutisen.</xt>
             </xg>
          </tg>
       </mg>
@@ -16707,7 +16657,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tulostaa</t>
             <xg>
-               <x>Hun skrev ut dokumentet på papir.</x><!-- _oc -->
+               <x>Hun skrev ut dokumentet på papir.</x>
                <xt>Hän tulosti asiakirjan paperille.</xt>
             </xg>
          </tg>
@@ -16785,7 +16735,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">johtua</t>
             <xg>
-               <x>Feilen skyldes en løs ledning.</x><!-- _oc -->
+               <x>Feilen skyldes en løs ledning.</x>
                <xt>Vika johtuu irtonaisesta johdosta.</xt>
             </xg>
          </tg>
@@ -17009,7 +16959,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vapauttaa</t>
             <xg>
-               <x>De slapp ham fri fra fangenskapet.</x><!-- _oc -->
+               <x>De slapp ham fri fra fangenskapet.</x>
                <xt>He vapauttivat hänet vankeudesta.</xt>
             </xg>
          </tg>
@@ -17023,7 +16973,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">uupua</t>
             <xg>
-               <x>Hun slet seg ut på alt arbeidet.</x><!-- _oc -->
+               <x>Hun slet seg ut på alt arbeidet.</x>
                <xt>Hän uupui työhönsä.</xt>
             </xg>
          </tg>
@@ -17067,7 +17017,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">lakata</t>
             <xg>
-               <x>Det sluttet å regne.</x><!-- _oc -->
+               <x>Det sluttet å regne.</x>
                <xt>Lakkasi satamasta.</xt>
             </xg>
          </tg>
@@ -17090,10 +17040,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">päätyä</t>
-            <xg>
-               <x>Saken endte i retten.</x><!-- _oc -->
-               <xt>Asia päätyi oikeuteen.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -17161,7 +17107,7 @@ For the full license text, see the link above.</lic>
             <re>slå med knyttneven</re>
             <t pos="V">iskeä</t>
             <xg>
-               <x>Lynet slo ned i huset.</x><!-- _oc -->
+               <x>Lynet slo ned i huset.</x>
                <xt>Salama iski taloon.</xt>
             </xg>
          </tg>
@@ -17175,7 +17121,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tuhlata</t>
             <xg>
-               <x>Han sløste bort pengene på dyre klær.</x><!-- _oc -->
+               <x>Han sløste bort pengene på dyre klær.</x>
                <xt>Hän tuhlasi rahansa kalliisiin vaatteisiin.</xt>
             </xg>
          </tg>
@@ -17219,7 +17165,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">maistua</t>
             <xg>
-               <x>Suppa smaker hvitløk.</x><!-- _oc -->
+               <x>Suppa smaker hvitløk.</x>
                <xt>Keitto maistuu valkosipulilta.</xt>
             </xg>
          </tg>
@@ -17292,7 +17238,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tarttua</t>
             <xg>
-               <x>Sykdommen smitter fra menneske til menneske.</x><!-- _oc -->
+               <x>Sykdommen smitter fra menneske til menneske.</x>
                <xt>Tauti tarttuu ihmisestä toiseen.</xt>
             </xg>
          </tg>
@@ -17346,7 +17292,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">jutella</t>
             <xg>
-               <x>Vi snakket sammen om ferien.</x><!-- _oc -->
+               <x>Vi snakket sammen om ferien.</x>
                <xt>Juttelimme lomasta.</xt>
             </xg>
          </tg>
@@ -17360,7 +17306,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">puhua</t>
             <xg>
-               <x>De snakket om skoleveien.</x><!-- _oc -->
+               <x>De snakket om skoleveien.</x>
                <xt>He puhuivat koulumatkasta.</xt>
             </xg>
          </tg>
@@ -17404,7 +17350,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kääntyä</t>
             <xg>
-               <x>Hun snudde seg mot døra.</x><!-- _oc -->
+               <x>Hun snudde seg mot døra.</x>
                <xt>Hän kääntyi ovea kohti.</xt>
             </xg>
          </tg>
@@ -17417,10 +17363,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">palata</t>
-            <xg>
-               <x>Hun snudde og dro hjem igjen.</x><!-- _oc -->
-               <xt>Hän kääntyi ja palasi kotiin.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -17532,7 +17474,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">säästää</t>
             <xg>
-               <x>Vi sparer til en ny bil.</x><!-- _oc -->
+               <x>Vi sparer til en ny bil.</x>
                <xt>Säästämme uuteen autoon.</xt>
             </xg>
          </tg>
@@ -17621,7 +17563,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">erikoistua</t>
             <xg>
-               <x>Han spesialiserte seg på barnesykdommer.</x><!-- _oc -->
+               <x>Han spesialiserte seg på barnesykdommer.</x>
                <xt>Hän erikoistui lastentauteihin.</xt>
             </xg>
          </tg>
@@ -17875,7 +17817,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ennustaa</t>
             <xg>
-               <x>De spådde laget en lys framtid.</x><!-- _oc -->
+               <x>De spådde laget en lys framtid.</x>
                <xt>He ennustivat joukkueelle valoisaa tulevaisuutta.</xt>
             </xg>
          </tg>
@@ -17909,7 +17851,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vitsailla</t>
             <xg>
-               <x>De spøkte om været.</x><!-- _oc -->
+               <x>De spøkte om været.</x>
                <xt>He vitsailivat säästä.</xt>
             </xg>
          </tg>
@@ -17933,7 +17875,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kysyä</t>
             <xg>
-               <x>Jeg spurte læreren om fristen.</x><!-- _oc -->
+               <x>Jeg spurte læreren om fristen.</x>
                <xt>Kysyin opettajalta määräajasta.</xt>
             </xg>
          </tg>
@@ -18017,8 +17959,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tapella</t>
             <xg>
-               <x>Bukkene stanget hverandre.</x><!-- _oc -->
-               <xt>Pukit tappelivat keskenään.</xt>
+               <x>Bukkene stanget mot hverandre.</x>
+               <xt>Pukit tappelivat keskenään puskemalla toisiaan.</xt>
             </xg>
          </tg>
       </mg>
@@ -18219,11 +18161,11 @@ For the full license text, see the link above.</lic>
             <t pos="V">käväistä</t>
             <t pos="V">piipahtaa</t>
             <xg>
-               <x>Hun stakk innom naboen etter jobb.</x><!-- _oc -->
+               <x>Hun stakk innom naboen etter jobb.</x>
                <xt>Hän piipahti naapurin luona töiden jälkeen.</xt>
             </xg>
             <xg>
-               <x>Jeg stakk innom butikken på vei hjem.</x><!-- _oc -->
+               <x>Jeg stakk innom butikken på vei hjem.</x>
                <xt>Käväisin kaupassa kotimatkalla.</xt>
             </xg>
          </tg>
@@ -18329,7 +18271,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">varastaa</t>
             <xg>
-               <x>Noen stjal sykkelen min fra meg.</x><!-- _oc -->
+               <x>Noen stjal sykkelen min fra meg.</x>
                <xt>Joku varasti minulta polkupyörän.</xt>
             </xg>
          </tg>
@@ -18338,7 +18280,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">anastaa</t>
             <xg>
-               <x>Tyven stjal pengene fra arbeidsgiveren sin.</x><!-- _oc -->
+               <x>Tyven stjal pengene fra arbeidsgiveren sin.</x>
                <xt>Varas anasti rahat työnantajaltaan.</xt>
             </xg>
          </tg>
@@ -18381,7 +18323,7 @@ For the full license text, see the link above.</lic>
                <xt>Juna pysähtyi.</xt>
             </xg>
             <xg>
-               <x>Bussen stoppet ved holdeplassen.</x><!-- _oc -->
+               <x>Bussen stoppet ved holdeplassen.</x>
                <xt>Bussi pysähtyi pysäkille.</xt>
             </xg>
          </tg>
@@ -18415,7 +18357,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">rangaista</t>
             <xg>
-               <x>De straffet spilleren for usportslig oppførsel.</x><!-- _oc -->
+               <x>De straffet spilleren for usportslig oppførsel.</x>
                <xt>Pelaajaa rangaistiin epäurheilijamaisesta käytöksestä.</xt>
             </xg>
          </tg>
@@ -18429,7 +18371,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ihastua</t>
             <xg>
-               <x>Hun likte ham med en gang.</x><!-- _oc -->
+               <x>Hun likte ham straks.</x>
                <xt>Hän ihastui mieheen heti.</xt>
             </xg>
          </tg>
@@ -18443,7 +18385,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">mieltyä</t>
             <xg>
-               <x>Han likte stedet med en gang.</x><!-- _oc -->
+               <x>Han likte stedet straks.</x>
                <xt>Hän mieltyi paikkaan heti.</xt>
             </xg>
          </tg>
@@ -18477,7 +18419,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">yltää</t>
             <xg>
-               <x>Grenene strekker seg helt ut til veien.</x><!-- _oc -->
+               <x>Grenene strekker seg helt ut til veien.</x>
                <xt>Oksat yltävät tielle asti.</xt>
             </xg>
          </tg>
@@ -18521,7 +18463,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pyrkiä</t>
             <xg>
-               <x>Vi strever etter et bedre resultat.</x><!-- _oc -->
+               <x>Vi strever etter et bedre resultat.</x>
                <xt>Pyrimme parempaan tulokseen.</xt>
             </xg>
          </tg>
@@ -18864,7 +18806,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vastata</t>
             <xg>
-               <x>Hun svarte på spørsmålet.</x><!-- _oc -->
+               <x>Hun svarte på spørsmålet.</x>
                <xt>Hän vastasi kysymykseen.</xt>
             </xg>
          </tg>
@@ -18945,7 +18887,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vannoa</t>
             <xg>
-               <x>Hun sverger til den gamle metoden.</x><!-- _oc -->
+               <x>Hun sverger til den gamle metoden.</x>
                <xt>Hän vannoo vanhan menetelmän nimeen.</xt>
             </xg>
          </tg>
@@ -19056,7 +18998,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">näkyä</t>
             <xg>
-               <x>Fjellet synes fra kjøkkenvinduet.</x><!-- _oc -->
+               <x>Fjellet synes fra kjøkkenvinduet.</x>
                <xt>Vuori näkyy keittiön ikkunasta.</xt>
             </xg>
          </tg>
@@ -19147,7 +19089,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">hakeutua</t>
             <xg>
-               <x>Hun søkte seg til universitetet.</x><!-- _oc -->
+               <x>Hun søkte seg til universitetet.</x>
                <xt>Hän hakeutui yliopistoon.</xt>
             </xg>
          </tg>
@@ -19161,7 +19103,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">huolehtia</t>
             <xg>
-               <x>Hun sørger for barna.</x><!-- _oc -->
+               <x>Hun sørger for barna.</x>
                <xt>Hän huolehtii lapsista.</xt>
             </xg>
          </tg>
@@ -19244,10 +19186,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kiitää</t>
-            <xg>
-               <x>Jeg takket henne for hjelpen.</x><!-- _oc -->
-               <xt>Kiitin häntä avusta.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -19263,7 +19201,7 @@ For the full license text, see the link above.</lic>
                <xt>Sverige tapte kampen.</xt>
             </xg>
             <xg>
-               <x>Vi tapte for Finland.</x><!-- _oc -->
+               <x>Vi tapte for Finland.</x>
                <xt>Hävisimme Suomelle.</xt>
             </xg>
          </tg>
@@ -19350,7 +19288,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sytyttää</t>
             <xg>
-               <x>Hun tente på veden i ovnen.</x><!-- _oc -->
+               <x>Hun tente på veden i ovnen.</x>
                <xt>Hän sytytti uunissa olevat puut tuleen.</xt>
             </xg>
          </tg>
@@ -19364,8 +19302,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">syttyä</t>
             <xg>
-               <x>Det tok fyr i huset.</x><!-- _oc -->
-               <xt>Talo syttyi tuleen.</xt>
+               <x>Det tente i veden.</x>
+               <xt>Puut syttyivät tuleen.</xt>
             </xg>
          </tg>
       </mg>
@@ -19378,7 +19316,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">testamentata</t>
             <xg>
-               <x>Hun testamenterte huset til niesa si.</x><!-- _oc -->
+               <x>Hun testamenterte huset til niesa si.</x>
                <xt>Hän testamenttasi talon sisarentyttärelleen.</xt>
             </xg>
          </tg>
@@ -19412,7 +19350,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vaieta</t>
             <xg>
-               <x>Han tidde om det som hadde skjedd.</x><!-- _oc -->
+               <x>Han tidde om det som hadde skjedd.</x>
                <xt>Hän vaikeni tapahtuneesta.</xt>
             </xg>
          </tg>
@@ -19426,7 +19364,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kerjätä</t>
             <xg>
-               <x>Han tigget om penger fra forbipasserende.</x><!-- _oc -->
+               <x>Han tigget om penger fra forbipasserende.</x>
                <xt>Hän kerjäsi ohikulkijoilta rahaa.</xt>
             </xg>
          </tg>
@@ -19450,7 +19388,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">palvoa</t>
             <xg>
-               <x>De tilba henne som en gudinne.</x><!-- _oc -->
+               <x>De tilba henne som en gudinne.</x>
                <xt>He palvoivat häntä jumalattarena.</xt>
             </xg>
          </tg>
@@ -19474,7 +19412,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tarjoutua</t>
             <xg>
-               <x>Hun tilbød seg å hjelpe.</x><!-- _oc -->
+               <x>Hun tilbød seg å hjelpe.</x>
                <xt>Hän tarjoutui auttamaan.</xt>
             </xg>
          </tg>
@@ -19488,7 +19426,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tarjota</t>
             <xg>
-               <x>Hun tilbød oss kaffe.</x><!-- _oc -->
+               <x>Hun tilbød oss kaffe.</x>
                <xt>Hän tarjosi meille kahvia.</xt>
             </xg>
          </tg>
@@ -19522,7 +19460,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">lukeutua</t>
             <xg>
-               <x>Hun tilhører de beste i klassen.</x><!-- _oc -->
+               <x>Hun tilhører de beste i klassen.</x>
                <xt>Hän lukeutuu luokan parhaisiin.</xt>
             </xg>
          </tg>
@@ -19546,7 +19484,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kuulua</t>
             <xg>
-               <x>Prisen tilkommer vinneren.</x><!-- _oc -->
+               <x>Prisen tilkommer vinneren.</x>
                <xt>Palkinto kuuluu voittajalle.</xt>
             </xg>
          </tg>
@@ -19570,7 +19508,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sopeutua</t>
             <xg>
-               <x>Hun tilpasset seg det nye miljøet.</x><!-- _oc -->
+               <x>Hun tilpasset seg det nye miljøet.</x>
                <xt>Hän sopeutui uuteen ympäristöön.</xt>
             </xg>
          </tg>
@@ -19584,7 +19522,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sovittaa</t>
             <xg>
-               <x>Vi tilpasset møblene til rommet.</x><!-- _oc -->
+               <x>Vi tilpasset møblene til rommet.</x>
                <xt>Sovitimme huonekalut huoneeseen.</xt>
             </xg>
          </tg>
@@ -19618,7 +19556,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">syyttää</t>
             <xg>
-               <x>Påtalemyndigheten tiltalte ham for ran.</x><!-- _oc -->
+               <x>Påtalemyndigheten tiltalte ham for ran.</x>
                <xt>Syyttäjä syytti häntä ryöstöstä.</xt>
             </xg>
          </tg>
@@ -19632,8 +19570,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">yhtyä</t>
             <xg>
-               <x>Hun tiltrådte forslaget.</x><!-- _oc -->
-               <xt>Hän yhtyi ehdotukseen.</xt>
+               <x>Hun ville tiltre forslaget.</x>
+               <xt>Hän halusi yhtyä ehdotukseen.</xt>
             </xg>
          </tg>
       </mg>
@@ -19825,7 +19763,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">osua</t>
             <xg>
-               <x>Ballen traff vinduet.</x><!-- _oc -->
+               <x>Ballen traff vinduet.</x>
                <xt>Pallo osui ikkunaan.</xt>
             </xg>
          </tg>
@@ -19849,7 +19787,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">jättäytyä</t>
             <xg>
-               <x>Hun trakk seg fra konkurransen.</x><!-- _oc -->
+               <x>Hun trakk seg fra konkurransen.</x>
                <xt>Hän jättäytyi pois kilpailusta.</xt>
             </xg>
          </tg>
@@ -19863,7 +19801,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vetäytyä</t>
             <xg>
-               <x>Han trakk seg fra forhandlingene.</x><!-- _oc -->
+               <x>Han trakk seg fra forhandlingene.</x>
                <xt>Hän vetäytyi neuvotteluista.</xt>
             </xg>
          </tg>
@@ -19907,7 +19845,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tunkeutua</t>
             <xg>
-               <x>Noen trengte seg inn på kontoret.</x><!-- _oc -->
+               <x>Noen trengte seg inn på kontoret.</x>
                <xt>Joku tunkeutui toimistoon.</xt>
             </xg>
          </tg>
@@ -19981,7 +19919,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">uskoa</t>
             <xg>
-               <x>Jeg tror på deg.</x><!-- _oc -->
+               <x>Jeg tror på deg.</x>
                <xt>Uskon sinuun.</xt>
             </xg>
          </tg>
@@ -19995,7 +19933,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">uhata</t>
             <xg>
-               <x>Han truet med å gå til politiet.</x><!-- _oc -->
+               <x>Han truet med å gå til politiet.</x>
                <xt>Hän uhkasi mennä poliisin puheille.</xt>
             </xg>
          </tg>
@@ -20009,7 +19947,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">uhkailla</t>
             <xg>
-               <x>De truet henne med oppsigelse.</x><!-- _oc -->
+               <x>De truet henne med oppsigelse.</x>
                <xt>He uhkailivat häntä irtisanomisella.</xt>
             </xg>
          </tg>
@@ -20023,7 +19961,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">anoa</t>
             <xg>
-               <x>Hun tryglet kongen om nåde.</x><!-- _oc -->
+               <x>Hun tryglet kongen om nåde.</x>
                <xt>Hän anoi kuninkaalta armoa.</xt>
             </xg>
          </tg>
@@ -20097,7 +20035,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pakottaa</t>
             <xg>
-               <x>De tvang oss til å vente.</x><!-- _oc -->
+               <x>De tvang oss til å vente.</x>
                <xt>He pakottivat meidät odottamaan.</xt>
             </xg>
          </tg>
@@ -20163,7 +20101,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tyhjentää</t>
             <xg>
-               <x>Hun tømte sekken for vått tøy.</x><!-- _oc -->
+               <x>Hun tømte sekken for vått tøy.</x>
                <xt>Hän tyhjensi säkin märistä vaatteista.</xt>
             </xg>
          </tg>
@@ -20252,7 +20190,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">alistua</t>
             <xg>
-               <x>De underkastet seg fiendens vilje.</x><!-- _oc -->
+               <x>De underkastet seg fiendens vilje.</x>
                <xt>He alistuivat vihollisen tahtoon.</xt>
             </xg>
          </tg>
@@ -20266,7 +20204,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kuulua</t>
             <xg>
-               <x>Enheten er underordnet helseavdelingen.</x><!-- _oc -->
+               <x>Enheten er underordnet helseavdelingen.</x>
                <xt>Yksikkö kuuluu terveysosastoon.</xt>
             </xg>
          </tg>
@@ -20330,7 +20268,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">opettaa</t>
             <xg>
-               <x>Hun underviste barna i å svømme.</x><!-- _oc -->
+               <x>Hun underviste barna i å svømme.</x>
                <xt>Hän opetti lapset uimaan.</xt>
             </xg>
          </tg>
@@ -20354,8 +20292,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suoda</t>
             <xg>
-               <x>Hun unte venninna en fridag.</x><!-- _oc -->
-               <xt>Hän soi ystävälleen vapaapäivän.</xt>
+               <x>Hun ville unne venninna en fridag.</x>
+               <xt>Hän halusi suoda ystävälleen vapaapäivän.</xt>
             </xg>
          </tg>
       </mg>
@@ -20395,8 +20333,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vaihtaa</t>
             <xg>
-               <x>Hun byttet den gamle jakka mot en ny.</x><!-- _oc -->
-               <xt>Hän vaihtoi vanhan takkinsa uuteen.</xt>
+               <x>De utbyttet det gamle utstyret med nytt.</x>
+               <xt>He vaihtoivat vanhat laitteet uusiin.</xt>
             </xg>
          </tg>
       </mg>
@@ -20419,7 +20357,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">haastaa</t>
             <xg>
-               <x>Hun utfordret ham til en duell.</x><!-- _oc -->
+               <x>Hun utfordret ham til en duell.</x>
                <xt>Hän haastoi miehen kaksintaisteluun.</xt>
             </xg>
          </tg>
@@ -20470,8 +20408,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">irvistellä</t>
             <xg>
-               <x>Barnet skar grimaser til meg.</x><!-- _oc -->
-               <xt>Lapsi irvisteli minulle.</xt>
+               <x>Barnet utførte grimaser foran speilet.</x>
+               <xt>Lapsi irvisteli peilikuvalleen.</xt>
             </xg>
          </tg>
       </mg>
@@ -20494,8 +20432,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">ilmestyä</t>
             <xg>
-               <x>Romanen kom ut på finsk.</x><!-- _oc -->
-               <xt>Romaani ilmestyi suomeksi.</xt>
+               <x>Boka skal utkomme på finsk.</x>
+               <xt>Kirja ilmestyy suomeksi.</xt>
             </xg>
          </tg>
       </mg>
@@ -20588,7 +20526,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">varustaa</t>
             <xg>
-               <x>De utrustet båten med radar.</x><!-- _oc -->
+               <x>De utrustet båten med radar.</x>
                <xt>He varustivat veneen tutkalla.</xt>
             </xg>
          </tg>
@@ -20612,7 +20550,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">eristää</t>
             <xg>
-               <x>De skilte ut stoffet fra blandingen.</x><!-- _oc -->
+               <x>De utskilte stoffet fra blandingen.</x>
                <xt>He eristivät aineen seoksesta.</xt>
             </xg>
          </tg>
@@ -20676,7 +20614,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">laajentua</t>
             <xg>
-               <x>Virksomheten utvidet seg til hele landet.</x><!-- _oc -->
+               <x>Virksomheten utvidet seg til hele landet.</x>
                <xt>Toiminta laajentui koko maahan.</xt>
             </xg>
          </tg>
@@ -20760,7 +20698,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">rokottaa</t>
             <xg>
-               <x>Hun ble vaksinert mot influensa.</x><!-- _oc -->
+               <x>Hun ble vaksinert mot influensa.</x>
                <xt>Hänet rokotettiin influenssaa vastaan.</xt>
             </xg>
          </tg>
@@ -20866,7 +20804,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">riittää</t>
             <xg>
-               <x>Pengene varer ikke til slutten av måneden.</x><!-- _oc -->
+               <x>Pengene varer ikke til slutten av måneden.</x>
                <xt>Rahat eivät riitä kuun loppuun asti.</xt>
             </xg>
          </tg>
@@ -20930,7 +20868,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kuulua</t>
             <xg>
-               <x>Det vedkommer ikke deg.</x><!-- _oc -->
+               <x>Det vedkommer ikke deg.</x>
                <xt>Se ei kuulu sinulle.</xt>
             </xg>
          </tg>
@@ -20984,7 +20922,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">herättää</t>
             <xg>
-               <x>Han vekket meg fra en dyp søvn.</x><!-- _oc -->
+               <x>Han vekket meg fra en dyp søvn.</x>
                <xt>Hän herätti minut syvästä unesta.</xt>
             </xg>
          </tg>
@@ -21008,7 +20946,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valikoida</t>
             <xg>
-               <x>Hun valgte ut fem bilder fra samlingen.</x><!-- _oc -->
+               <x>Hun valgte ut fem bilder fra samlingen.</x>
                <xt>Hän valikoi kokoelmasta viisi kuvaa.</xt>
             </xg>
          </tg>
@@ -21022,7 +20960,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valita</t>
             <xg>
-               <x>De valgte henne til leder.</x><!-- _oc -->
+               <x>De valgte henne til leder.</x>
                <xt>He valitsivat hänet johtajaksi.</xt>
             </xg>
          </tg>
@@ -21056,7 +20994,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">palata</t>
             <xg>
-               <x>Hun vendte tilbake til hjemlandet.</x><!-- _oc -->
+               <x>Hun vendte tilbake til hjemlandet.</x>
                <xt>Hän palasi kotimaahansa.</xt>
             </xg>
          </tg>
@@ -21149,10 +21087,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">naittaa</t>
-            <xg>
-               <x>De giftet bort datteren sin til naboens sønn.</x><!-- _oc -->
-               <xt>He naittivat tyttärensä naapurin pojalle.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -21164,7 +21098,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vihkiä</t>
             <xg>
-               <x>Presten viet dem til ektefolk.</x><!-- _oc -->
+               <x>Presten viet dem til ektefolk.</x>
                <xt>Pappi vihki heidät avioliittoon.</xt>
             </xg>
          </tg>
@@ -21178,7 +21112,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">huitoa</t>
             <xg>
-               <x>Hun veivet med armene.</x><!-- _oc -->
+               <x>Hun viftet med armene.</x>
                <xt>Hän huitoi käsillään.</xt>
             </xg>
          </tg>
@@ -21232,7 +21166,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vilkuttaa</t>
             <xg>
-               <x>Hun vinket til oss.</x><!-- _oc -->
+               <x>Hun vinket til oss.</x>
                <xt>Hän vilkutti meille.</xt>
             </xg>
          </tg>
@@ -21266,7 +21200,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tehota</t>
             <xg>
-               <x>Medisinen virker mot hodepine.</x><!-- _oc -->
+               <x>Medisinen virker mot hodepine.</x>
                <xt>Lääke tehoaa päänsärkyyn.</xt>
             </xg>
          </tg>
@@ -21305,7 +21239,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">johdattaa</t>
             <xg>
-               <x>Hun viste oss veien inn i salen.</x><!-- _oc -->
+               <x>Hun viste oss veg inn i salen.</x>
                <xt>Hän johdatti meidät saliin.</xt>
             </xg>
          </tg>
@@ -21339,8 +21273,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">näyttää</t>
             <xg>
-               <x>Det ser ut som regn.</x><!-- _oc -->
-               <xt>Näyttää sateelta.</xt>
+               <x>Hun viste meg rommet.</x>
+               <xt>Hän näytti minulle huoneen.</xt>
             </xg>
          </tg>
       </mg>
@@ -21363,7 +21297,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kuihtua</t>
             <xg>
-               <x>Plantene visnet av tørken.</x><!-- _oc -->
+               <x>Plantene visnet av tørken.</x>
                <xt>Kasvit kuihtuivat kuivuuteen.</xt>
             </xg>
          </tg>
@@ -21387,7 +21321,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tietää</t>
             <xg>
-               <x>Vet du noe om saken?</x><!-- _oc -->
+               <x>Vet du noe om saken?</x>
                <xt>Tiedätkö asiasta mitään?</xt>
             </xg>
          </tg>
@@ -21401,7 +21335,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">todistaa</t>
             <xg>
-               <x>Hun vitnet mot den tiltalte.</x><!-- _oc -->
+               <x>Hun vitnet mot den tiltalte.</x>
                <xt>Hän todisti syytettyä vastaan.</xt>
             </xg>
          </tg>
@@ -21415,7 +21349,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kasvaa</t>
             <xg>
-               <x>Gutten vokste opp til å bli en dyktig musiker.</x><!-- _oc -->
+               <x>Gutten vokste opp til å bli en dyktig musiker.</x>
                <xt>Pojasta kasvoi taitava muusikko.</xt>
             </xg>
          </tg>
@@ -21429,7 +21363,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kehkeytyä</t>
             <xg>
-               <x>Den lille uenigheten vokste til en stor konflikt.</x><!-- _oc -->
+               <x>Den lille uenigheten vokste til en stor konflikt.</x>
                <xt>Pienestä erimielisyydestä kehkeytyi suuri riita.</xt>
             </xg>
          </tg>
@@ -21599,7 +21533,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">havahtua</t>
             <xg>
-               <x>Hun våknet av et smell.</x><!-- _oc -->
+               <x>Hun våknet av et smell.</x>
                <xt>Hän havahtui pamahdukseen.</xt>
             </xg>
          </tg>
@@ -21742,10 +21676,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaikuttaa</t>
-            <xg>
-               <x>Det virker som en god løsning.</x><!-- _oc -->
-               <xt>Se vaikuttaa hyvältä ratkaisulta.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -21777,7 +21707,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vihjata</t>
             <xg>
-               <x>Hun ymtet om et mulig salg.</x><!-- _oc -->
+               <x>Hun ymtet om et mulig salg.</x>
                <xt>Hän vihjasi mahdollisesta myynnistä.</xt>
             </xg>
          </tg>
@@ -21831,7 +21761,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">avautua</t>
             <xg>
-               <x>Døra åpner seg mot gårdsplassen.</x><!-- _oc -->
+               <x>Døra åpner seg mot gårdsplassen.</x>
                <xt>Ovi avautuu sisäpihalle.</xt>
             </xg>
          </tg>
@@ -22040,7 +21970,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vieroittaa</t>
             <xg>
-               <x>De prøvde å avruse ham.</x><!-- _oc -->
+               <x>De prøvde å avruse ham.</x>
                <xt>He yrittivät vieroittaa hänet päihteistä.</xt>
             </xg>
          </tg>
@@ -22149,7 +22079,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">taipua</t>
             <xg>
-               <x>Han bøyde seg for presset.</x><!-- _oc -->
+               <x>Han bøyde seg for presset.</x>
                <xt>Hän taipui painostukseen.</xt>
             </xg>
          </tg>
@@ -22158,8 +22088,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">antautua</t>
             <xg>
-               <x>Til slutt bøyde de seg og overga seg til fienden.</x><!-- _oc -->
-               <xt>Lopulta he taipuivat ja antautuivat viholliselle.</xt>
+               <x>Til slutt bøyde de seg for fienden.</x>
+               <xt>Lopulta he antautuivat viholliselle.</xt>
             </xg>
          </tg>
       </mg>
@@ -22187,7 +22117,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">puhjeta</t>
             <xg>
-               <x>Hun brøt ut i latter.</x><!-- _oc -->
+               <x>Hun brøt ut i latter.</x>
                <xt>Hän puhkesi nauruun.</xt>
             </xg>
          </tg>
@@ -22231,7 +22161,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">puutua</t>
             <xg>
-               <x>Hånda dovnet av kulde.</x><!-- _oc -->
+               <x>Hånda dovnet av kulde.</x>
                <xt>Käsi puutui kylmästä.</xt>
             </xg>
          </tg>
@@ -22275,7 +22205,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">määrätä</t>
             <xg>
-               <x>Legen foreskrev antibiotika mot infeksjonen.</x><!-- _oc -->
+               <x>Legen foreskrev antibiotika mot infeksjonen.</x>
                <xt>Lääkäri määräsi infektioon antibioottia.</xt>
             </xg>
          </tg>
@@ -22329,7 +22259,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">neuvoa luopumaan jostakin</t>
             <xg>
-               <x>Legen frarådet ham å fortsette å røyke.</x><!-- _oc -->
+               <x>Legen frarådet ham å fortsette å røyke.</x>
                <xt>Lääkäri neuvoi häntä luopumaan tupakoinnista.</xt>
             </xg>
          </tg>
@@ -22483,7 +22413,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">hyökätä jonkun kimppuun</t>
             <xg>
-               <x>En hund overfalt joggeren.</x><!-- _oc -->
+               <x>En hund overfalt joggeren.</x>
                <xt>Koira hyökkäsi lenkkeilijän kimppuun.</xt>
             </xg>
          </tg>
@@ -22597,7 +22527,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valittaa</t>
             <xg>
-               <x>Han sytet over været.</x><!-- _oc -->
+               <x>Han sytet over været.</x>
                <xt>Hän valitti säästä.</xt>
             </xg>
          </tg>
@@ -22717,8 +22647,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vaikuttaa jhk</t>
             <xg>
-               <x>Kulda påvirker batteriet.</x><!-- _oc -->
-               <xt>Kylmyys vaikuttaa akkuun.</xt>
+               <x>Kulda affiserer batteriets ytelse.</x>
+               <xt>Kylmyys vaikuttaa akun suorituskykyyn.</xt>
             </xg>
          </tg>
       </mg>
@@ -22736,7 +22666,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">yllyttää</t>
             <xg>
-               <x>Han agiterte for opprør.</x><!-- _oc -->
+               <x>Han agiterte for opprør.</x>
                <xt>Hän yllytti ihmisiä kapinaan.</xt>
             </xg>
          </tg>
@@ -22810,8 +22740,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">hyökätä</t>
             <xg>
-               <x>Røveren angrep politiet.</x><!-- _oc -->
-               <xt>Ryöstäjä hyökkäsi poliisin kimppuun.</xt>
+               <x>En ulv kan anfalle sauene.</x>
+               <xt>Susi voi hyökätä lampaiden kimppuun.</xt>
             </xg>
          </tg>
       </mg>
@@ -22839,8 +22769,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kannustaa</t>
             <xg>
-               <x>Treneren ansporet oss til å prøve igjen.</x><!-- _oc -->
-               <xt>Valmentaja kannusti meitä yrittämään uudelleen.</xt>
+               <x>Treneren ville anspore oss til å prøve igjen.</x>
+               <xt>Valmentaja halusi kannustaa meitä yrittämään uudelleen.</xt>
             </xg>
          </tg>
       </mg>
@@ -22878,7 +22808,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">levittää jhk</t>
             <xg>
-               <x>Påfør kremen på huden.</x><!-- _oc -->
+               <x>Appliser kremen på huden.</x>
                <xt>Levitä voide iholle.</xt>
             </xg>
          </tg>
@@ -22907,7 +22837,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">erottaa</t>
             <xg>
-               <x>Elva skiller landsbyen fra resten av kommunen.</x><!-- _oc -->
+               <x>Elva atskiller landsbyen fra resten av kommunen.</x>
                <xt>Joki erottaa kylän muusta kunnasta.</xt>
             </xg>
          </tg>
@@ -22921,7 +22851,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">valtuuttaa</t>
             <xg>
-               <x>Styret autoriserte lederen til å signere avtalen.</x><!-- _oc -->
+               <x>Styret autoriserte lederen til å signere avtalen.</x>
                <xt>Hallitus valtuutti johtajan allekirjoittamaan sopimuksen.</xt>
             </xg>
          </tg>
@@ -22945,7 +22875,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">mukautua jhk</t>
             <xg>
-               <x>De avfant seg med situasjonen.</x><!-- _oc -->
+               <x>De avfant seg med situasjonen.</x>
                <xt>He mukautuivat tilanteeseen.</xt>
             </xg>
          </tg>
@@ -22964,7 +22894,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">riippua jstk</t>
             <xg>
-               <x>Prisen avhenger av størrelsen.</x><!-- _oc -->
+               <x>Prisen avhenger av størrelsen.</x>
                <xt>Hinta riippuu koosta.</xt>
             </xg>
          </tg>
@@ -23028,7 +22958,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suojata</t>
             <xg>
-               <x>Muren skjermer hagen mot vinden.</x><!-- _oc -->
+               <x>Muren avskjermer hagen mot vinden.</x>
                <xt>Muuri suojaa puutarhaa tuulelta.</xt>
             </xg>
          </tg>
@@ -23102,7 +23032,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">nimittää jksk</t>
             <xg>
-               <x>Hun ble benevnt som prosjektleder i rapporten.</x><!-- _oc -->
+               <x>Hun ble benevnt som prosjektleder i rapporten.</x>
                <xt>Häntä nimitettiin raportissa projektipäälliköksi.</xt>
             </xg>
          </tg>
@@ -23116,7 +23046,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">kertoa</t>
             <xg>
-               <x>Hun berettet om oppveksten sin.</x><!-- _oc -->
+               <x>Hun berettet om oppveksten sin.</x>
                <xt>Hän kertoi lapsuudestaan.</xt>
             </xg>
          </tg>
@@ -23130,7 +23060,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">riippua johtua</t>
             <xg>
-               <x>Det beror på været.</x><!-- _oc -->
+               <x>Det beror på været.</x>
                <xt>Se riippuu säästä.</xt>
             </xg>
          </tg>
@@ -23149,7 +23079,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">varastaa</t>
             <xg>
-               <x>Noen bestjal arbeidsgiveren sin.</x><!-- _oc -->
+               <x>Noen bestjal arbeidsgiveren sin.</x>
                <xt>Joku varasti työnantajaltaan.</xt>
             </xg>
          </tg>
@@ -23163,7 +23093,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pyrkiä tekemään jtk</t>
             <xg>
-               <x>Vi bestreber oss på å svare raskt.</x><!-- _oc -->
+               <x>Vi bestreber oss på å svare raskt.</x>
                <xt>Pyrimme vastaamaan nopeasti.</xt>
             </xg>
          </tg>
@@ -23177,7 +23107,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vastata jhk</t>
             <xg>
-               <x>Hun besvarte alle spørsmålene.</x><!-- _oc -->
+               <x>Hun besvarte alle spørsmålene.</x>
                <xt>Hän vastasi kaikkiin kysymyksiin.</xt>
             </xg>
          </tg>
@@ -23226,7 +23156,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">uskoutua</t>
             <xg>
-               <x>Han betrodde seg til en venn.</x><!-- _oc -->
+               <x>Han betrodde seg til en venn.</x>
                <xt>Hän uskoutui ystävälleen.</xt>
             </xg>
          </tg>
@@ -23240,7 +23170,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tehdä tietoiseksi</t>
             <xg>
-               <x>Kurset bevisstgjorde oss om risikoen.</x><!-- _oc -->
+               <x>Kurset bevisstgjorde oss om risikoen.</x>
                <xt>Kurssi teki meidät tietoisiksi riskeistä.</xt>
             </xg>
          </tg>
@@ -23394,7 +23324,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">jättää taakseen voittaa sanoutua irti</t>
             <xg>
-               <x>Hun distanserte seg fra uttalelsen.</x><!-- _oc -->
+               <x>Hun distanserte seg fra uttalelsen.</x>
                <xt>Hän sanoutui irti lausunnosta.</xt>
             </xg>
          </tg>
@@ -23483,7 +23413,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">altistaa</t>
             <xg>
-               <x>Arbeidet eksponerer dem for støv.</x><!-- _oc -->
+               <x>Arbeidet eksponerer dem for støv.</x>
                <xt>Työ altistaa heidät pölylle.</xt>
             </xg>
          </tg>
@@ -23507,7 +23437,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">piitata jstk</t>
             <xg>
-               <x>Han enset ikke advarslene.</x><!-- _oc -->
+               <x>Han enset ikke advarslene.</x>
                <xt>Hän ei piitannut varoituksista.</xt>
             </xg>
          </tg>
@@ -23621,7 +23551,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">saada ote tehdä (päätös)</t>
             <xg>
-               <x>Hun fikk tak i tauet.</x><!-- _oc -->
+               <x>Hun fattet tak i tauet.</x>
                <xt>Hän sai otteen köydestä.</xt>
             </xg>
          </tg>
@@ -23740,7 +23670,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">päällystää</t>
             <xg>
-               <x>De folierte vinduet med solfilm.</x><!-- _oc -->
+               <x>De folierte vinduet med solfilm.</x>
                <xt>He päällystivät ikkunan aurinkosuojakalvolla.</xt>
             </xg>
          </tg>
@@ -23799,8 +23729,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tiedustella kysyä</t>
             <xg>
-               <x>Jeg forespurte hotellet om ledige rom.</x><!-- _oc -->
-               <xt>Tiedustelin hotellilta vapaita huoneita.</xt>
+               <x>Hun forespurte hos leverandøren om varen var på lager.</x>
+               <xt>Hän tiedusteli toimittajalta, oliko tuotetta varastossa.</xt>
             </xg>
          </tg>
       </mg>
@@ -23848,7 +23778,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suhtautua</t>
             <xg>
-               <x>Hvordan skal vi forholde oss til kritikken?</x><!-- _oc -->
+               <x>Hvordan skal vi forholde oss til kritikken?</x>
                <xt>Miten meidän pitäisi suhtautua kritiikkiin?</xt>
             </xg>
          </tg>
@@ -23957,7 +23887,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">-seg med alistua/hyväksyä</t>
             <xg>
-               <x>Han måtte forsone seg med nederlaget.</x><!-- _oc -->
+               <x>Han måtte forsone seg med nederlaget.</x>
                <xt>Hänen oli alistuttava tappioon.</xt>
             </xg>
          </tg>
@@ -23986,7 +23916,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">-seg om noe varmistua jstk</t>
             <xg>
-               <x>Hun forvisset seg om at døra var låst.</x><!-- _oc -->
+               <x>Hun forvisset seg om at døra var låst.</x>
                <xt>Hän varmistui siitä, että ovi oli lukossa.</xt>
             </xg>
          </tg>
@@ -24050,7 +23980,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">työntää luotaan herättää jssk vastenmielisyyttä</t>
             <xg>
-               <x>Lukten frastøtte meg.</x><!-- _oc -->
+               <x>Lukten frastøtte meg.</x>
                <xt>Haju herätti minussa vastenmielisyyttä.</xt>
             </xg>
          </tg>
@@ -24064,7 +23994,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">udella</t>
             <xg>
-               <x>Han frittet meg ut om møtet.</x><!-- _oc -->
+               <x>Han frittet meg ut om møtet.</x>
                <xt>Hän uteli minulta kokouksesta.</xt>
             </xg>
          </tg>
@@ -24093,7 +24023,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">- seg iloita</t>
             <xg>
-               <x>De frydet seg over seieren.</x><!-- _oc -->
+               <x>De frydet seg over seieren.</x>
                <xt>He iloitsivat voitosta.</xt>
             </xg>
          </tg>
@@ -24132,7 +24062,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">mässäillä</t>
             <xg>
-               <x>De gasset seg med kaker.</x><!-- _oc -->
+               <x>De gasset seg med kaker.</x>
                <xt>He mässäilivät kakuilla.</xt>
             </xg>
          </tg>
@@ -24337,7 +24267,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">iloita</t>
             <xg>
-               <x>Han godter seg over konkurrentens nederlag.</x><!-- _oc -->
+               <x>Han godter seg over konkurrentens nederlag.</x>
                <xt>Hän iloitsee kilpailijansa tappiosta.</xt>
             </xg>
          </tg>
@@ -24461,7 +24391,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vaipua</t>
             <xg>
-               <x>Han henfalt til passivitet.</x><!-- _oc -->
+               <x>Han henfalt til passivitet.</x>
                <xt>Hän vaipui passiivisuuteen.</xt>
             </xg>
          </tg>
@@ -24470,7 +24400,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vajota</t>
             <xg>
-               <x>Han henfalt til mismot.</x><!-- _oc -->
+               <x>Han henfalt til mismot.</x>
                <xt>Hän vajosi epätoivoon.</xt>
             </xg>
          </tg>
@@ -24484,7 +24414,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">- seg til en kääntyä jonkun puoleen oppmerksomheten på noe kääntää huomio jfk</t>
             <xg>
-               <x>Hun henvendte seg til legen.</x><!-- _oc -->
+               <x>Hun henvendte seg til legen.</x>
                <xt>Hän kääntyi lääkärin puoleen.</xt>
             </xg>
          </tg>
@@ -24568,8 +24498,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">olla välittämättä jstk</t>
             <xg>
-               <x>Hun ignorerte advarselen.</x><!-- _oc -->
-               <xt>Hän ei välittänyt varoituksesta.</xt>
+               <x>Hun valgte å ignorere advarselen.</x>
+               <xt>Hän päätti olla välittämättä varoituksesta.</xt>
             </xg>
          </tg>
       </mg>
@@ -24582,7 +24512,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tuomita jhk määrätä</t>
             <xg>
-               <x>Retten ila ham en bot.</x><!-- _oc -->
+               <x>Retten ila ham en bot.</x>
                <xt>Oikeus tuomitsi hänet sakkoihin.</xt>
             </xg>
          </tg>
@@ -24611,7 +24541,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tehdä jhk vaikutus</t>
             <xg>
-               <x>Konserten imponerte meg.</x><!-- _oc -->
+               <x>Konserten imponerte meg.</x>
                <xt>Konsertti teki minuun vaikutuksen.</xt>
             </xg>
          </tg>
@@ -24625,7 +24555,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">suostua jhk</t>
             <xg>
-               <x>Kommunen imøtekom søknaden.</x><!-- _oc -->
+               <x>Kommunen imøtekom søknaden.</x>
                <xt>Kunta suostui hakemuksessa esitettyyn pyyntöön.</xt>
             </xg>
          </tg>
@@ -24664,7 +24594,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vaikuttaa</t>
             <xg>
-               <x>Lyset influerer på søvnen.</x><!-- _oc -->
+               <x>Lyset influerer på søvnen.</x>
                <xt>Valo vaikuttaa uneen.</xt>
             </xg>
          </tg>
@@ -24692,10 +24622,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sekaantua</t>
-            <xg>
-               <x>Han blandet seg inn i saken.</x><!-- _oc -->
-               <xt>Hän sekaantui asiaan.</xt>
-            </xg>
          </tg>
       </mg>
    </e>
@@ -24727,7 +24653,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sovittaa jhk</t>
             <xg>
-               <x>De innpasset døra i åpningen.</x><!-- _oc -->
+               <x>De innpasset døra i åpningen.</x>
                <xt>He sovittivat oven aukkoon.</xt>
             </xg>
          </tg>
@@ -24741,7 +24667,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">panna sisään asettaa virkaan</t>
             <xg>
-               <x>Kongen innsatte henne i embetet.</x><!-- _oc -->
+               <x>Kongen innsatte henne i embetet.</x>
                <xt>Kuningas asetti hänet virkaan.</xt>
             </xg>
          </tg>
@@ -24800,8 +24726,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">myöntyä suostua jhk myöntää</t>
             <xg>
-               <x>Skolen innvilget søknaden om permisjon.</x><!-- _oc -->
-               <xt>Koulu suostui poissaolopyyntöön.</xt>
+               <x>Skolen innvilget elevens søknad om permisjon.</x>
+               <xt>Koulu suostui oppilaan pyyntöön saada vapaata.</xt>
             </xg>
          </tg>
       </mg>
@@ -24814,7 +24740,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">vaikuttaa jhk</t>
             <xg>
-               <x>Erfaringen innvirker på resultatet.</x><!-- _oc -->
+               <x>Erfaringen innvirker på resultatet.</x>
                <xt>Kokemus vaikuttaa tulokseen.</xt>
             </xg>
          </tg>
@@ -24828,7 +24754,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tunkeutua jhk</t>
             <xg>
-               <x>Hæren invaderte nabolandet.</x><!-- _oc -->
+               <x>Hæren invaderte nabolandet.</x>
                <xt>Armeija tunkeutui naapurimaahan.</xt>
             </xg>
          </tg>
@@ -24917,7 +24843,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">olla ominaista jllek</t>
             <xg>
-               <x>Sterke farger kjennetegner maleriene hennes.</x><!-- _oc -->
+               <x>Sterke farger kjennetegner maleriene hennes.</x>
                <xt>Voimakkaat värit ovat ominaisia hänen maalauksilleen.</xt>
             </xg>
          </tg>
@@ -25031,7 +24957,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">neuvotella</t>
             <xg>
-               <x>Hun konfererte med en kollega om saken.</x><!-- _oc -->
+               <x>Hun konfererte med en kollega om saken.</x>
                <xt>Hän neuvotteli asiasta työtoverinsa kanssa.</xt>
             </xg>
          </tg>
@@ -25325,7 +25251,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">mukista rutista napista</t>
             <xg>
-               <x>De mukket over den nye ordningen.</x><!-- _oc -->
+               <x>De mukket over den nye ordningen.</x>
                <xt>He napisivat uudesta järjestelystä.</xt>
             </xg>
          </tg>
@@ -25344,7 +25270,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tarkastella - seg pestautua</t>
             <xg>
-               <x>Han mønstret på en fiskebåt.</x><!-- _oc -->
+               <x>Han mønstret på en fiskebåt.</x>
                <xt>Hän pestautui kalastusalukselle.</xt>
             </xg>
          </tg>
@@ -25388,7 +25314,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">- seg til noe alentua jhk</t>
             <xg>
-               <x>Han nedverdiget seg til å lyve.</x><!-- _oc -->
+               <x>Han nedverdiget seg til å lyve.</x>
                <xt>Hän alentui valehtelemaan.</xt>
             </xg>
          </tg>
@@ -25482,7 +25408,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">- seg kääntyä</t>
             <xg>
-               <x>Hun omvendte seg til katolisismen.</x><!-- _oc -->
+               <x>Hun omvendte seg til katolisismen.</x>
                <xt>Hän kääntyi katolilaisuuteen.</xt>
             </xg>
          </tg>
@@ -25541,7 +25467,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">käydä jnk luoda</t>
             <xg>
-               <x>Hun oppsøkte legen for å få råd.</x><!-- _oc -->
+               <x>Hun oppsøkte legen for å få råd.</x>
                <xt>Hän kävi lääkärin luona kysymässä neuvoa.</xt>
             </xg>
          </tg>
@@ -25595,7 +25521,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">sattua kuulemaan</t>
             <xg>
-               <x>Jeg overhørte samtalen fra gangen.</x><!-- _oc -->
+               <x>Jeg overhørte samtalen fra gangen.</x>
                <xt>Satuin kuulemaan keskustelun käytävältä.</xt>
             </xg>
          </tg>
@@ -25674,7 +25600,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">altistaa</t>
             <xg>
-               <x>Arv kan predisponere for sykdommen.</x><!-- _oc -->
+               <x>Arv kan predisponere for sykdommen.</x>
                <xt>Perimä voi altistaa taudille.</xt>
             </xg>
          </tg>
@@ -25698,7 +25624,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">aiheuttaa jllek jtk</t>
             <xg>
-               <x>Forsinkelsen påførte oss ekstra utgifter.</x><!-- _oc -->
+               <x>Forsinkelsen påførte oss ekstra utgifter.</x>
                <xt>Viivästys aiheutti meille lisäkuluja.</xt>
             </xg>
          </tg>
@@ -25747,7 +25673,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tyrkyttää</t>
             <xg>
-               <x>De påtvang oss sin egen løsning.</x><!-- _oc -->
+               <x>De påtvang oss sin egen løsning.</x>
                <xt>He tyrkyttivät meille omaa ratkaisuaan.</xt>
             </xg>
          </tg>
@@ -25826,7 +25752,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">liittyä</t>
             <xg>
-               <x>Dette relaterer seg til en tidligere sak.</x><!-- _oc -->
+               <x>Dette relaterer seg til en tidligere sak.</x>
                <xt>Tämä liittyy aikaisempaan tapaukseen.</xt>
             </xg>
          </tg>
@@ -25840,7 +25766,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">antaa vaste jhk</t>
             <xg>
-               <x>Systemet responderte på signalet.</x><!-- _oc -->
+               <x>Systemet responderte på signalet.</x> 
                <xt>Järjestelmä antoi vasteen signaaliin.</xt>
             </xg>
          </tg>
@@ -25864,7 +25790,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">johtaa jhk</t>
             <xg>
-               <x>Regnet resulterte i store forsinkelser.</x><!-- _oc -->
+               <x>Regnet resulterte i store forsinkelser.</x>
                <xt>Sade johti suuriin viivästyksiin.</xt>
             </xg>
          </tg>
@@ -25973,7 +25899,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">osua</t>
             <xg>
-               <x>Ballen råket vinduet.</x><!-- _oc -->
+               <x>Ballen råket vinduet.</x>
                <xt>Pallo osui ikkunaan.</xt>
             </xg>
          </tg>
@@ -25987,7 +25913,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tehdä yhteistyötä</t>
             <xg>
-               <x>Skolen samhandler med kommunen.</x><!-- _oc -->
+               <x>Skolen samhandler med kommunen.</x>
                <xt>Koulu tekee yhteistyötä kunnan kanssa.</xt>
             </xg>
          </tg>
@@ -26016,7 +25942,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">olla yksimielinen</t>
             <xg>
-               <x>De samstemte i vurderingen.</x><!-- _oc -->
+               <x>De samstemte i vurderingen.</x>
                <xt>He olivat arviosta yksimielisiä.</xt>
             </xg>
          </tg>
@@ -26120,7 +26046,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">hävetä</t>
             <xg>
-               <x>Han skammet seg over at han hadde løyet.</x><!-- _oc -->
+               <x>Han skammet seg over at han hadde løyet.</x>
                <xt>Hän häpesi sitä, että oli valehdellut.</xt>
             </xg>
          </tg>
@@ -26269,7 +26195,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">naarata - til noe kuulua jhk</t>
             <xg>
-               <x>Bygda sokner til den gamle kirka.</x><!-- _oc -->
+               <x>Bygda sokner til den gamle kirka.</x>
                <xt>Kylä kuuluu vanhan kirkon seurakuntaan.</xt>
             </xg>
          </tg>
@@ -26333,8 +26259,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">osoittaa jllek</t>
             <xg>
-               <x>Brevet er stilet til ordføreren.</x><!-- _oc -->
-               <xt>Kirje on osoitettu pormestarille.</xt>
+               <x>Hvem skal vi stile brevet til?</x>
+               <xt>Kenelle osoitamme kirjeen?</xt>
             </xg>
          </tg>
       </mg>
@@ -26422,8 +26348,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">liittää - en noe aiheuttaa jllek jtk</t>
             <xg>
-               <x>Skaden tilføyde ham store smerter.</x><!-- _oc -->
-               <xt>Vamma aiheutti hänelle kovia kipuja.</xt>
+               <x>Slaget tilføyde ham sterke smerter.</x>
+               <xt>Isku aiheutti hänelle kovia kipuja.</xt>
             </xg>
          </tg>
       </mg>
@@ -26436,7 +26362,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">liittää</t>
             <xg>
-               <x>De tilknyttet bygget til strømnettet.</x><!-- _oc -->
+               <x>De tilknyttet bygget til strømnettet.</x>
                <xt>He liittivät rakennuksen sähköverkkoon.</xt>
             </xg>
          </tg>
@@ -26465,7 +26391,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">viitata ilmoittaa</t>
             <xg>
-               <x>Alt tilsier at det blir regn.</x><!-- _oc -->
+               <x>Alt tilsier at det blir regn.</x>
                <xt>Kaikki viittaa siihen, että alkaa sataa.</xt>
             </xg>
          </tg>
@@ -26479,7 +26405,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">pyrkiä</t>
             <xg>
-               <x>Vi tilstreber enighet.</x><!-- _oc -->
+               <x>Vi tilstreber enighet.</x>
                <xt>Pyrimme yksimielisyyteen.</xt>
             </xg>
          </tg>
@@ -26628,7 +26554,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">altistaa</t>
             <xg>
-               <x>De underkastet prøven kraftig varme.</x><!-- _oc -->
+               <x>De underkastet prøven kraftig varme.</x>
                <xt>He altistivat näytteen voimakkaalle kuumuudelle.</xt>
             </xg>
          </tg>
@@ -26662,7 +26588,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">tiedottaa</t>
             <xg>
-               <x>Vi underrettet foreldrene om ulykken.</x><!-- _oc -->
+               <x>Vi underrettet foreldrene om ulykken.</x>
                <xt>Tiedotimme vanhemmille onnettomuudesta.</xt>
             </xg>
          </tg>
@@ -26706,7 +26632,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">laiminlyödä jättää tekemättä</t>
             <xg>
-               <x>Han unnlot å svare.</x><!-- _oc -->
+               <x>Han unnlot å svare.</x>
                <xt>Hän jätti vastaamatta.</xt>
             </xg>
          </tg>
@@ -26720,7 +26646,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">päästä jstk</t>
             <xg>
-               <x>Hun unnslapp fangenskapet.</x><!-- _oc -->
+               <x>Hun unnslapp fangenskapet.</x>
                <xt>Hän pääsi vankeudesta.</xt>
             </xg>
          </tg>
@@ -26759,7 +26685,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">jäädä pois</t>
             <xg>
-               <x>Han uteble fra møtet.</x><!-- _oc -->
+               <x>Han uteble fra møtet.</x>
                <xt>Hän jäi pois kokouksesta.</xt>
             </xg>
          </tg>
@@ -26944,7 +26870,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">jaotella</t>
             <xg>
-               <x>Rapporten er inndelt i fem kapitler.</x><!-- _oc -->
+               <x>Rapporten er inndelt i fem kapitler.</x>
                <xt>Raportti on jaoteltu viiteen lukuun.</xt>
             </xg>
          </tg>
@@ -27018,7 +26944,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">huolehtia</t>
             <xg>
-               <x>Hun ivaretar barnas interesser.</x><!-- _oc -->
+               <x>Hun ivaretar barnas interesser.</x>
                <xt>Hän huolehtii lasten eduista.</xt>
             </xg>
          </tg>
@@ -27110,7 +27036,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">armahtaa</t>
             <xg>
-               <x>Han ble benådet for forbrytelsen.</x><!-- _oc -->
+               <x>Han ble benådet for forbrytelsen.</x>
                <xt>Hänet armahdettiin rikoksestaan.</xt>
             </xg>
          </tg>
