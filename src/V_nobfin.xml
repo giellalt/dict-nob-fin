@@ -64,24 +64,19 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">varoitella</t>
-            <xg>
-               <x>Hun pleide å advare oss mot svindlere.</x>
-               <xt>Hän varoitteli meitä huijareista.</xt>
-            </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">advare</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="V">varoittaa</t>
             <xg>
                <x>Politiet advarte oss mot svindlere.</x>
                <xt>Poliisi varoitti meitä huijareista.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="V">varoitella</t>
+            <xg>
+               <x>Hun pleide å advare oss mot svindlere.</x>
+               <xt>Hän varoitteli meitä huijareista.</xt>
             </xg>
          </tg>
       </mg>
@@ -367,16 +362,6 @@ For the full license text, see the link above.</lic>
                <x>Han anga naboen til politiet.</x>
                <xt>Hän ilmiantoi naapurinsa poliisille.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">angi</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">ilmiantaa</t>
             <xg>
                <x>Hun anga tyven til politiet.</x>
                <xt>Hän ilmiantoi varkaan poliisille.</xt>
@@ -602,16 +587,6 @@ For the full license text, see the link above.</lic>
                <x>Hun antydet at det kunne bli endringer.</x>
                <xt>Hän vihjasi mahdollisista muutoksista.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">antyde</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">vihjata</t>
             <xg>
                <x>Han antydet at prisene kunne stige.</x>
                <xt>Hän vihjasi hintojen mahdollisesta noususta.</xt>
@@ -1232,16 +1207,6 @@ For the full license text, see the link above.</lic>
                <x>Han avsto fra å kreve erstatning.</x>
                <xt>Hän luopui korvausvaatimuksesta.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">avstå</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">luopua</t>
             <xg>
                <x>De avsto fra å bruke forkjøpsretten.</x>
                <xt>He luopuivat etuosto-oikeudestaan.</xt>
@@ -1295,16 +1260,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="V">avverge</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">torjua</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="V">avvike</l>
       </lg>
       <mg>
@@ -1314,16 +1269,6 @@ For the full license text, see the link above.</lic>
                <x>Resultatet avviker fra prognosen.</x>
                <xt>Tulos poikkeaa ennusteesta.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">avvise</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">torjua</t>
          </tg>
       </mg>
    </e>
@@ -2743,16 +2688,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="V">bevitne</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">todistaa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="V">bevæpne</l>
       </lg>
       <mg>
@@ -3363,16 +3298,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="V">bryne</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">hioa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="V">bry seg om</l>
       </lg>
       <mg>
@@ -3703,7 +3628,7 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e>
+   <e src="spl">
       <lg>
          <l pos="V">bøye seg</l>
       </lg>
@@ -3712,11 +3637,6 @@ For the full license text, see the link above.</lic>
             <t pos="V">kumartua</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bøye seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <re>fysisk</re>
@@ -3731,16 +3651,6 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <re>gå med på</re>
             <t pos="V">suostutella</t>
-         </tg>
-      </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="V">bøye seg</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">kumartua</t>
          </tg>
       </mg>
       <mg>
@@ -4348,16 +4258,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">uistella</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">dosere</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">annostella</t>
          </tg>
       </mg>
    </e>
@@ -6647,16 +6547,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">rappeutua</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forfalske</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">väärentää</t>
          </tg>
       </mg>
    </e>
@@ -11887,16 +11777,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="V">isolere</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">eristää</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="V">isolere seg</l>
       </lg>
       <mg>
@@ -12058,16 +11938,6 @@ For the full license text, see the link above.</lic>
                <x>Hun justerte temperaturen til tjue grader.</x>
                <xt>Hän sääti lämpötilan kahteenkymmeneen asteeseen.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">justere</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">säätää</t>
          </tg>
       </mg>
    </e>
@@ -14410,30 +14280,10 @@ For the full license text, see the link above.</lic>
                <x>Hun lider av migrene.</x>
                <xt>Hän kärsii migreenistä.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lide</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">kärsiä</t>
             <xg>
                <x>Avlingene led under tørken.</x>
                <xt>Sato kärsi kuivuudesta.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lide</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">kärsiä</t>
             <xg>
                <x>Pasienten lider av søvnløshet.</x>
                <xt>Potilas kärsii unettomuudesta.</xt>
@@ -15743,16 +15593,6 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e>
-      <lg>
-         <l pos="V">motivere</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">motivoida</t>
-         </tg>
-      </mg>
-   </e>
    <e src="spl">
       <lg>
          <l pos="V">motsette</l>
@@ -16429,16 +16269,6 @@ For the full license text, see the link above.</lic>
                <x>Hun omvendte seg til katolisismen.</x>
                <xt>Hän kääntyi katolilaisuuteen.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">operere</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">leikata</t>
          </tg>
       </mg>
    </e>
@@ -18919,16 +18749,6 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kunnioittaa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">respektere</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="V">noudattaa</t>
          </tg>
       </mg>
@@ -20151,16 +19971,6 @@ For the full license text, see the link above.</lic>
                <x>Han senket seg til å spre rykter.</x>
                <xt>Hän alentui levittämään juoruja.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">senke seg</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">alentua</t>
          </tg>
       </mg>
    </e>
@@ -21890,16 +21700,6 @@ For the full license text, see the link above.</lic>
                <x>Vi snakket sammen om ferien.</x>
                <xt>Juttelimme lomasta.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">snappe</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">siepata</t>
          </tg>
       </mg>
    </e>
@@ -25951,16 +25751,6 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e>
-      <lg>
-         <l pos="V">utsondre</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">erittää</t>
-         </tg>
-      </mg>
-   </e>
    <e src="spl">
       <lg>
          <l pos="V">utsondre</l>
@@ -26013,16 +25803,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ääntää</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">uttrykke</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="V">ilmaista</t>
          </tg>
       </mg>
    </e>
