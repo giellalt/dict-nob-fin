@@ -542,24 +542,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">arvella</t>
+            <t pos="V">arvella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">anta</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">olettaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">anta</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">päätellä</t>
@@ -659,14 +649,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">järjestää</t>
+            <t pos="V">järjestää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">arrangere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sovittaa</t>
@@ -777,14 +762,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">katketa</t>
+            <t pos="V">katketa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">avbryte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">keskeyttää</t>
@@ -923,14 +903,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">jäädyttää</t>
+            <t pos="V">jäädyttää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">avkjøle</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">jäähdyttää</t>
@@ -963,14 +938,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">perua</t>
+            <t pos="V">perua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">avlyse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">peruuttaa</t>
@@ -1114,14 +1084,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">lakkauttaa</t>
+            <t pos="V">lakkauttaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">avslutte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">lopettaa</t>
@@ -1154,14 +1119,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">heijastaa</t>
+            <t pos="V">heijastaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">avspeile</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">heijastua</t>
@@ -1171,11 +1131,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">avspeile</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kuvastaa</t>
@@ -1188,18 +1143,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kieltäytyä</t>
+            <t pos="V">kieltäytyä</t><!-- oc -->
             <xg>
                <x>Hun avsto fra å kommentere saken.</x>
                <xt>Hän kieltäytyi kommentoimasta asiaa.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">avstå</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">luopua</t>
@@ -1288,14 +1238,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kylpeä</t>
+            <t pos="V">kylpeä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bade</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kylvettää</t>
@@ -1368,14 +1313,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hakata</t>
+            <t pos="V">hakata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">banke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">koputtaa</t>
@@ -1406,14 +1346,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">anoa</t>
+            <t pos="V">anoa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">be</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pyytää</t>
@@ -1423,11 +1358,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">be</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">rukoilla</t>
@@ -1451,14 +1381,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">huijata</t>
+            <t pos="V">huijata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bedra</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pettää</t>
@@ -1471,14 +1396,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">arvostella</t>
+            <t pos="V">arvostella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bedømme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">harkita</t>
@@ -1575,24 +1495,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hedelmöittää</t>
+            <t pos="V">hedelmöittää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">befrukte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">siittää</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">befrukte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">siitä</t>
@@ -1605,14 +1515,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pyytää</t>
+            <t pos="V">pyytää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">begjære</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaatia</t>
@@ -1763,14 +1668,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hallinnoida</t>
+            <t pos="V">hallinnoida</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">beherske</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">hallita</t>
@@ -1827,24 +1727,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">todentaa</t>
+            <t pos="V">todentaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bekrefte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">todistaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bekrefte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vahvistaa</t>
@@ -1867,18 +1757,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">huolestua</t>
+            <t pos="V">huolestua</t><!-- oc -->
             <xg>
                <x>Hun ble bekymret for sønnen sin.</x>
                <xt>Hän huolestui pojastaan.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bekymre seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">huolestuttaa</t>
@@ -2148,24 +2033,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kirjoittaa</t>
+            <t pos="V">kirjoittaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">beskrive</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kuvailla</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">beskrive</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kuvata</t>
@@ -2196,18 +2071,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">suojata</t>
+            <t pos="V">suojata</t><!-- oc -->
             <xg>
                <x>Denne jakka beskytter mot vinden.</x>
                <xt>Tämä takki suojaa tuulelta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">beskytte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">suojella</t>
@@ -2234,24 +2104,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">määrittää</t>
+            <t pos="V">määrittää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bestemme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">määrätä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bestemme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">päättää</t>
@@ -2282,14 +2142,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">tilata</t>
+            <t pos="V">tilata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bestille</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">varata</t>
@@ -2330,18 +2185,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kiistellä</t>
+            <t pos="V">kiistellä</t><!-- oc -->
             <xg>
                <x>De bestred hverandres påstander om eierskapet.</x>
                <xt>He kiistelivät toistensa väitteet omistusoikeudesta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bestride</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kiistää</t>
@@ -2378,18 +2228,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kyläillä</t>
+            <t pos="V">kyläillä</t><!-- oc -->
             <xg>
                <x>Vi besøkte bestemor på søndag.</x>
                <xt>Kyläilimme sunnuntaina isoäidin luona.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">besøke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">käydä</t>
@@ -2399,11 +2244,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">besøke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vierailla</t>
@@ -2435,14 +2275,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">lunastaa</t>
+            <t pos="V">lunastaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">betale</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">maksaa</t>
@@ -2507,24 +2342,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">korostaa</t>
+            <t pos="V">korostaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">betone</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">painottaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">betone</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">painottua</t>
@@ -2590,14 +2415,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ihailla</t>
+            <t pos="V">ihailla</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">beundre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ihastella</t>
@@ -2746,14 +2566,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">sekoittaa</t>
+            <t pos="V">sekoittaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">blande</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">seostaa</t>
@@ -2858,14 +2673,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">vilkkua</t>
+            <t pos="V">vilkkua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">blinke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">välkkyä</t>
@@ -2963,14 +2773,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">puhaltaa</t>
+            <t pos="V">puhaltaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">blåse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tuulla</t>
@@ -3112,14 +2917,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">katketa</t>
+            <t pos="V">katketa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">brekke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">murtua</t>
@@ -3167,14 +2967,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">levittäytyä</t>
+            <t pos="V">levittäytyä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bre seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">levitä</t>
@@ -3187,14 +2982,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">taitella</t>
+            <t pos="V">taitella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">brette</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">taittaa</t>
@@ -3262,14 +3052,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">käyttää</t>
+            <t pos="V">käyttää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bruke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">viljellä</t>
@@ -3302,14 +3087,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">huolia</t>
+            <t pos="V">huolia</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bry seg om</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">piitata</t>
@@ -3319,11 +3099,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bry seg om</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">välittää</t>
@@ -3340,24 +3115,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">murtaa</t>
+            <t pos="V">murtaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bryte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">painia</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bryte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">rikkoa</t>
@@ -3418,14 +3183,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">karjaista</t>
+            <t pos="V">karjaista</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">brøle</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">karjua</t>
@@ -3438,24 +3198,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">mekastaa</t>
+            <t pos="V">mekastaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bråke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">mellakoida</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bråke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">meluta</t>
@@ -3478,14 +3228,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kumartaa</t>
+            <t pos="V">kumartaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bukke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sortua</t>
@@ -3573,14 +3318,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kantaa</t>
+            <t pos="V">kantaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">bære</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">varsoa</t>
@@ -3678,14 +3418,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hillitä</t>
+            <t pos="V">hillitä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">båndlegge</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">jäädyttää</t>
@@ -3761,14 +3496,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">määritellä</t>
+            <t pos="V">määritellä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">definere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">määrittää</t>
@@ -3812,24 +3542,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kattaa</t>
+            <t pos="V">kattaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">dekke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">peittää</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">dekke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">päällystää</t>
@@ -3862,14 +3582,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kirjoa</t>
+            <t pos="V">kirjoa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">dekorere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">koristaa</t>
@@ -3960,14 +3675,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hillitä</t>
+            <t pos="V">hillitä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">dempe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaimentaa</t>
@@ -4105,18 +3815,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">keskustella</t>
+            <t pos="V">keskustella</t><!-- oc -->
             <xg>
                <x>Vi diskuterte forslaget.</x>
                <xt>Keskustelimme ehdotuksesta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">diskutere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kinastella</t>
@@ -4153,14 +3858,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hyödyntää</t>
+            <t pos="V">hyödyntää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">disponere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">jäsentää</t>
@@ -4350,14 +4050,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kiertää</t>
+            <t pos="V">kiertää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">dreie</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pyöriä</t>
@@ -4367,11 +4062,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">dreie</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vieriä</t>
@@ -4404,14 +4094,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">surmata</t>
+            <t pos="V">surmata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">drepe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tappaa</t>
@@ -4444,14 +4129,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ajelehtia</t>
+            <t pos="V">ajelehtia</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">drive</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">nopeuttaa</t>
@@ -4494,28 +4174,18 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">neuvotella</t>
+            <t pos="V">neuvotella</t><!-- oc -->
             <xg>
                <x>Partene drøftet lønna.</x>
                <xt>Osapuolet neuvottelivat palkasta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">drøfte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pohtia</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">drøfte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">puida</t>
@@ -4528,18 +4198,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">haaveilla</t>
+            <t pos="V">haaveilla</t><!-- oc -->
             <xg>
                <x>Hun drømmer om sitt eget hus.</x>
                <xt>Hän haaveilee omasta talosta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">drømme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">uneksia</t>
@@ -4584,14 +4249,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">herua</t>
+            <t pos="V">herua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">dukke opp</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ilmaantua</t>
@@ -4836,18 +4496,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">muuntaa</t>
+            <t pos="V">muuntaa</t><!-- oc -->
             <xg>
                <x>De endret teksten til en dialog.</x>
                <xt>He muunsivat tekstin vuoropuheluksi.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">endre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">muuttaa</t>
@@ -5022,14 +4677,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">vallata</t>
+            <t pos="V">vallata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">erobre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">valloittaa</t>
@@ -5121,14 +4771,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">etsata</t>
+            <t pos="V">etsata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">etse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">syövyttää</t>
@@ -5280,14 +4925,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">aleta</t>
+            <t pos="V">aleta</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">falle sammen</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">luhistua</t>
@@ -5300,14 +4940,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hiipua</t>
+            <t pos="V">hiipua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">falme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">himmetä</t>
@@ -5340,14 +4975,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">sävyttää</t>
+            <t pos="V">sävyttää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">farge av</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">värjätä</t>
@@ -5414,14 +5044,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">päätellä</t>
+            <t pos="V">päätellä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fastslå</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">todeta</t>
@@ -5492,14 +5117,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">juhlia</t>
+            <t pos="V">juhlia</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">feire</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">viettää</t>
@@ -5603,14 +5223,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">viilata</t>
+            <t pos="V">viilata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">file</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">viiltää</t>
@@ -5693,14 +5308,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">esiintyä</t>
+            <t pos="V">esiintyä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">finnes</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">löytyä</t>
@@ -5733,24 +5343,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kalastaa</t>
+            <t pos="V">kalastaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fiske</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">onkia</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fiske</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pyydystää</t>
@@ -5925,14 +5525,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kellua</t>
+            <t pos="V">kellua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">flyte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">lainehtia</t>
@@ -5945,28 +5540,18 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">muuttaa</t>
+            <t pos="V">muuttaa</t><!-- oc -->
             <xg>
                <x>De flyttet fra Tromsø til Oslo.</x>
                <xt>He muuttivat Tromssasta Osloon.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">flytte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">siirtää</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">flytte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">suunnata</t>
@@ -6076,14 +5661,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kohentaa</t>
+            <t pos="V">kohentaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forbedre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">parantaa</t>
@@ -6145,18 +5725,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pysytellä</t>
+            <t pos="V">pysytellä</t><!-- oc -->
             <xg>
                <x>Hun forble i bakgrunnen.</x>
                <xt>Hän pysytteli taka-alalla.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forbli</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pysyä</t>
@@ -6213,14 +5788,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">evätä</t>
+            <t pos="V">evätä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forby</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kieltää</t>
@@ -6247,18 +5817,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">jakaantua</t>
+            <t pos="V">jakaantua</t><!-- oc -->
             <xg>
                <x>Deltakerne fordelte seg på tre grupper.</x>
                <xt>Osallistujat jakaantuivat kolmeen ryhmään.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fordele seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">jakautua</t>
@@ -6300,18 +5865,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">paneutua</t>
+            <t pos="V">paneutua</t><!-- oc -->
             <xg>
                <x>Hun vil fordype seg i emnet.</x>
                <xt>Hän haluaa paneutua aiheeseen.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fordype</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">syventää</t>
@@ -6432,18 +5992,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">yhdistää</t>
+            <t pos="V">yhdistää</t><!-- oc -->
             <xg>
                <x>Hun forente nye ideer med gamle tradisjoner.</x>
                <xt>Hän yhdisti uudet ideat vanhoihin perinteisiin.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forene</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">yhtyä</t>
@@ -6663,18 +6218,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">suhtautua</t>
+            <t pos="V">suhtautua</t><!-- oc -->
             <xg>
                <x>Hvordan forholder du deg til forslaget?</x>
                <xt>Miten suhtaudut ehdotukseen?</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forholde seg til</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">suhteuttaa</t>
@@ -6701,14 +6251,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">korottaa</t>
+            <t pos="V">korottaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forhøye</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ylentää</t>
@@ -6786,14 +6331,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pyytää</t>
+            <t pos="V">pyytää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forlange</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaatia</t>
@@ -6900,24 +6440,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pienentää</t>
+            <t pos="V">pienentää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forminske</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pienetä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forminske</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vähentää</t>
@@ -6940,14 +6470,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">uudistaa</t>
+            <t pos="V">uudistaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fornye</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">uusia</t>
@@ -6960,14 +6485,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">uudistua</t>
+            <t pos="V">uudistua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fornye seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">uusiutua</t>
@@ -7271,14 +6791,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">käsittää</t>
+            <t pos="V">käsittää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forstå</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ymmärtää</t>
@@ -7291,24 +6806,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">puoltaa</t>
+            <t pos="V">puoltaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forsvare</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">puolustaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forsvare</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">varjella</t>
@@ -7321,18 +6826,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">häipyä</t>
+            <t pos="V">häipyä</t><!-- oc -->
             <xg>
                <x>Sjåføren forsvant fra ulykkesstedet.</x>
                <xt>kuljettaja häipyi onnettomuuspaikalta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forsvinne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">hävitä</t>
@@ -7342,11 +6842,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">forsvinne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kadota</t>
@@ -7379,7 +6874,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kertoa</t>
+            <t pos="V">kertoa</t><!-- oc -->
             <xg>
                <x>Jeg er fremdeles sjenert for å fortelle hva slags musikk jeg hører på.</x>
                <xt>Arastelen edelleen kertoa millaista musiikkia kuuntelen.</xt>
@@ -7390,11 +6885,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fortelle</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">selostaa</t>
@@ -7560,14 +7050,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kuvata</t>
+            <t pos="V">kuvata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fotografere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">valokuvata</t>
@@ -7594,14 +7079,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ajattaa</t>
+            <t pos="V">ajattaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">frakte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kuljettaa</t>
@@ -7673,14 +7153,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">esitellä</t>
+            <t pos="V">esitellä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">framvise</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">näytellä</t>
@@ -7794,24 +7269,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">edistää</t>
+            <t pos="V">edistää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fremme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">esittää</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fremme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kehitellä</t>
@@ -8008,14 +7473,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">käydä</t>
+            <t pos="V">käydä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fungere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">toimia</t>
@@ -8048,14 +7508,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">sisustaa</t>
+            <t pos="V">sisustaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fylle</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">täyttää</t>
@@ -8072,14 +7527,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ravita</t>
+            <t pos="V">ravita</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">fø</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ruokkia</t>
@@ -8252,24 +7702,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">aloittaa</t>
+            <t pos="V">aloittaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">få i gang</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">alustaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">få i gang</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">käynnistää</t>
@@ -8621,14 +8061,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">koskea</t>
+            <t pos="V">koskea</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjelde</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">päteä</t>
@@ -8715,24 +8150,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">läpäistä</t>
+            <t pos="V">läpäistä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjennomføre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">suorittaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjennomføre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">toteuttaa</t>
@@ -8880,14 +8305,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">laiduntaa</t>
+            <t pos="V">laiduntaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjete</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">paimentaa</t>
@@ -8900,18 +8320,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">arvailla</t>
+            <t pos="V">arvailla</t><!-- oc -->
             <xg>
                <x>Dette gjettet jeg allerede i 1999.</x>
                <xt>Arvasin sen jo 1999.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjette</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">arvata</t>
@@ -8934,24 +8349,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kätkeä</t>
+            <t pos="V">kätkeä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjømme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">piilottaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjømme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">salata</t>
@@ -8968,18 +8373,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kätkeytyä</t>
+            <t pos="V">kätkeytyä</t><!-- oc -->
             <xg>
                <x>Barnet gjømte seg under bordet.</x>
                <xt>Lapsi kätkeytyi pöydän alle.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjømme seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">piiloutua</t>
@@ -9108,14 +8508,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">siistiä</t>
+            <t pos="V">siistiä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjøre reint</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">siivota</t>
@@ -9138,14 +8533,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">valmentaa</t>
+            <t pos="V">valmentaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjøre seg klar</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">valmistautua</t>
@@ -9155,11 +8545,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gjøre seg klar</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">varustautua</t>
@@ -9288,18 +8673,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">liukastua</t>
+            <t pos="V">liukastua</t><!-- oc -->
             <xg>
                <x>Hun gled på isen og falt.</x>
                <xt>Hän liukastui jäällä ja kaatui.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gli</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">liukua</t>
@@ -9352,14 +8732,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hyväksyä</t>
+            <t pos="V">hyväksyä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">godta</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kelpuuttaa</t>
@@ -9406,14 +8781,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">tarkastella</t>
+            <t pos="V">tarkastella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">granske</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tarkkailla</t>
@@ -9470,18 +8840,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kyetä</t>
+            <t pos="V">kyetä</t><!-- oc -->
             <xg>
                <x>Hun greide å løse problemet.</x>
                <xt>Hän kykeni ratkaisemaan ongelman.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">greie</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pystyä</t>
@@ -9498,18 +8863,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pärjätä</t>
+            <t pos="V">pärjätä</t><!-- oc -->
             <xg>
                <x>Hun greier seg med lite penger.</x>
                <xt>Hän pärjää vähällä rahalla.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">greie seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">selviytyä</t>
@@ -9649,14 +9009,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kävellä</t>
+            <t pos="V">kävellä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gå</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">käydä</t>
@@ -9666,11 +9021,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gå</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">mennä</t>
@@ -9693,14 +9043,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">edetä</t>
+            <t pos="V">edetä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gå fram</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">menetellä</t>
@@ -9733,14 +9078,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hajota</t>
+            <t pos="V">hajota</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">gå i stykker</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">särkyä</t>
@@ -9904,14 +9244,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hakata</t>
+            <t pos="V">hakata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">hakke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pilkkoa</t>
@@ -10093,18 +9428,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ajautua</t>
+            <t pos="V">ajautua</t><!-- oc -->
             <xg>
                <x>Selskapet havnet i en krise.</x>
                <xt>Yritys ajautui kriisiin.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">havne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">joutua</t>
@@ -10261,14 +9591,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hakea</t>
+            <t pos="V">hakea</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">hente</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">noutaa</t>
@@ -10369,7 +9694,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ehkäistä</t>
+            <t pos="V">ehkäistä</t><!-- oc -->
          </tg>
       </mg>
       <mg>
@@ -10377,11 +9702,6 @@ For the full license text, see the link above.</lic>
             <t pos="V">estää</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">hindre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">haitata</t>
@@ -10391,11 +9711,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">hindre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pidättää</t>
@@ -10408,18 +9723,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">auttaa</t>
+            <t pos="V">auttaa</t><!-- oc -->
             <xg>
                <x>Hun hjalp meg med leksene.</x>
                <xt>Hän auttoi minua läksyissä.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">hjelpe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">avustaa</t>
@@ -10442,18 +9752,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">oikeuttaa</t>
+            <t pos="V">oikeuttaa</t><!-- oc -->
             <xg>
                <x>Loven hjemler erstatning for slike skader.</x>
                <xt>Laki oikeuttaa korvaukseen tällaisista vahingoista.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">hjemle</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">perustua</t>
@@ -10488,14 +9793,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pidetä</t>
+            <t pos="V">pidetä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">holde</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pitää</t>
@@ -10616,18 +9916,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hyppiä</t>
+            <t pos="V">hyppiä</t><!-- oc -->
             <xg>
                <x>Ei russisk kvinne hoppa uti en iskald innsjø.</x>
                <xt>Venäläisnainen hyppäsi jäiseen järveen.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">hoppe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">hypätä</t>
@@ -10650,14 +9945,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">paisua</t>
+            <t pos="V">paisua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">hovne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">turvota</t>
@@ -10775,18 +10065,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kuulostaa</t>
+            <t pos="V">kuulostaa</t><!-- oc -->
             <xg>
                <x>Det høres ut som en god idé.</x>
                <xt>Se kuulostaa hyvältä idealta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">høres</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kuulua</t>
@@ -10926,14 +10211,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kuvata</t>
+            <t pos="V">kuvata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">illustrere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kuvittaa</t>
@@ -11150,18 +10430,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">sisältyä</t>
+            <t pos="V">sisältyä</t><!-- oc -->
             <xg>
                <x>Prisen inneholder moms.</x>
                <xt>Hintaan sisältyy arvonlisävero.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">inneholde</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sisältää</t>
@@ -11367,14 +10642,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">myöntyä</t>
+            <t pos="V">myöntyä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">innrømme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">myöntää</t>
@@ -11384,11 +10654,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">innrømme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tunnustaa</t>
@@ -11415,14 +10680,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kaventaa</t>
+            <t pos="V">kaventaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">innskrenke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">supistaa</t>
@@ -11494,14 +10754,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">sattua</t>
+            <t pos="V">sattua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">inntreffe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tapailla</t>
@@ -11552,14 +10807,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">tarkistaa</t>
+            <t pos="V">tarkistaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">inspisere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">valvoa</t>
@@ -11582,14 +10832,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">integroida</t>
+            <t pos="V">integroida</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">integrere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">yhdentää</t>
@@ -11612,14 +10857,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">haastatella</t>
+            <t pos="V">haastatella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">intervjue</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kysellä</t>
@@ -11809,18 +11049,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">intoilla</t>
+            <t pos="V">intoilla</t><!-- oc -->
             <xg>
                <x>Hun ivret for den nye planen.</x>
                <xt>Hän intoili uudesta suunnitelmasta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">ivre for</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">uurastaa</t>
@@ -11833,14 +11068,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">jahdata</t>
+            <t pos="V">jahdata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">jage</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">metsästää</t>
@@ -11863,14 +11093,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">tasata</t>
+            <t pos="V">tasata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">jamne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tasoittaa</t>
@@ -11883,14 +11108,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">latistaa</t>
+            <t pos="V">latistaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">jevne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">suurustaa</t>
@@ -12343,18 +11563,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kiivetä</t>
+            <t pos="V">kiivetä</t><!-- oc -->
             <xg>
                <x>Katten klatret opp i treet.</x>
                <xt>Kissa kiipesi puuhun.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">klatre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kivuta</t>
@@ -12410,14 +11625,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ahdistaa</t>
+            <t pos="V">ahdistaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">klemme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">puristaa</t>
@@ -12464,14 +11674,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kilistä</t>
+            <t pos="V">kilistä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">klinge</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">soida</t>
@@ -12529,14 +11734,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">puristaa</t>
+            <t pos="V">puristaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">klype</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">puristella</t>
@@ -12549,14 +11749,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">halkaista</t>
+            <t pos="V">halkaista</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">kløyve</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">halkoa</t>
@@ -12624,18 +11819,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">nitistää</t>
+            <t pos="V">nitistää</t><!-- oc -->
             <xg>
                <x>Jeg tok han i kragen og klemte han opp i et hjørne.</x>
                <xt>Otin kravatista kiinni ja ahdistin hänet nurkkaan.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">knuge</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">nujertaa</t>
@@ -12648,14 +11838,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">murskata</t>
+            <t pos="V">murskata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">knuse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">särkeä</t>
@@ -12910,14 +12095,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hyvittää</t>
+            <t pos="V">hyvittää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">kompensere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kompensoida</t>
@@ -13059,18 +12239,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kilpailla</t>
+            <t pos="V">kilpailla</t><!-- oc -->
             <xg>
                <x>De konkurrerer om førsteplassen.</x>
                <xt>He kilpailevat ykkössijasta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">konkurrere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kisata</t>
@@ -13080,11 +12255,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">konkurrere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">otella</t>
@@ -13207,14 +12377,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">korjata</t>
+            <t pos="V">korjata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">korrigere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">oikoa</t>
@@ -13237,18 +12402,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">inttää</t>
+            <t pos="V">inttää</t><!-- oc -->
             <xg>
                <x>De kranglet om hvem som hadde rett.</x>
                <xt>He inttivät siitä, kuka oli oikeassa.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">krangle</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">riidellä</t>
@@ -13315,14 +12475,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">arvostella</t>
+            <t pos="V">arvostella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">kritisere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kritisoida</t>
@@ -13375,24 +12530,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">risteyttää</t>
+            <t pos="V">risteyttää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">krysse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ristiä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">krysse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ylittää</t>
@@ -13474,18 +12619,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ilmoittaa</t>
+            <t pos="V">ilmoittaa</t><!-- oc -->
             <xg>
                <x>Kommunen kunngjorde at veien skulle stenges.</x>
                <xt>Kunta ilmoitti tien sulkemisesta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">kunngjøre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kuuluttaa</t>
@@ -13620,14 +12760,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kuristaa</t>
+            <t pos="V">kuristaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">kvele</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaimentaa</t>
@@ -13660,14 +12795,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">karsia</t>
+            <t pos="V">karsia</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">kviste</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pelkistää</t>
@@ -13710,14 +12840,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pussata</t>
+            <t pos="V">pussata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">kysse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">suudella</t>
@@ -13750,14 +12875,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ladata</t>
+            <t pos="V">ladata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lade</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">varautua</t>
@@ -13859,14 +12979,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kuormata</t>
+            <t pos="V">kuormata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">laste</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">lastata</t>
@@ -13909,14 +13024,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">teeskennellä</t>
+            <t pos="V">teeskennellä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">late som</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tekeytyä</t>
@@ -13948,18 +13058,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">nauraa</t>
+            <t pos="V">nauraa</t><!-- oc -->
             <xg>
                <x>De lo av vitsen.</x>
                <xt>He nauroivat vitsille.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">le</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">naurahtaa</t>
@@ -13972,14 +13077,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">johtaa</t>
+            <t pos="V">johtaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lede</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">juontaa</t>
@@ -14032,14 +13132,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">huomata</t>
+            <t pos="V">huomata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">legge merke til</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">noteerata</t>
@@ -14062,14 +13157,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">summata</t>
+            <t pos="V">summata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">legge sammen</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">yhteenlaskea</t>
@@ -14096,14 +13186,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kartuttaa</t>
+            <t pos="V">kartuttaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">legge til</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">lisätä</t>
@@ -14164,18 +13249,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">nojata</t>
+            <t pos="V">nojata</t><!-- oc -->
             <xg>
                <x>Hun lente seg mot veggen.</x>
                <xt>Hän nojasi seinään.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lene seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">nojautua</t>
@@ -14231,14 +13311,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">keventää</t>
+            <t pos="V">keventää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lette</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">lievittää</t>
@@ -14297,14 +13372,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">maata</t>
+            <t pos="V">maata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">ligge</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sijaita</t>
@@ -14359,20 +13429,15 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e>
+   <e src="spl">
       <lg>
          <l pos="V">lindre</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">lieventää</t>
+            <t pos="V">lieventää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="V">lindre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">lievitää</t>
@@ -14524,14 +13589,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ihmetyttää</t>
+            <t pos="V">ihmetyttää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lure på</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kummastella</t>
@@ -14578,18 +13638,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">menestyä</t>
+            <t pos="V">menestyä</t><!-- oc -->
             <xg>
                <x>Hun lyktes i næringslivet.</x>
                <xt>Hän menestyi liike-elämässä.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lykkes</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">onnistua</t>
@@ -14616,24 +13671,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hehkua</t>
+            <t pos="V">hehkua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lyse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">hehkuttaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lyse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">loistaa</t>
@@ -14646,14 +13691,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">sivistyä</t>
+            <t pos="V">sivistyä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">lysne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">valjeta</t>
@@ -14710,24 +13750,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kohottaa</t>
+            <t pos="V">kohottaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">løfte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">korottaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">løfte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">nostaa</t>
@@ -14780,18 +13810,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">irrottaa</t>
+            <t pos="V">irrottaa</t><!-- oc -->
             <xg>
                <x>Hun løste båten fra brygga.</x>
                <xt>Hän irrotti veneen laiturista.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">løse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ratkaista</t>
@@ -14858,18 +13883,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">irrota</t>
+            <t pos="V">irrota</t><!-- oc -->
             <xg>
                <x>Knappen løsnet fra jakka.</x>
                <xt>Nappi irtosi takista.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">løsne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">irtaantua</t>
@@ -14879,11 +13899,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">løsne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">lohjeta</t>
@@ -14948,14 +13963,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">jauhaa</t>
+            <t pos="V">jauhaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">male</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">maalata</t>
@@ -15046,14 +14056,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">osoittaa</t>
+            <t pos="V">osoittaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">markere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">viitata</t>
@@ -15110,14 +14115,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ruokkia</t>
+            <t pos="V">ruokkia</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">mate</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">syöttää</t>
@@ -15130,18 +14130,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ilmoittaa</t>
+            <t pos="V">ilmoittaa</t><!-- oc -->
             <xg>
                <x>Hun meddelte oss at møtet var avlyst.</x>
                <xt>Hän ilmoitti meille kokouksen perumisesta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">meddele</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tiedottaa</t>
@@ -15151,11 +14146,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">meddele</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">viestiä</t>
@@ -15192,14 +14182,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">sovitella</t>
+            <t pos="V">sovitella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">mekle</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">välittää</t>
@@ -15251,14 +14236,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">meinata</t>
+            <t pos="V">meinata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">mene</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tarkoittaa</t>
@@ -15281,14 +14261,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">merkittää</t>
+            <t pos="V">merkittää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">merke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">merkitä</t>
@@ -15341,14 +14316,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">muistella</t>
+            <t pos="V">muistella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">minnes</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">muistua</t>
@@ -15692,14 +14662,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kohdata</t>
+            <t pos="V">kohdata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">møte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tavoittaa</t>
@@ -15756,14 +14721,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">huijata</t>
+            <t pos="V">huijata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">narre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">hämätä</t>
@@ -15840,14 +14800,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kieliä</t>
+            <t pos="V">kieliä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">nekte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kieltäytyä</t>
@@ -15993,24 +14948,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">lähentyä</t>
+            <t pos="V">lähentyä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">nærme seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">lähestyä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">nærme seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">lähetä</t>
@@ -16057,14 +15002,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ulottaa</t>
+            <t pos="V">ulottaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">nå</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ulottua</t>
@@ -16161,14 +15101,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">saartaa</t>
+            <t pos="V">saartaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">omgi</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ympäröidä</t>
@@ -16205,18 +15140,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">menehtyä</t>
+            <t pos="V">menehtyä</t><!-- oc -->
             <xg>
                <x>Han omkom i en ulykke.</x>
                <xt>Hän menehtyi onnettomuudessa.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">omkomme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tuhoutua</t>
@@ -16288,24 +15218,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">säilyttää</t>
+            <t pos="V">säilyttää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">oppbevare</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tallentaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">oppbevare</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tallettaa</t>
@@ -16318,24 +15238,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">havaita</t>
+            <t pos="V">havaita</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">oppdage</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">oivaltaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">oppdage</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tiedostaa</t>
@@ -16368,14 +15278,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kehoittaa</t>
+            <t pos="V">kehoittaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">oppfordre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kehottaa</t>
@@ -16402,18 +15307,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">käyttäytyä</t>
+            <t pos="V">käyttäytyä</t><!-- oc -->
             <xg>
                <x>Han oppførte seg som et barn.</x>
                <xt>Hän käyttäytyi kuin lapsi.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">oppføre seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">menetellä</t>
@@ -16729,14 +15629,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">järjestää</t>
+            <t pos="V">järjestää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">organisere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">organisoida</t>
@@ -16779,14 +15674,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">jaksaa</t>
+            <t pos="V">jaksaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">orke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">viitsiä</t>
@@ -17122,14 +16012,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">valvoa</t>
+            <t pos="V">valvoa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">overvåke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">valvottaa</t>
@@ -17285,14 +16170,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kiduttaa</t>
+            <t pos="V">kiduttaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">pine</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">piinata</t>
@@ -17348,14 +16228,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kaavailla</t>
+            <t pos="V">kaavailla</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">planlegge</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">suunnitella</t>
@@ -17418,14 +16293,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hoitaa</t>
+            <t pos="V">hoitaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">pleie</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaalia</t>
@@ -17438,14 +16308,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">keräillä</t>
+            <t pos="V">keräillä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">plukke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">poimia</t>
@@ -17546,18 +16411,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">esitellä</t>
+            <t pos="V">esitellä</t><!-- oc -->
             <xg>
                <x>Hun presenterte kollegaen sin for oss.</x>
                <xt>Hän esitteli työtoverinsa meille.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">presentere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">esittää</t>
@@ -17570,14 +16430,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">tarkentaa</t>
+            <t pos="V">tarkentaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">presisere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">täsmentää</t>
@@ -17590,18 +16445,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">painostaa</t>
+            <t pos="V">painostaa</t><!-- oc -->
             <xg>
                <x>De presset ham til å si opp.</x>
                <xt>He painostivat häntä irtisanoutumaan.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">presse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">puristaa</t>
@@ -17689,18 +16539,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">protestoida</t>
+            <t pos="V">protestoida</t><!-- oc -->
             <xg>
                <x>De protesterte mot vedtaket.</x>
                <xt>He protestoivat päätöstä vastaan.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">protestere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vastustaa</t>
@@ -17727,24 +16572,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">koettaa</t>
+            <t pos="V">koettaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">prøve</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kokeilla</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">prøve</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">yrittää</t>
@@ -17777,24 +16612,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">julistaa</t>
+            <t pos="V">julistaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">publisere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">julkaista</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">publisere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">julkistaa</t>
@@ -17837,24 +16662,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kiillottaa</t>
+            <t pos="V">kiillottaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">pusse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">puhdistaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">pusse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">silottaa</t>
@@ -17877,14 +16692,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">sujauttaa</t>
+            <t pos="V">sujauttaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">putte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tunkea</t>
@@ -18027,14 +16837,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">osoittaa</t>
+            <t pos="V">osoittaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">påpeke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">todeta</t>
@@ -18110,14 +16915,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ratketa</t>
+            <t pos="V">ratketa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rakne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">revetä</t>
@@ -18154,14 +16954,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">raivata</t>
+            <t pos="V">raivata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rase</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">riehua</t>
@@ -18357,24 +17152,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kirjata</t>
+            <t pos="V">kirjata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">registrere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">merkitä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">registrere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">rekisteröidä</t>
@@ -18401,18 +17186,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">laskea</t>
+            <t pos="V">laskea</t><!-- oc -->
             <xg>
                <x>Vi regnet utgiftene inn i budsjettet.</x>
                <xt>Laskimme menot mukaan budjettiin.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">regne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sataa</t>
@@ -18435,24 +17215,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">säädellä</t>
+            <t pos="V">säädellä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">regulere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">säännöstellä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">regulere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">säätää</t>
@@ -18491,14 +17261,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">nostattaa</t>
+            <t pos="V">nostattaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">reise opp</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pystyttää</t>
@@ -18521,24 +17286,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ehtiä</t>
+            <t pos="V">ehtiä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rekke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ulottaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rekke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ylettää</t>
@@ -18575,14 +17330,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pestata</t>
+            <t pos="V">pestata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rekruttere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">rekrytoida</t>
@@ -18609,24 +17359,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">lasketella</t>
+            <t pos="V">lasketella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">renne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">valua</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">renne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">virtaa</t>
@@ -18659,14 +17399,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kunnostaa</t>
+            <t pos="V">kunnostaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">reparere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">korjata</t>
@@ -18679,14 +17414,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kerrata</t>
+            <t pos="V">kerrata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">repetere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">toistaa</t>
@@ -18739,14 +17469,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kunnioittaa</t>
+            <t pos="V">kunnioittaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">respektere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">noudattaa</t>
@@ -18773,14 +17498,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">entistää</t>
+            <t pos="V">entistää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">restaurere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">entisöidä</t>
@@ -18845,24 +17565,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">oieta</t>
+            <t pos="V">oieta</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rette ut</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">oikaista</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rette ut</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">suoristaa</t>
@@ -18875,14 +17585,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">palauttaa</t>
+            <t pos="V">palauttaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">returnere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">palautua</t>
@@ -18989,18 +17694,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">soitella</t>
+            <t pos="V">soitella</t><!-- oc -->
             <xg>
                <x>Hun ringer ofte til mora si.</x>
                <xt>Hän soittelee usein äidilleen.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">ringe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">soittaa</t>
@@ -19084,14 +17784,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kiskoa</t>
+            <t pos="V">kiskoa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rive</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">repiä</t>
@@ -19159,14 +17854,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">huuhdella</t>
+            <t pos="V">huuhdella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rope</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">huutaa</t>
@@ -19213,14 +17903,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kiertää</t>
+            <t pos="V">kiertää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rotere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pyörittää</t>
@@ -19233,18 +17918,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">suistua</t>
+            <t pos="V">suistua</t><!-- oc -->
             <xg>
                <x>Bilen rullet av veien.</x>
                <xt>Auto suistui tieltä.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">rulle</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <re>intransitivː rulle av seg selv</re>
@@ -19332,14 +18012,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">savustaa</t>
+            <t pos="V">savustaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">ryke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">savuttaa</t>
@@ -19427,7 +18102,7 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <re>blande</re>
-            <t pos="V">sekoittaa</t>
+            <t pos="V">sekoittaa</t><!-- oc -->
          </tg>
       </mg>
       <mg>
@@ -19444,11 +18119,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">røre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sivuta</t>
@@ -19603,14 +18273,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kerätä</t>
+            <t pos="V">kerätä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">samle</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">koota</t>
@@ -19623,24 +18288,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kerääntyä</t>
+            <t pos="V">kerääntyä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">samles</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kokoontua</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">samles</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">koostua</t>
@@ -19673,18 +18328,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kasautua</t>
+            <t pos="V">kasautua</t><!-- oc -->
             <xg>
                <x>Arbeidet samlet seg opp for henne.</x>
                <xt>Työt kasautuivat hänelle.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">samle seg opp</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kertyä</t>
@@ -19870,14 +18520,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kaupata</t>
+            <t pos="V">kaupata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">selge</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">myydä</t>
@@ -19890,14 +18535,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">silmätä</t>
+            <t pos="V">silmätä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">se litt på</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vilkaista</t>
@@ -19934,7 +18574,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">alentaa</t>
+            <t pos="V">alentaa</t><!-- oc -->
             <xg>
                <x>Regjeringa senker barnehageavgiftene for lavtlønte.</x>
                <xt>Hallitus alentaa pienituloisten päivähoitomaksuja.</xt>
@@ -19945,11 +18585,6 @@ For the full license text, see the link above.</lic>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">senke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">upottaa</t>
@@ -20049,24 +18684,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">laittaa</t>
+            <t pos="V">laittaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">sette</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">panna</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">sette</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sijoittaa</t>
@@ -20113,24 +18738,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">asettua</t>
+            <t pos="V">asettua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">sette seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">istahtaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">sette seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">istuutua</t>
@@ -20235,24 +18850,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">seuloa</t>
+            <t pos="V">seuloa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">sikte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">syyttää</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">sikte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tähdätä</t>
@@ -20418,14 +19023,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">vahingoittaa</t>
+            <t pos="V">vahingoittaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">skade</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaurioittaa</t>
@@ -20502,14 +19102,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">vaihdella</t>
+            <t pos="V">vaihdella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">skifte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaihtaa</t>
@@ -20551,14 +19146,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">erotella</t>
+            <t pos="V">erotella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">skille</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ratkoa</t>
@@ -20585,18 +19175,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">eriytyä</t>
+            <t pos="V">eriytyä</t><!-- oc -->
             <xg>
                <x>Den nye gruppa skilte seg ut fra hovedgruppa.</x>
                <xt>Uusi ryhmä eriytyi pääryhmästä.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">skille seg ut</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">erottua</t>
@@ -20639,18 +19224,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ajoittua</t>
+            <t pos="V">ajoittua</t><!-- oc -->
             <xg>
                <x>Det skjedde mot slutten av 1800-tallet.</x>
                <xt>Tapahtuma ajoittui 1800-luvun loppupuolelle.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">skje</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sattua</t>
@@ -20885,14 +19465,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pelottaa</t>
+            <t pos="V">pelottaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">skremme</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">säikäyttää</t>
@@ -20975,14 +19550,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">mainostaa</t>
+            <t pos="V">mainostaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">skryte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pröystäillä</t>
@@ -21073,14 +19643,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kiirehtiä</t>
+            <t pos="V">kiirehtiä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">skynde seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kiiruhtaa</t>
@@ -21093,14 +19658,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kyyditä</t>
+            <t pos="V">kyyditä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">skysse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">saatella</t>
@@ -21158,14 +19718,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">nylkeä</t>
+            <t pos="V">nylkeä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">slakte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">teurastaa</t>
@@ -21208,14 +19763,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hinata</t>
+            <t pos="V">hinata</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">slepe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">raahata</t>
@@ -21248,14 +19798,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hioa</t>
+            <t pos="V">hioa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">slipe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tahkota</t>
@@ -21268,24 +19813,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">laskeutua</t>
+            <t pos="V">laskeutua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">slippe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">päästää</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">slippe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vapauttaa</t>
@@ -21371,28 +19906,18 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">lakata</t>
+            <t pos="V">lakata</t><!-- oc -->
             <xg>
                <x>Det sluttet å regne.</x>
                <xt>Lakkasi satamasta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">slutte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">lopettaa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">slutte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">päätyä</t>
@@ -21504,14 +20029,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">läimäyttää</t>
+            <t pos="V">läimäyttää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">slå med flat hånd</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">taputtaa</t>
@@ -21631,24 +20151,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">lahjoa</t>
+            <t pos="V">lahjoa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">smøre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">rasvata</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">smøre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">voidella</t>
@@ -21671,18 +20181,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">puhua</t>
+            <t pos="V">puhua</t><!-- oc -->
             <xg>
                <x>De snakket om skoleveien.</x>
                <xt>He puhuivat koulumatkasta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">snakke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">puhutella</t>
@@ -22010,14 +20515,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">näytellä</t>
+            <t pos="V">näytellä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">spille</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pelata</t>
@@ -22060,14 +20560,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ruokailla</t>
+            <t pos="V">ruokailla</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">spise</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">syödä</t>
@@ -22130,14 +20625,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">levittää</t>
+            <t pos="V">levittää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">spre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">hajottaa</t>
@@ -22180,14 +20670,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hyppiä</t>
+            <t pos="V">hyppiä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">sprette</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">pompata</t>
@@ -22250,14 +20735,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">sylkeä</t>
+            <t pos="V">sylkeä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">spytte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sylkäistä</t>
@@ -22270,14 +20750,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pilailla</t>
+            <t pos="V">pilailla</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">spøke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vitsailla</t>
@@ -22294,14 +20769,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kuulustella</t>
+            <t pos="V">kuulustella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">spørre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kysyä</t>
@@ -22318,18 +20788,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ennustaa</t>
+            <t pos="V">ennustaa</t><!-- oc -->
             <xg>
                <x>De spådde laget en lys framtid.</x>
                <xt>He ennustivat joukkueelle valoisaa tulevaisuutta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">spå</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">povata</t>
@@ -22342,14 +20807,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">tasapainottaa</t>
+            <t pos="V">tasapainottaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">stabilisere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vakiintua</t>
@@ -22422,14 +20882,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">puskea</t>
+            <t pos="V">puskea</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">stange</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tapella</t>
@@ -22446,14 +20901,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pysäyttää</t>
+            <t pos="V">pysäyttää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">stanse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">seisahtaa</t>
@@ -22511,14 +20961,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hoitaa</t>
+            <t pos="V">hoitaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">stelle</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">järjestellä</t>
@@ -22717,14 +21162,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">vaimentaa</t>
+            <t pos="V">vaimentaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">stilne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaimeta</t>
@@ -22893,18 +21333,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ihastua</t>
+            <t pos="V">ihastua</t><!-- oc -->
             <xg>
                <x>Hun likte ham straks.</x>
                <xt>Hän ihastui mieheen heti.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">straks like</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">mieltyä</t>
@@ -23019,14 +21454,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kutoa</t>
+            <t pos="V">kutoa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">strikke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">neuloa</t>
@@ -23158,14 +21588,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kuntouttaa</t>
+            <t pos="V">kuntouttaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">styrkes</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vahvistua</t>
@@ -23188,14 +21613,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">takoa</t>
+            <t pos="V">takoa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">støpe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">valaa</t>
@@ -23248,14 +21668,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">seisoa</t>
+            <t pos="V">seisoa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">stå</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">seistä</t>
@@ -23318,14 +21733,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">porista</t>
+            <t pos="V">porista</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">surre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">supista</t>
@@ -23338,14 +21748,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kohista</t>
+            <t pos="V">kohista</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">suse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">suhista</t>
@@ -23419,14 +21824,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">nielaista</t>
+            <t pos="V">nielaista</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">svelge</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">niellä</t>
@@ -23674,14 +22074,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">murehtia</t>
+            <t pos="V">murehtia</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">sørge</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">surra</t>
@@ -23694,18 +22089,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">huolehtia</t>
+            <t pos="V">huolehtia</t><!-- oc -->
             <xg>
                <x>Hun sørger for barna.</x>
                <xt>Hän huolehtii lapsista.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">sørge for</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">huoltaa</t>
@@ -23718,14 +22108,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">istuttaa</t>
+            <t pos="V">istuttaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">så</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kylvää</t>
@@ -23748,14 +22133,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ottaa</t>
+            <t pos="V">ottaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">ta</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vallata</t>
@@ -23865,18 +22245,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ajatella</t>
+            <t pos="V">ajatella</t><!-- oc -->
             <xg>
                <x>Jeg tenker på deg.</x>
                <xt>Ajattelen sinua.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">tenke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">miettiä</t>
@@ -23941,14 +22316,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hiljetä</t>
+            <t pos="V">hiljetä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">tie</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaieta</t>
@@ -24381,7 +22751,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ansaita</t>
+            <t pos="V">ansaita</t><!-- oc -->
             <xg>
                <x>Som ung tjente jeg 10 mark i timen.</x>
                <xt>Nuorena ansaitsin 10 markkaa tunnissa.</xt>
@@ -24393,11 +22763,6 @@ For the full license text, see the link above.</lic>
             <t pos="V">palvella</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">tjene</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tienata</t>
@@ -24490,14 +22855,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kolistella</t>
+            <t pos="V">kolistella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">trampe</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tömistellä</t>
@@ -24554,18 +22914,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">jättäytyä</t>
+            <t pos="V">jättäytyä</t><!-- oc -->
             <xg>
                <x>Hun trakk seg fra konkurransen.</x>
                <xt>Hän jättäytyi pois kilpailusta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">trekke seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vetäytyä</t>
@@ -24582,14 +22937,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">harjoitella</t>
+            <t pos="V">harjoitella</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">trene</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">treenata</t>
@@ -24666,14 +23016,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">luulla</t>
+            <t pos="V">luulla</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">tro</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">uskoa</t>
@@ -24690,18 +23035,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">uhata</t>
+            <t pos="V">uhata</t><!-- oc -->
             <xg>
                <x>Han truet med å gå til politiet.</x>
                <xt>Hän uhkasi mennä poliisin puheille.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">true</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">uhkailla</t>
@@ -24832,14 +23172,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">epäillä</t>
+            <t pos="V">epäillä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">tvile</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">epäröidä</t>
@@ -25092,14 +23427,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">viihdyttää</t>
+            <t pos="V">viihdyttää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">underholde</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ylläpitää</t>
@@ -25424,18 +23754,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">haastaa</t>
+            <t pos="V">haastaa</t><!-- oc -->
             <xg>
                <x>Hun utfordret ham til en duell.</x>
                <xt>Hän haastoi miehen kaksintaisteluun.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">utfordre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">koetella</t>
@@ -25639,24 +23964,14 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">hyödyntää</t>
+            <t pos="V">hyödyntää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">utnytte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">riistää</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">utnytte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">toteuttaa</t>
@@ -25792,14 +24107,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">lausua</t>
+            <t pos="V">lausua</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">uttale</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">ääntää</t>
@@ -25832,14 +24142,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">laajentaa</t>
+            <t pos="V">laajentaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">utvide</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">levittää</t>
@@ -25896,14 +24201,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">erottaa</t>
+            <t pos="V">erottaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">utvise</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">karkottaa</t>
@@ -26007,14 +24307,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">pitkästyä</t>
+            <t pos="V">pitkästyä</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">vantrives</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tylsistyä</t>
@@ -26037,14 +24332,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kestää</t>
+            <t pos="V">kestää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">vare</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">riittää</t>
@@ -26155,14 +24445,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">punnita</t>
+            <t pos="V">punnita</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">veie</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">puntaroida</t>
@@ -26175,18 +24460,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">herättää</t>
+            <t pos="V">herättää</t><!-- oc -->
             <xg>
                <x>Han vekket meg fra en dyp søvn.</x>
                <xt>Hän herätti minut syvästä unesta.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">vekke</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">herätä</t>
@@ -26386,14 +24666,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">naittaa</t>
+            <t pos="V">naittaa</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">vie</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vihkiä</t>
@@ -26444,14 +24719,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">haluta</t>
+            <t pos="V">haluta</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">ville</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">tahtoa</t>
@@ -26478,14 +24748,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">päihittää</t>
+            <t pos="V">päihittää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">vinne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">voittaa</t>
@@ -26522,14 +24787,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">ilmentää</t>
+            <t pos="V">ilmentää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">vise</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">näyttää</t>
@@ -26571,18 +24831,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">johdattaa</t>
+            <t pos="V">johdattaa</t><!-- oc -->
             <xg>
                <x>Hun viste oss veg inn i salen.</x>
                <xt>Hän johdatti meidät saliin.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">vise veg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">opastaa</t>
@@ -26657,18 +24912,13 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">kasvaa</t>
+            <t pos="V">kasvaa</t><!-- oc -->
             <xg>
                <x>Gutten vokste opp til å bli en dyktig musiker.</x>
                <xt>Pojasta kasvoi taitava muusikko.</xt>
             </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">vokse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">kehkeytyä</t>
@@ -26685,14 +24935,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">vahtia</t>
+            <t pos="V">vahtia</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">vokte</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vartioida</t>
@@ -26745,14 +24990,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">vääntää</t>
+            <t pos="V">vääntää</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">vri</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">väärentää</t>
@@ -26837,14 +25077,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">olla</t>
+            <t pos="V">olla</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">være</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">vaikuttaa</t>
@@ -26967,14 +25202,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">potea</t>
+            <t pos="V">potea</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">være syk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">sairastaa</t>
@@ -27240,14 +25470,9 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="V">aueta</t>
+            <t pos="V">aueta</t><!-- oc -->
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="V">åpne seg</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="V">avautua</t>
