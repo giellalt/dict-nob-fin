@@ -21,6 +21,8 @@
 <!ELEMENT lg ( l ) >
 
 <!ELEMENT mg ( re?,  tg+ ) >
+<!ATTLIST mg src CDATA #IMPLIED >
+<!-- where one mg has specific meaning with source -->
 
 <!ELEMENT r (lics?, e+, xhtml:script?) >
 <!ATTLIST r xml:lang (nob) #IMPLIED>
@@ -67,4 +69,3 @@
 <!ATTLIST xhtml:script type CDATA #FIXED "text/javascript" >
 <!ATTLIST xhtml:script src  CDATA #IMPLIED >
 <!ATTLIST xhtml:script xmlns:xhtml CDATA #FIXED "http://www.w3.org/1999/xhtml" >
-
