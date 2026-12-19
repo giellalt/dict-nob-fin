@@ -2143,27 +2143,17 @@ For the full license text, see the link above.</lic>
       <lg>
          <l pos="A">besk</l>
       </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">karvas</t>
          </tg>
       </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">besk</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">kitkerä</t>
          </tg>
       </mg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="A">karvas</t>
-         </tg>
-      </mg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">pureva</t>
          </tg>
@@ -3672,17 +3662,7 @@ For the full license text, see the link above.</lic>
       <lg>
          <l pos="A">døende</l>
       </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="A">kuoleva</t>
-         </tg>
-      </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">døende</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">kuoleva</t>
          </tg>
@@ -6514,11 +6494,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">funktionaalinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">funksjonell</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">toiminnallinen</t>
@@ -6855,11 +6830,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">vanhanaikainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">gammeldags</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vanhoillinen</t>
@@ -7086,11 +7056,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kyseinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">gjeldende</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <re>den som er i kraft nå</re>
@@ -7451,11 +7416,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">perusteellinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">grundig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">syvällinen</t>
@@ -7773,27 +7733,32 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>uskadd eller uten brudd</re> <!-- oc -->
             <t pos="A">ehjä</t>
+            <xg>
+               <x>Glasset var fortsatt helt.</x> <!-- oc -->
+               <xt>Lasi oli yhä ehjä.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">hel</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>alt av noe, ikke bare en del</re> <!-- oc -->
             <t pos="A">kokonainen</t>
+            <xg>
+               <x>Hun spiste et helt eple.</x> <!-- oc -->
+               <xt>Hän söi kokonaisen omenan.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">hel</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>sammenhengende eller i ett stykke</re> <!-- oc -->
             <t pos="A">yhtenäinen</t>
+            <xg>
+               <x>De sydde duken av ett helt stykke stoff.</x> <!-- oc -->
+               <xt>He ompelivat pöytäliinan yhtenäisestä kangaspalasta.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -8339,16 +8304,11 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">nopea</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">hurtig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="A">nopsa</t>
+            <xg>
+               <x>Hun ga et hurtig svar.</x> <!-- oc -->
+               <xt>Hän antoi nopean vastauksen.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -8381,11 +8341,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">jollainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">hva slags</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">minkälainen</t>
@@ -8401,17 +8356,12 @@ For the full license text, see the link above.</lic>
             <t pos="A">arkinen</t>
          </tg>
       </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">hverdagslig</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">arkipäiväinen</t>
          </tg>
       </mg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">jokapäiväinen</t>
          </tg>
@@ -8470,16 +8420,11 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kiva</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">hyggelig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="A">mukava</t>
+            <xg>
+               <x>Vi hadde en hyggelig kveld.</x> <!-- oc -->
+               <xt>Meillä oli mukava ilta.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -8548,31 +8493,16 @@ For the full license text, see the link above.</lic>
             <t pos="A">hyväksyttävä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">høvelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kelvollinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">høvelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">sopiva</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">høvelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">sovelias</t>
@@ -8953,11 +8883,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">yksilöllinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">individuell</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">yksittäinen</t>
@@ -9243,11 +9168,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">vaikuttava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">innflytelsesrik</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vaikutusvaltainen</t>
@@ -9441,16 +9361,11 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kiinnostava</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">interessant</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="A">mielenkiintoinen</t>
+            <xg>
+               <x>Hun leste en interessant bok.</x> <!-- oc -->
+               <xt>Hän luki mielenkiintoisen kirjan.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -9653,11 +9568,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">innokas</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">ivrig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">innostunut</t>
@@ -9833,22 +9743,12 @@ For the full license text, see the link above.</lic>
             <t pos="A">omaleimainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">karakteristisk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tunnusomainen</t>
          </tg>
       </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">karakteristisk</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">luonteenomainen kuvaava</t>
          </tg>
@@ -9913,11 +9813,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">katolilainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">katolsk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">katolinen</t>
@@ -10050,17 +9945,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>som mange vet hvem eller hva er</re> <!-- oc -->
             <t pos="A">tunnettu</t>
+            <xg>
+               <x>Han er en kjent forfatter.</x> <!-- oc -->
+               <xt>Hän on tunnettu kirjailija.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">kjent</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>som man kjenner igjen eller har erfaring med</re> <!-- oc -->
             <t pos="A">tuttu</t>
+            <xg>
+               <x>Jeg hørte en kjent stemme.</x> <!-- oc -->
+               <xt>Kuulin tutun äänen.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -10083,11 +9983,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kultainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">kjær</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">rakas</t>
@@ -10128,11 +10023,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kolea</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">kjølig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">viileä</t>
@@ -10160,27 +10050,23 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>gjennomsiktig eller uten uklarhet i fargen</re> <!-- oc -->
             <t pos="A">kirkas</t>
+            <xg>
+               <x>Vannet var klart.</x> <!-- oc -->
+               <xt>Vesi oli kirkasta.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">klar</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>tydelig og lett å forstå</re> <!-- oc -->
             <t pos="A">selkeä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">klar</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="A">selvä</t>
+            <xg>
+               <x>Hun ga en klar beskjed.</x> <!-- oc -->
+               <xt>Hän antoi selkeän ohjeen.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -10243,11 +10129,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kömpelö</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">klønete</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">taitamaton</t>
@@ -10383,11 +10264,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">seuraava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">kommende</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tuleva</t>
@@ -10613,11 +10489,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">keskitetty</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">konsentrert</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">keskittynyt</t>
@@ -10678,11 +10549,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">rakentava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">konstruktiv</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">rakenteellinen</t>
@@ -10738,11 +10604,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">mannermainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">kontinental</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">mantereinen</t>
@@ -10938,11 +10799,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kristillinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">kristen</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">uskonnollinen</t>
@@ -11018,11 +10874,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kulttuurillinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">kulturell</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kulttuurinen</t>
@@ -11221,17 +11072,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>med stor lengde eller varighet</re> <!-- oc -->
             <t pos="A">pitkä</t>
+            <xg>
+               <x>De gikk en lang vei.</x> <!-- oc -->
+               <xt>He kulkivat pitkän matkan.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">lang</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>etter et mål for å oppgi lengden</re> <!-- oc -->
             <t pos="A">pituinen</t>
+            <xg>
+               <x>Tauet er ti meter langt.</x> <!-- oc -->
+               <xt>Köysi on kymmenen metrin pituinen.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -11274,11 +11130,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">pitkäkestoinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">langvarig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">pitkällinen</t>
@@ -11381,17 +11232,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>om terreng som ligger lavt</re> <!-- oc -->
             <t pos="A">alava</t>
+            <xg>
+               <x>De bor i et lavt område ved elva.</x> <!-- oc -->
+               <xt>He asuvat alavalla alueella joen varrella.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">lav</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>med liten høyde, dybde eller verdi</re> <!-- oc -->
             <t pos="A">matala</t>
+            <xg>
+               <x>Huset har et lavt tak.</x> <!-- oc -->
+               <xt>Talossa on matala katto.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -11546,27 +11402,23 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>som krever liten innsats</re> <!-- oc -->
             <t pos="A">helppo</t>
+            <xg>
+               <x>Oppgaven var lett.</x> <!-- oc -->
+               <xt>Tehtävä oli helppo.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">lett</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>med liten vekt</re> <!-- oc -->
             <t pos="A">keveä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">lett</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="A">kevyt</t>
+            <xg>
+               <x>Veska er lett.</x> <!-- oc -->
+               <xt>Laukku on kevyt.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -11634,21 +11486,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">liberaali</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">liberal</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">liberaalinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">liberal</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vapaamielinen</t>
@@ -11704,11 +11546,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kaltainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">lignende</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">samankaltainen</t>
@@ -11834,21 +11671,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">pieni</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">liten</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">pikkuinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">liten</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vähäinen</t>
@@ -11864,11 +11691,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">pienikokoinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">liten av størrelse</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">pienimuotoinen</t>
@@ -11914,11 +11736,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">elollinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">livlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vilkas</t>
@@ -11984,11 +11801,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">elinikäinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">livsvarig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">elinkautinen</t>
@@ -11999,17 +11811,7 @@ For the full license text, see the link above.</lic>
       <lg>
          <l pos="A">livsviktig</l>
       </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="A">elintärkeä</t>
-         </tg>
-      </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">livsviktig</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">elintärkeä</t>
          </tg>
@@ -12034,11 +11836,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kohtisuora</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">loddrett</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">pystysuora</t>
@@ -12164,11 +11961,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">laillinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">lovlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">luvallinen</t>
@@ -12286,17 +12078,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>med lys farge</re> <!-- oc -->
             <t pos="A">vaalea</t>
+            <xg>
+               <x>Hun har lyst hår.</x> <!-- oc -->
+               <xt>Hänellä on vaaleat hiukset.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">lys</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>med mye lys</re> <!-- oc -->
             <t pos="A">valoisa</t>
+            <xg>
+               <x>Rommet er lyst.</x> <!-- oc -->
+               <xt>Huone on valoisa.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -12349,11 +12146,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">lahjakas</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">lærenem</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tarkkasilmäinen</t>
@@ -12409,11 +12201,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kannattava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">lønnsom</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kannettava</t>
@@ -12439,11 +12226,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">irrallinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">løs</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">irtonainen</t>
@@ -12654,11 +12436,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">moninainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">mangfoldig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">moninkertainen</t>
@@ -12814,11 +12591,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">aineellinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">materiell</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">materiaalinen</t>
@@ -12914,11 +12686,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">luontainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">medfødt</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">synnynnäinen</t>
@@ -12969,11 +12736,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">lääketieteellinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">medisinsk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">lääkkeellinen</t>
@@ -12999,12 +12761,7 @@ For the full license text, see the link above.</lic>
             <t pos="A">osallinen</t>
          </tg>
       </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">medvirkende</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">myötävaikuttava</t>
          </tg>
@@ -13039,21 +12796,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">jylhä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">mektig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">mahtava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">mektig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">väkevä</t>
@@ -13169,11 +12916,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">ihmeellinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">merkelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">pöllö</t>
@@ -13364,41 +13106,21 @@ For the full license text, see the link above.</lic>
             <t pos="A">lauha</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">mild</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">lempeä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">mild</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">leuto</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">mild</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">lievä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">mild</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">mieto</t>
@@ -13559,21 +13281,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">moderni</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">moderne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">nykyaikainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">moderne</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">uudenaikainen</t>
@@ -13704,21 +13416,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">hauska</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">morsom</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">huvittava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">morsom</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">miellyttävä</t>
@@ -13824,11 +13526,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">ristiriitainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">motstridende</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vastakkainen</t>
@@ -14001,17 +13698,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>med lite eller ikke noe lys</re> <!-- oc -->
             <t pos="A">pimeä</t>
+            <xg>
+               <x>Rommet var mørkt.</x> <!-- oc -->
+               <xt>Huone oli pimeä.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">mørk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>med mørk farge</re> <!-- oc -->
             <t pos="A">tumma</t>
+            <xg>
+               <x>Han hadde en mørk jakke.</x> <!-- oc -->
+               <xt>Hänellä oli tumma takki.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -14109,11 +13811,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">alaston</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">naken</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">paljas</t>
@@ -14204,21 +13901,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">luonnollinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">naturlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">luonteenomainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">naturlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">luonteva</t>
@@ -14324,11 +14011,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">alempi</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">nedre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">alhainen</t>
@@ -14354,11 +14036,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kielteinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">negativ</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">negatiivinen</t>
@@ -14789,11 +14466,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">neutraali</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">nøytral</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">puolueeton</t>
@@ -14974,11 +14646,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">huolehtiva</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">omsorgsfull</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">huolellinen</t>
@@ -15344,11 +15011,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">järjestetty</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">organisert</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">järjestäytynyt</t>
@@ -15384,11 +15046,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">omaperäinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">original</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">omintakeinen</t>
@@ -15594,21 +15251,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">ylimielinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">overlegen</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">ylivertainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">overlegen</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">ylpeä</t>
@@ -15799,11 +15446,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">epäluuloinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">paranoid</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">paranoidinen</t>
@@ -15889,11 +15531,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">otollinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">passelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">suotuisa</t>
@@ -16121,17 +15758,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>privat eller knyttet til en bestemt person</re> <!-- oc -->
             <t pos="A">henkilökohtainen</t>
+            <xg>
+               <x>Dette er et personlig spørsmål.</x> <!-- oc -->
+               <xt>Tämä on henkilökohtainen kysymys.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">personlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>med et tydelig individuelt særpreg</re> <!-- oc -->
             <t pos="A">persoonallinen</t>
+            <xg>
+               <x>Hun har en personlig stil.</x> <!-- oc -->
+               <xt>Hänellä on persoonallinen tyyli.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -16284,11 +15926,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">puolalainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">polsk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">puoleinen</t>
@@ -16654,11 +16291,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">tuottelias</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">produktiv</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tuottoisa</t>
@@ -16715,11 +16347,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">edistyksellinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">progressiv</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">progressiivinen</t>
@@ -16980,11 +16607,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">luotettava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">pålitelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">uskollinen</t>
@@ -17050,17 +16672,7 @@ For the full license text, see the link above.</lic>
       <lg>
          <l pos="A">radioaktiv</l>
       </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="A">radioaktiivinen</t>
-         </tg>
-      </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">radioaktiv</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">radioaktiivinen</t>
          </tg>
@@ -17075,11 +16687,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">suoranainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">rak</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">välitön</t>
@@ -17118,26 +16725,12 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kummallinen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">rar</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="A">omituinen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">rar</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="A">outo</t>
+            <xg>
+               <x>Jeg hørte en rar lyd.</x> <!-- oc -->
+               <xt>Kuulin oudon äänen.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -17235,11 +16828,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">oikeudenmukainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">redelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">rehellinen</t>
@@ -17435,11 +17023,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">edustava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">representativ</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">edustuksellinen</t>
@@ -17496,11 +17079,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kulloinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">respektiv</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kulloinenkin</t>
@@ -17656,11 +17234,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">rikas</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">rik</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vauras</t>
@@ -17706,21 +17279,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">edullinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">rimelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kohtalainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">rimelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kohtuullinen</t>
@@ -17786,11 +17349,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">hiljainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">rolig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tyyni</t>
@@ -18031,11 +17589,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">mätä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">råtten</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">pilaantunut</t>
@@ -18051,11 +17604,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">asiallinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">saklig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">asianmukainen</t>
@@ -18111,11 +17659,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">yhteiskunnallinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">samfunnsmessig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">yhteisöllinen</t>
@@ -18131,11 +17674,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">lappalainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">samisk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">saamelainen</t>
@@ -18161,11 +17699,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">yhdistyvä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">samlende</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">yhdistävä</t>
@@ -18542,11 +18075,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">myöhä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">sen</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">myöhäinen</t>
@@ -18567,17 +18095,7 @@ For the full license text, see the link above.</lic>
       <lg>
          <l pos="A">senil</l>
       </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="A">seniili</t>
-         </tg>
-      </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">senil</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">seniili</t>
          </tg>
@@ -18632,11 +18150,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">keskeinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">sentral</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">keskinen</t>
@@ -18722,11 +18235,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">tietty</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">sikker</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">varma</t>
@@ -18882,11 +18390,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">harva</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">sjelden</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">harvinainen</t>
@@ -18962,11 +18465,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">haitallinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">skadelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vahingollinen</t>
@@ -19320,17 +18818,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>som har gjort noe galt</re> <!-- oc -->
             <t pos="A">syyllinen</t>
+            <xg>
+               <x>Han ble kjent skyldig i tyveri.</x> <!-- oc -->
+               <xt>Hänet todettiin syylliseksi varkauteen.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">skyldig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>som skylder penger</re> <!-- oc -->
             <t pos="A">velallinen</t>
+            <xg>
+               <x>Hun er fortsatt skyldig banken penger.</x> <!-- oc -->
+               <xt>Hän on yhä pankin velallinen.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -19383,21 +18886,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">huonokuntoinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">slapp</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">löyhä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">slapp</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">löysä</t>
@@ -19503,12 +18996,7 @@ For the full license text, see the link above.</lic>
             <t pos="A">tylsä</t>
          </tg>
       </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">sløv</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">tylsä</t>
             <t pos="A">veltto</t>
@@ -19584,11 +19072,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kipeä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">smertefull</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kivulias</t>
@@ -19624,31 +19107,16 @@ For the full license text, see the link above.</lic>
             <t pos="A">ketterä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">smidig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">norja</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">smidig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">sujuva</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">smidig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vikkelä</t>
@@ -19769,21 +19237,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">kestävä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">solid</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">luja</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">solid</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vankka</t>
@@ -20044,11 +19502,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">erikoinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">spesiell</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">omalaatuinen</t>
@@ -20074,11 +19527,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">hento</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">spinkel</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">siro</t>
@@ -20139,11 +19587,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">hajanainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">spredt</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">hajautettu</t>
@@ -20225,11 +19668,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">parka</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">stakkarslig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">raukkamainen</t>
@@ -20345,21 +19783,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">vahva</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">sterk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">voimakas</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">sterk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">väkevä</t>
@@ -20453,16 +19881,11 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">iso</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">stor</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="A">suuri</t>
+            <xg>
+               <x>De kjøpte et stort hus.</x> <!-- oc -->
+               <xt>He ostivat suuren talon.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -20495,11 +19918,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kireä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">stram</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tiukka</t>
@@ -20655,11 +20073,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">terveellinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">sunn</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">terveydellinen</t>
@@ -20725,11 +20138,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">heikko</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">svak</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vaisu</t>
@@ -20825,21 +20233,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">hirmuinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">svær</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">hirveä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">svær</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">valtava</t>
@@ -21073,16 +20471,11 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">järjestelmällinen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">systematisk</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="A">systemaattinen</t>
+            <xg>
+               <x>Hun undersøkte saken systematisk.</x> <!-- oc -->
+               <xt>Hän tutki asiaa järjestelmällisesti.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -21140,11 +20533,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">erillinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">særskilt</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">erityinen</t>
@@ -21330,11 +20718,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">lukuisa</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tallrik</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">runsaslukuinen</t>
@@ -21410,11 +20793,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">teknillinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">teknisk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tekninen</t>
@@ -21585,11 +20963,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">aikainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tidlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">varhainen</t>
@@ -21605,21 +20978,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">aiempi</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tidligere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">edellinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tidligere</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">entinen</t>
@@ -21745,11 +21108,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kuuluva</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tilhørende</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">liittyvä</t>
@@ -21815,11 +21173,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">sovelias</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tilpasningsdyktig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">soveltuva</t>
@@ -21835,11 +21188,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">sopeutunut</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tilpassa</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">sovellettu</t>
@@ -21890,11 +21238,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">vastaava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tilsvarende</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vastaavanlainen</t>
@@ -21975,11 +21318,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">sakea</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tjukk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tiheä</t>
@@ -22135,21 +21473,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">ahdas</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">trang</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kapea</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">trang</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">suppea</t>
@@ -22315,11 +21643,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">uskova</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">troende</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">uskovainen</t>
@@ -22460,21 +21783,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">painava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tung</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">painoinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tung</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">raskas</t>
@@ -22567,17 +21880,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>slank om en person</re> <!-- oc -->
             <t pos="A">hoikka</t>
+            <xg>
+               <x>Han er høy og tynn.</x> <!-- oc -->
+               <xt>Hän on pitkä ja hoikka.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">tynn</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>med liten tykkelse</re> <!-- oc -->
             <t pos="A">ohut</t>
+            <xg>
+               <x>Hun hadde på seg en tynn jakke.</x> <!-- oc -->
+               <xt>Hänellä oli ohut takki.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -22600,11 +21918,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">ominainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">typisk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tyypillinen</t>
@@ -22655,17 +21968,7 @@ For the full license text, see the link above.</lic>
       <lg>
          <l pos="A">tørr</l>
       </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="A">kuiva</t>
-         </tg>
-      </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">tørr</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">kuiva</t>
          </tg>
@@ -22921,11 +22224,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">loputon</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">uendelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">ääretön</t>
@@ -23056,11 +22354,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">epätäydellinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">ufullstendig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vaillinainen</t>
@@ -23161,21 +22454,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">epämiellyttävä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">uhøvelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">häiritsevä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">uhøvelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">soveltumaton</t>
@@ -23216,21 +22499,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">epätasainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">ujevn</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">karhea</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">ujevn</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vaikeakulkuinen</t>
@@ -23276,11 +22549,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">epäselvä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">uklar</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">sekava</t>
@@ -23366,11 +22634,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">laiton</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">ulovlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">luvaton</t>
@@ -23576,11 +22839,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">universaali</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">universell</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">yleismaailmallinen</t>
@@ -23791,11 +23049,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">epäluotettava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">upålitelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">valheellinen</t>
@@ -24021,21 +23274,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">huima</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">ustyrlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">hurja</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">ustyrlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">villi</t>
@@ -24151,11 +23394,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">ulkomaalainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">utenlandsk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">ulkomainen</t>
@@ -24301,11 +23539,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">epäuskoinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">utrolig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">uskomaton</t>
@@ -24316,17 +23549,7 @@ For the full license text, see the link above.</lic>
       <lg>
          <l pos="A">utrygg</l>
       </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="A">turvaton</t>
-         </tg>
-      </mg>
-   </e>
-   <e src="spl">
-      <lg>
-         <l pos="A">utrygg</l>
-      </lg>
-      <mg>
+      <mg src="spl">
          <tg xml:lang="fin">
             <t pos="A">turvaton</t>
          </tg>
@@ -24720,16 +23943,11 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tavallinen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">vanlig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
             <t pos="A">tavanomainen</t>
+            <xg>
+               <x>Dette er en vanlig feil.</x> <!-- oc -->
+               <xt>Tämä on tavallinen virhe.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -25032,11 +24250,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">hyvänmakuinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">velsmakende</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">makea</t>
@@ -25222,21 +24435,11 @@ For the full license text, see the link above.</lic>
             <t pos="A">länsimaalainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">vestlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">länsimainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">vestlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">läntinen</t>
@@ -25252,31 +24455,16 @@ For the full license text, see the link above.</lic>
             <t pos="A">laaja</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">vid</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">laajamittainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">vid</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">mittava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">vid</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">väljä</t>
@@ -25332,51 +24520,26 @@ For the full license text, see the link above.</lic>
             <t pos="A">merkitsevä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">viktig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">oleellinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">viktig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">olennainen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">viktig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tärkeä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">viktig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">törkeä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">viktig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">varteenotettava</t>
@@ -25392,11 +24555,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">ehdollinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">vilkårlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">mielivaltainen</t>
@@ -25557,11 +24715,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">aikuinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">voksen</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">täysikasvuinen</t>
@@ -25622,11 +24775,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">kipeä</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">vond</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">kivulias</t>
@@ -25652,11 +24800,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">tuliperäinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">vulkansk</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">vulkaaninen</t>
@@ -25742,11 +24885,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">ulkoinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">ytre</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">ulompi</t>
@@ -25812,11 +24950,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">tuhoava</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">ødeleggende</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">tuhoisa</t>
@@ -25945,11 +25078,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">itäinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">østlig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">itäpuolinen</t>
@@ -26002,17 +25130,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>som gjelder tro eller religiøst liv</re> <!-- oc -->
             <t pos="A">hengellinen</t>
+            <xg>
+               <x>Hun ba om åndelig veiledning.</x> <!-- oc -->
+               <xt>Hän pyysi hengellistä ohjausta.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">åndelig</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
+            <re>som gjelder sinnet eller det indre livet</re> <!-- oc -->
             <t pos="A">henkinen</t>
+            <xg>
+               <x>Lesing bidrar til åndelig utvikling.</x> <!-- oc -->
+               <xt>Lukeminen edistää henkistä kehitystä.</xt> <!-- oc -->
+            </xg>
          </tg>
       </mg>
    </e>
@@ -26025,11 +25158,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">aukea</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">åpen</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">avoin</t>
@@ -26080,11 +25208,6 @@ For the full license text, see the link above.</lic>
             <t pos="A">vuotuinen</t>
          </tg>
       </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="A">årsgammel</l>
-      </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="A">yksivuotinen</t>
