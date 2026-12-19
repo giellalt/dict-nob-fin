@@ -30,6 +30,16 @@ For the full license text, see the link above.</lic>
    </lics>
    <e>
       <lg>
+         <l pos="Pr">(fra) ved siden av</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">vierestä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Pr">bak</l>
       </lg>
       <mg>
@@ -53,6 +63,26 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Pr">bak</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">takana</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">bak</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">taka</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Pr">bakenfor</l>
       </lg>
       <mg>
@@ -68,6 +98,16 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Po">takaa</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">bakenfor</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">takana</t>
          </tg>
       </mg>
    </e>
@@ -113,6 +153,66 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Pr">blant</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">joukossa</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">blant</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">seassa</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">blant</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">seasta</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">blant</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">sekaan</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">derfor</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">tähden</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">derfor</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">vuoksi</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Pr">etter</l>
       </lg>
       <mg>
@@ -137,6 +237,91 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Po">perästä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">etter</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">jälkeen</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">etter</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">perään</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">etter</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">perässä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">etter</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">perästä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">for</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">tähden</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">varten</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">for</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">takia</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">for</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">tähden</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">for</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">varten</t>
          </tg>
       </mg>
    </e>
@@ -172,16 +357,11 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Pr">for</l>
+         <l pos="Pr">for sikkerhets skyld</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="Po">tähden</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">varten</t>
+            <t pos="Po">vuoksi</t>
          </tg>
       </mg>
    </e>
@@ -207,6 +387,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Pr">foran</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">eteen</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">edessä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Pr">fra</l>
       </lg>
       <mg>
@@ -225,6 +420,48 @@ For the full license text, see the link above.</lic>
                <x>Simo er fra Tammerfors.</x>
                <xt>Simo on Tampereelta.</xt>
             </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">fra</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">asti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">fra</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="suff">-sta</t>
+            <xg>
+               <x>Jeg er fra Norge.</x>
+               <xt>Minä olen Norjasta.</xt>
+            </xg>
+            <xg>
+               <x>A:sta B:hen.</x>
+               <xt>Fra A til B</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="suff">-lta</t>
+            <xg>
+               <x>Katten hoppa ned fra taket.</x>
+               <xt>Kissa hyppäsi katolta alas.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">tyköä</t>
          </tg>
       </mg>
    </e>
@@ -279,16 +516,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Pr">i stedet for</l>
+         <l pos="Pr">hos</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="Po">sijassa</t>
+            <t pos="Po">tykö</t>
          </tg>
       </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">hos</l>
+      </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="Po">sijasta</t>
+            <t pos="Po">luona</t>
          </tg>
       </mg>
    </e>
@@ -323,6 +565,105 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Pr">i</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">seassa</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">i</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">seurassa</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">i</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="suff">-ssa</t>
+            <xg>
+               <x>Jeg drar fra Børselv i morgen.</x>
+               <xt>Mie lähđen Pyssyjovesta huomena.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">i eie</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">hallussa</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">i forhold til</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">suhteen</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">i slutten</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">lopulla</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">i stedet for</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">sijassa</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">sijasta</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">i stedet for</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">sijassa</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">i stedet for</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">sijasta</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Pr">imellom</l>
       </lg>
       <mg>
@@ -348,6 +689,46 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Pr">imellom</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">välille</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">imellom</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">väliltä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">imellom</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">välillä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">imellom</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">välissä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Pr">inn i</l>
       </lg>
       <mg>
@@ -358,6 +739,26 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Po">sisään</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">inn i</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">sisään</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">inn i</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">sisälle</t>
          </tg>
       </mg>
    </e>
@@ -378,6 +779,26 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Pr">inne i</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">sisällä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">inne i</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">sisässä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Pr">innenfor</l>
       </lg>
       <mg>
@@ -387,6 +808,16 @@ For the full license text, see the link above.</lic>
                <x>Han b</x>
                <xt/>
             </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">innenfor</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">sisäpuolella</t>
          </tg>
       </mg>
    </e>
@@ -577,16 +1008,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Po">alapuolelta</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">omkring</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">ympäri</t>
          </tg>
       </mg>
    </e>
@@ -632,76 +1053,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Pr">rundt</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">ympäri</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">omkring</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">ympäri</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">innenfor</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sisäpuolella</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">utenfor</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">ulkopuolella</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">etter</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">jälkeen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">framfor</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">eteen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">inni</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sisällä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Pr">over</l>
       </lg>
       <mg>
@@ -732,6 +1083,26 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Pr">på</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">päälle</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">på</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">päällä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Pr">på grunn av</l>
       </lg>
       <mg>
@@ -752,6 +1123,31 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Po">vuoksi</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">på grunn av</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">takia</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pr">på grunn av</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">tähden</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Po">takia</t>
          </tg>
       </mg>
    </e>
@@ -787,36 +1183,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Pr">på</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">päälle</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">på</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">päällä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">rundt</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">ympäri</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Pr">rundt</l>
       </lg>
       <mg>
@@ -942,897 +1308,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Po">kautta</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">nedenfor</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">alapuolella</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">overfor</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">vastapuolella</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">edessä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">utover</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">ulospäin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">mot</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">kohti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">bak</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">takana</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">nedenfra</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">alapuolelta</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">under</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">alla</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">alta</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">alle</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">innunder</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">alle</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">til</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">asti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">fra</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">asti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">foran</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">eteen</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">edessä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">i eie</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">hallussa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">blant</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">joukossa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">med</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">kanssa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">via</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">kautta</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">i slutten</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">lopulla</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">gjennom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">läpi</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">langs</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">myöten</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">med</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">myötä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">på vegne av</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">puolesta</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">opp på</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">päälle</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">på</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">päälle</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">ned fra</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">päältä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">på</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">päällä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">oppe på</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">päällä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">etter</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">perään</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">etter</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">perässä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">etter</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">perästä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">ved siden av</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">rinnalla</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">i</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">seassa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">blant</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">seassa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">mellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">seassa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">blant</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">seasta</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">i</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sekaan</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">blant</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sekaan</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">mellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sekaan</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">med</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">seurassa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">i</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">seurassa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">i stedet for</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sijassa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">i stedet for</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sijasta</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">inn i</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sisään</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">inn i</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sisälle</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">inne i</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sisällä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">inne i</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">sisässä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">i forhold til</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">suhteen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">sammenlignet med</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">suhteen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">bak</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">taka</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">for ... siden</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">takaisin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">bakenfor</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">takana</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">bak</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">takana</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">for</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">takia</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">på grunn av</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">takia</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">hos</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">tykö</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">hos</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">tykönä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">fra</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="suff">-sta</t>
-            <xg>
-               <x>Jeg er fra Norge.</x>
-               <xt>Minä olen Norjasta.</xt>
-            </xg>
-            <xg>
-               <x>A:sta B:hen.</x>
-               <xt>Fra A til B</xt>
-            </xg>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="suff">-lta</t>
-            <xg>
-               <x>Katten hoppa ned fra taket.</x>
-               <xt>Kissa hyppäsi katolta alas.</xt>
-            </xg>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">tyköä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">på grunn av</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">tähden</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">takia</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">for</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">tähden</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">derfor</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">tähden</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">for ... skyld</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">varten</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">for</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">varten</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">mot</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">vasten</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">mot</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">vastaan</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">ved siden av</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">vieressä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">(fra) ved siden av</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">vierestä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">ved siden av</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">viereen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">for ... skyld</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">vuoksi</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">på grunn av</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">vuoksi</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">for sikkerhets skyld</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">vuoksi</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">derfor</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">vuoksi</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">mellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">väliin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">mellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">välille</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">i</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="suff">-ssa</t>
-            <xg>
-               <x>Jeg drar fra Børselv i morgen.</x>
-               <xt>Mie lähđen Pyssyjovesta huomena.</xt>
-            </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">imellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">välille</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">mellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">väliltä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">imellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">väliltä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">mellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">välillä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">imellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">välillä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">mellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">välissä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">imellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">välissä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">omkring</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">ympäri</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">uten</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Pr">ilman</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">på tvers av</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">poikki</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">til</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">luokse</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Pr">hos</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Po">luona</t>
          </tg>
       </mg>
    </e>
