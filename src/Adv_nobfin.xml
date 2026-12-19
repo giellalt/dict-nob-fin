@@ -30,21 +30,21 @@ For the full license text, see the link above.</lic>
    </lics>
    <e>
       <lg>
-         <l pos="Adv">allikevel</l>
+         <l pos="Adv">aggressivt</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="Adv">kuitenkin</t>
+            <t pos="Adv">aggressiivisesti</t>
          </tg>
       </mg>
    </e>
    <e>
       <lg>
-         <l pos="Adv">aller</l>
+         <l pos="Adv">akademisk</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="Adv">kaikkein</t>
+            <t pos="Adv">akateemisesti</t>
          </tg>
       </mg>
    </e>
@@ -63,37 +63,6 @@ For the full license text, see the link above.</lic>
                <x>Akkurat.</x>
                <xt>Aivan.</xt>
             </xg>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">rundt</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">ympäri</t>
-            <t pos="Adv">ympärille</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">aggressivt</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">aggressiivisesti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">akademisk</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">akateemisesti</t>
          </tg>
       </mg>
    </e>
@@ -134,11 +103,31 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Adv">aller</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">kaikkein</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Adv">allerede</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">jo</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">allikevel</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">kuitenkin</t>
          </tg>
       </mg>
    </e>
@@ -686,21 +675,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">der borte</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">tuolla</t>
-         </tg>
-      </mg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">tuossa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">der</l>
       </lg>
       <mg>
@@ -711,6 +685,21 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">siinä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">der borte</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">tuolla</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">tuossa</t>
          </tg>
       </mg>
    </e>
@@ -736,21 +725,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">desto</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">sitä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">dessverre</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">valitettavasti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">desto</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">sitä</t>
          </tg>
       </mg>
    </e>
@@ -881,6 +870,16 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Adv">dødelig</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">kuolettavasti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Adv">dårlig</l>
       </lg>
       <mg>
@@ -891,16 +890,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">kehnosti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">dødelig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">kuolettavasti</t>
          </tg>
       </mg>
    </e>
@@ -986,6 +975,16 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Adv">elektrisk</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">sähköisesti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Adv">elektrolytisk</l>
       </lg>
       <mg>
@@ -1001,16 +1000,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">elektronisesti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">elektrisk</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">sähköisesti</t>
          </tg>
       </mg>
    </e>
@@ -1056,11 +1045,11 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">en gang til</l>
+         <l pos="Adv">én etter én</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="Adv">uudestaan</t>
+            <t pos="Adv">yksitellen</t>
          </tg>
       </mg>
    </e>
@@ -1071,6 +1060,16 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">kerran</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">en gang til</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">uudestaan</t>
          </tg>
       </mg>
    </e>
@@ -1606,16 +1605,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">fort</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">nopeasti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">fortjenestefullt</l>
       </lg>
       <mg>
@@ -2036,41 +2025,11 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">få og langt mellom</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">harvassa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">følsomt</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">herkästi</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">før i tiden</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">muinoin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">før tiden</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">etuajassa</t>
          </tg>
       </mg>
    </e>
@@ -2096,21 +2055,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">først av alt</l>
+         <l pos="Adv">før i tiden</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="Adv">ensinnä</t>
+            <t pos="Adv">muinoin</t>
          </tg>
       </mg>
    </e>
    <e>
       <lg>
-         <l pos="Adv">først og fremst</l>
+         <l pos="Adv">før tiden</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="Adv">ensisijaisesti</t>
+            <t pos="Adv">etuajassa</t>
          </tg>
       </mg>
    </e>
@@ -2141,6 +2100,36 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">ensin</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">først av alt</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">ensinnä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">først og fremst</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">ensisijaisesti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">få og langt mellom</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">harvassa</t>
          </tg>
       </mg>
    </e>
@@ -2596,26 +2585,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">her og der</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">paikoin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">her og der</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">paikoitellen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">her</l>
       </lg>
       <mg>
@@ -2631,6 +2600,26 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">täällä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">her og der</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">paikoin</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">her og der</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">paikoitellen</t>
          </tg>
       </mg>
    </e>
@@ -2846,16 +2835,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">håpløst</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">epätoivoisesti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">høflig</l>
       </lg>
       <mg>
@@ -2951,6 +2930,16 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">juhlallisesti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">håpløst</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">epätoivoisesti</t>
          </tg>
       </mg>
    </e>
@@ -3586,6 +3575,26 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Adv">inn</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">sisälle</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">inn</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">sisään</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Adv">inn mellom</l>
       </lg>
       <mg>
@@ -3611,26 +3620,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">nojalla</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">inn</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">sisälle</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">inn</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">sisään</t>
          </tg>
       </mg>
    </e>
@@ -3886,16 +3875,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">klart og tydelig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">selväsanaisesti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">klart</l>
       </lg>
       <mg>
@@ -3911,6 +3890,16 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">selkeästi</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">klart og tydelig</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">selväsanaisesti</t>
          </tg>
       </mg>
    </e>
@@ -4186,6 +4175,16 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Adv">langt</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">kauaksi</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Adv">langt bort</l>
       </lg>
       <mg>
@@ -4221,16 +4220,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">pitkälti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">langt</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">kauaksi</t>
          </tg>
       </mg>
    </e>
@@ -4296,6 +4285,36 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Adv">lenger</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">kauemmaksi</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">lenger</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">kauemmas</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">lenger</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">kauemmin</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Adv">lenger mot sør</l>
       </lg>
       <mg>
@@ -4351,36 +4370,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">kauempana</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">lenger</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">kauemmaksi</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">lenger</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">kauemmas</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">lenger</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">kauemmin</t>
          </tg>
       </mg>
    </e>
@@ -4456,16 +4445,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">litt etter litt</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">pikkuhiljaa</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">litt</l>
       </lg>
       <mg>
@@ -4481,6 +4460,16 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">vähän</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">litt etter litt</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">pikkuhiljaa</t>
          </tg>
       </mg>
    </e>
@@ -4706,6 +4695,26 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Adv">med</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">mukaan</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">med</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">mukana</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Adv">med bil</l>
       </lg>
       <mg>
@@ -4866,26 +4875,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">med</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">mukaan</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">med</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">mukana</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">medgjørlig</l>
       </lg>
       <mg>
@@ -4986,21 +4975,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">mest nøyaktig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">tarkimmin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">mest</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">eniten</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">mest nøyaktig</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">tarkimmin</t>
          </tg>
       </mg>
    </e>
@@ -5176,21 +5165,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">mot hverandre</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">vastakkain</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">mot</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">vastaisesti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">mot hverandre</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">vastakkain</t>
          </tg>
       </mg>
    </e>
@@ -5594,106 +5583,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">nå for tida</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">nykyisin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">nå for tida</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">nykyään</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">nå for tida</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">nyttemmin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">nå</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">nyt</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">nå</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">parhaillaan</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">nådeløst</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">armottomasti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">nådeløst</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">säälimättömästi</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">når</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">jolloin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">når</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">milloin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">nær hverandre</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">lähekkäin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">nær</l>
       </lg>
       <mg>
@@ -5719,6 +5608,16 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">lähellä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">nær hverandre</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">lähekkäin</t>
          </tg>
       </mg>
    </e>
@@ -5869,6 +5768,96 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">tiiviisti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">nå</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">nyt</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">nå</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">parhaillaan</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">nå for tida</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">nykyisin</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">nå for tida</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">nykyään</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">nå for tida</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">nyttemmin</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">nådeløst</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">armottomasti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">nådeløst</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">säälimättömästi</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">når</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">jolloin</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">når</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">milloin</t>
          </tg>
       </mg>
    </e>
@@ -6134,21 +6123,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">opp ned</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">ylösalaisin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">opp</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">ylös</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">opp ned</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">ylösalaisin</t>
          </tg>
       </mg>
    </e>
@@ -6309,26 +6298,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">over hele verden</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">maailmanlaajuisesti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">over land</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">maitse</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">over</l>
       </lg>
       <mg>
@@ -6354,6 +6323,26 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">ylle</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">over hele verden</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">maailmanlaajuisesti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">over land</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">maitse</t>
          </tg>
       </mg>
    </e>
@@ -6444,6 +6433,16 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">yllättävästi</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">pâ nytt</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">uudelleen</t>
          </tg>
       </mg>
    </e>
@@ -6739,11 +6738,41 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">pâ nytt</l>
+         <l pos="Adv">på</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="Adv">uudelleen</t>
+            <t pos="Adv">päälle</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">på</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">päällä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">på</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">päältä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">på</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">vaille</t>
          </tg>
       </mg>
    </e>
@@ -7189,46 +7218,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">på</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">päälle</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">på</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">päällä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">på</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">päältä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">på</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">vaille</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">pågående</l>
       </lg>
       <mg>
@@ -7339,21 +7328,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">relativt sett</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">suhteellisesti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">relativt</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">verrattain</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">relativt sett</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">suhteellisesti</t>
          </tg>
       </mg>
    </e>
@@ -7444,6 +7433,17 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">hiljaa</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">rundt</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">ympäri</t>
+            <t pos="Adv">ympärille</t>
          </tg>
       </mg>
    </e>
@@ -7749,21 +7749,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">senere i livet</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">vanhemmiten</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">senere</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">myöhempään</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">senere i livet</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">vanhemmiten</t>
          </tg>
       </mg>
    </e>
@@ -8519,6 +8519,56 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Adv">særlig</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">erityisesti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">særlig</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">etenkin</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">særskilt</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">erikseen</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">så</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">joten</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">så</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">sitten</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Adv">så langt</l>
       </lg>
       <mg>
@@ -8559,61 +8609,11 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">så</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">joten</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">så</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">sitten</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">såvidt</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">jotenkuten</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">særlig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">erityisesti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">særlig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">etenkin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">særskilt</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">erikseen</t>
          </tg>
       </mg>
    </e>
@@ -8644,6 +8644,16 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">teknisesti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">temmelig</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">melko</t>
          </tg>
       </mg>
    </e>
@@ -8709,21 +8719,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">til det der borte</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">tuohon</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">til det</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">siihen</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">til det der borte</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">tuohon</t>
          </tg>
       </mg>
    </e>
@@ -8969,21 +8979,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">tilbake til livet</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">henkiin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">tilbake</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">takaisin</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">tilbake til livet</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">henkiin</t>
          </tg>
       </mg>
    </e>
@@ -9379,16 +9389,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">temmelig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">melko</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">uendelig</l>
       </lg>
       <mg>
@@ -9519,21 +9519,21 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">under hverandre</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">allekkain</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">under</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">alla</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">under hverandre</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">allekkain</t>
          </tg>
       </mg>
    </e>
@@ -9619,26 +9619,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">ut fra</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">sisältä</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">ut fram</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">esiin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">ut</l>
       </lg>
       <mg>
@@ -9654,6 +9634,26 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">ulos</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">ut fra</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">sisältä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">ut fram</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">esiin</t>
          </tg>
       </mg>
    </e>
@@ -9909,36 +9909,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="Adv">ved siden av hverandre</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">rinnakkain</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">ved siden av hverandre</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">vierekkäin</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">ved siden av hverandre</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">vieretysten</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="Adv">ved siden av</l>
       </lg>
       <mg>
@@ -10014,6 +9984,36 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">ääressä</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">ved siden av hverandre</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">rinnakkain</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">ved siden av hverandre</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">vierekkäin</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">ved siden av hverandre</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">vieretysten</t>
          </tg>
       </mg>
    </e>
@@ -10299,6 +10299,46 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Adv">ærlig</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">rehellisesti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">ødelagt</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">rikki</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">økologisk</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">ekologisesti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Adv">økonomisk</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Adv">taloudellisesti</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Adv">åndelig</l>
       </lg>
       <mg>
@@ -10364,56 +10404,6 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <t pos="Adv">vuosittain</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">ærlig</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">rehellisesti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">én etter én</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">yksitellen</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">ødelagt</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">rikki</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">økologisk</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">ekologisesti</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
-         <l pos="Adv">økonomisk</l>
-      </lg>
-      <mg>
-         <tg xml:lang="fin">
-            <t pos="Adv">taloudellisesti</t>
          </tg>
       </mg>
    </e>
