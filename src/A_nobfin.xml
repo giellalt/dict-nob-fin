@@ -7733,31 +7733,31 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>uskadd eller uten brudd</re> <!-- oc -->
+            <re>uskadd eller uten brudd</re> 
             <t pos="A">ehjä</t>
             <xg>
-               <x>Glasset var fortsatt helt.</x> <!-- oc -->
-               <xt>Lasi oli yhä ehjä.</xt> <!-- oc -->
+               <x>Glasset var fortsatt helt.</x> 
+               <xt>Lasi oli yhä ehjä.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>alt av noe, ikke bare en del</re> <!-- oc -->
+            <re>alt av noe, ikke bare en del</re> 
             <t pos="A">kokonainen</t>
             <xg>
-               <x>Hun spiste et helt eple.</x> <!-- oc -->
-               <xt>Hän söi kokonaisen omenan.</xt> <!-- oc -->
+               <x>Hun spiste et helt eple.</x> 
+               <xt>Hän söi kokonaisen omenan.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>sammenhengende eller i ett stykke</re> <!-- oc -->
+            <re>sammenhengende eller i ett stykke</re> 
             <t pos="A">yhtenäinen</t>
             <xg>
-               <x>De sydde duken av ett helt stykke stoff.</x> <!-- oc -->
-               <xt>He ompelivat pöytäliinan yhtenäisestä kangaspalasta.</xt> <!-- oc -->
+               <x>De sydde duken av ett helt stykke stoff.</x> 
+               <xt>He ompelivat pöytäliinan yhtenäisestä kangaspalasta.</xt> 
             </xg>
          </tg>
       </mg>
@@ -8306,8 +8306,8 @@ For the full license text, see the link above.</lic>
             <t pos="A">nopea</t>
             <t pos="A">nopsa</t>
             <xg>
-               <x>Hun ga et hurtig svar.</x> <!-- oc -->
-               <xt>Hän antoi nopean vastauksen.</xt> <!-- oc -->
+               <x>Hun ga et hurtig svar.</x> 
+               <xt>Hän antoi nopean vastauksen.</xt> 
             </xg>
          </tg>
       </mg>
@@ -8422,8 +8422,8 @@ For the full license text, see the link above.</lic>
             <t pos="A">kiva</t>
             <t pos="A">mukava</t>
             <xg>
-               <x>Vi hadde en hyggelig kveld.</x> <!-- oc -->
-               <xt>Meillä oli mukava ilta.</xt> <!-- oc -->
+               <x>Vi hadde en hyggelig kveld.</x> 
+               <xt>Meillä oli mukava ilta.</xt> 
             </xg>
          </tg>
       </mg>
@@ -9363,8 +9363,8 @@ For the full license text, see the link above.</lic>
             <t pos="A">kiinnostava</t>
             <t pos="A">mielenkiintoinen</t>
             <xg>
-               <x>Hun leste en interessant bok.</x> <!-- oc -->
-               <xt>Hän luki mielenkiintoisen kirjan.</xt> <!-- oc -->
+               <x>Hun leste en interessant bok.</x> 
+               <xt>Hän luki mielenkiintoisen kirjan.</xt> 
             </xg>
          </tg>
       </mg>
@@ -9945,21 +9945,21 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>som mange vet hvem eller hva er</re> <!-- oc -->
+            <re>som mange vet hvem eller hva er</re> 
             <t pos="A">tunnettu</t>
             <xg>
-               <x>Han er en kjent forfatter.</x> <!-- oc -->
-               <xt>Hän on tunnettu kirjailija.</xt> <!-- oc -->
+               <x>Han er en kjent forfatter.</x> 
+               <xt>Hän on tunnettu kirjailija.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>som man kjenner igjen eller har erfaring med</re> <!-- oc -->
+            <re>som man kjenner igjen eller har erfaring med</re> 
             <t pos="A">tuttu</t>
             <xg>
-               <x>Jeg hørte en kjent stemme.</x> <!-- oc -->
-               <xt>Kuulin tutun äänen.</xt> <!-- oc -->
+               <x>Jeg hørte en kjent stemme.</x> 
+               <xt>Kuulin tutun äänen.</xt> 
             </xg>
          </tg>
       </mg>
@@ -10050,22 +10050,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>gjennomsiktig eller uten uklarhet i fargen</re> <!-- oc -->
+            <re>gjennomsiktig eller uten uklarhet i fargen</re> 
             <t pos="A">kirkas</t>
             <xg>
-               <x>Vannet var klart.</x> <!-- oc -->
-               <xt>Vesi oli kirkasta.</xt> <!-- oc -->
+               <x>Vannet var klart.</x> 
+               <xt>Vesi oli kirkasta.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>tydelig og lett å forstå</re> <!-- oc -->
+            <re>tydelig og lett å forstå</re> 
             <t pos="A">selkeä</t>
             <t pos="A">selvä</t>
             <xg>
-               <x>Hun ga en klar beskjed.</x> <!-- oc -->
-               <xt>Hän antoi selkeän ohjeen.</xt> <!-- oc -->
+               <x>Hun ga en klar beskjed.</x> 
+               <xt>Hän antoi selkeän ohjeen.</xt> 
             </xg>
          </tg>
       </mg>
@@ -11072,21 +11072,21 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>med stor lengde eller varighet</re> <!-- oc -->
+            <re>med stor lengde eller varighet</re> 
             <t pos="A">pitkä</t>
             <xg>
-               <x>De gikk en lang vei.</x> <!-- oc -->
-               <xt>He kulkivat pitkän matkan.</xt> <!-- oc -->
+               <x>De gikk en lang vei.</x> 
+               <xt>He kulkivat pitkän matkan.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>etter et mål for å oppgi lengden</re> <!-- oc -->
+            <re>etter et mål for å oppgi lengden</re> 
             <t pos="A">pituinen</t>
             <xg>
-               <x>Tauet er ti meter langt.</x> <!-- oc -->
-               <xt>Köysi on kymmenen metrin pituinen.</xt> <!-- oc -->
+               <x>Tauet er ti meter langt.</x> 
+               <xt>Köysi on kymmenen metrin pituinen.</xt> 
             </xg>
          </tg>
       </mg>
@@ -11232,21 +11232,21 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>om terreng som ligger lavt</re> <!-- oc -->
+            <re>om terreng som ligger lavt</re> 
             <t pos="A">alava</t>
             <xg>
-               <x>De bor i et lavt område ved elva.</x> <!-- oc -->
-               <xt>He asuvat alavalla alueella joen varrella.</xt> <!-- oc -->
+               <x>De bor i et lavt område ved elva.</x> 
+               <xt>He asuvat alavalla alueella joen varrella.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>med liten høyde, dybde eller verdi</re> <!-- oc -->
+            <re>med liten høyde, dybde eller verdi</re> 
             <t pos="A">matala</t>
             <xg>
-               <x>Huset har et lavt tak.</x> <!-- oc -->
-               <xt>Talossa on matala katto.</xt> <!-- oc -->
+               <x>Huset har et lavt tak.</x> 
+               <xt>Talossa on matala katto.</xt> 
             </xg>
          </tg>
       </mg>
@@ -11402,22 +11402,22 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>som krever liten innsats</re> <!-- oc -->
-            <t pos="A">helppo</t>
+            <re>med liten vekt</re> 
+            <t pos="A">keveä</t>
+            <t pos="A">kevyt</t>
             <xg>
-               <x>Oppgaven var lett.</x> <!-- oc -->
-               <xt>Tehtävä oli helppo.</xt> <!-- oc -->
+               <x>Veska er lett.</x> 
+               <xt>Laukku on kevyt.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>med liten vekt</re> <!-- oc -->
-            <t pos="A">keveä</t>
-            <t pos="A">kevyt</t>
+            <re>som krever liten innsats</re> 
+            <t pos="A">helppo</t>
             <xg>
-               <x>Veska er lett.</x> <!-- oc -->
-               <xt>Laukku on kevyt.</xt> <!-- oc -->
+               <x>Oppgaven var lett.</x> 
+               <xt>Tehtävä oli helppo.</xt> 
             </xg>
          </tg>
       </mg>
@@ -12078,21 +12078,21 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>med lys farge</re> <!-- oc -->
+            <re>med lys farge</re> 
             <t pos="A">vaalea</t>
             <xg>
-               <x>Hun har lyst hår.</x> <!-- oc -->
-               <xt>Hänellä on vaaleat hiukset.</xt> <!-- oc -->
+               <x>Hun har lyst hår.</x> 
+               <xt>Hänellä on vaaleat hiukset.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>med mye lys</re> <!-- oc -->
+            <re>med mye lys</re> 
             <t pos="A">valoisa</t>
             <xg>
-               <x>Rommet er lyst.</x> <!-- oc -->
-               <xt>Huone on valoisa.</xt> <!-- oc -->
+               <x>Rommet er lyst.</x> 
+               <xt>Huone on valoisa.</xt> 
             </xg>
          </tg>
       </mg>
@@ -13698,21 +13698,21 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>med lite eller ikke noe lys</re> <!-- oc -->
+            <re>med lite eller ikke noe lys</re> 
             <t pos="A">pimeä</t>
             <xg>
-               <x>Rommet var mørkt.</x> <!-- oc -->
-               <xt>Huone oli pimeä.</xt> <!-- oc -->
+               <x>Rommet var mørkt.</x> 
+               <xt>Huone oli pimeä.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>med mørk farge</re> <!-- oc -->
+            <re>med mørk farge</re> 
             <t pos="A">tumma</t>
             <xg>
-               <x>Han hadde en mørk jakke.</x> <!-- oc -->
-               <xt>Hänellä oli tumma takki.</xt> <!-- oc -->
+               <x>Han hadde en mørk jakke.</x> 
+               <xt>Hänellä oli tumma takki.</xt> 
             </xg>
          </tg>
       </mg>
@@ -15758,21 +15758,21 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>privat eller knyttet til en bestemt person</re> <!-- oc -->
+            <re>privat eller knyttet til en bestemt person</re> 
             <t pos="A">henkilökohtainen</t>
             <xg>
-               <x>Dette er et personlig spørsmål.</x> <!-- oc -->
-               <xt>Tämä on henkilökohtainen kysymys.</xt> <!-- oc -->
+               <x>Dette er et personlig spørsmål.</x> 
+               <xt>Tämä on henkilökohtainen kysymys.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>med et tydelig individuelt særpreg</re> <!-- oc -->
+            <re>med et tydelig individuelt særpreg</re> 
             <t pos="A">persoonallinen</t>
             <xg>
-               <x>Hun har en personlig stil.</x> <!-- oc -->
-               <xt>Hänellä on persoonallinen tyyli.</xt> <!-- oc -->
+               <x>Hun har en personlig stil.</x> 
+               <xt>Hänellä on persoonallinen tyyli.</xt> 
             </xg>
          </tg>
       </mg>
@@ -16728,8 +16728,8 @@ For the full license text, see the link above.</lic>
             <t pos="A">omituinen</t>
             <t pos="A">outo</t>
             <xg>
-               <x>Jeg hørte en rar lyd.</x> <!-- oc -->
-               <xt>Kuulin oudon äänen.</xt> <!-- oc -->
+               <x>Jeg hørte en rar lyd.</x> 
+               <xt>Kuulin oudon äänen.</xt> 
             </xg>
          </tg>
       </mg>
@@ -18818,21 +18818,21 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>som har gjort noe galt</re> <!-- oc -->
+            <re>som har gjort noe galt</re> 
             <t pos="A">syyllinen</t>
             <xg>
-               <x>Han ble kjent skyldig i tyveri.</x> <!-- oc -->
-               <xt>Hänet todettiin syylliseksi varkauteen.</xt> <!-- oc -->
+               <x>Han ble kjent skyldig i tyveri.</x> 
+               <xt>Hänet todettiin syylliseksi varkauteen.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>som skylder penger</re> <!-- oc -->
+            <re>som skylder penger</re> 
             <t pos="A">velallinen</t>
             <xg>
-               <x>Hun er fortsatt skyldig banken penger.</x> <!-- oc -->
-               <xt>Hän on yhä pankin velallinen.</xt> <!-- oc -->
+               <x>Hun er fortsatt skyldig banken penger.</x> 
+               <xt>Hän on yhä pankin velallinen.</xt> 
             </xg>
          </tg>
       </mg>
@@ -19883,8 +19883,8 @@ For the full license text, see the link above.</lic>
             <t pos="A">iso</t>
             <t pos="A">suuri</t>
             <xg>
-               <x>De kjøpte et stort hus.</x> <!-- oc -->
-               <xt>He ostivat suuren talon.</xt> <!-- oc -->
+               <x>De kjøpte et stort hus.</x> 
+               <xt>He ostivat suuren talon.</xt> 
             </xg>
          </tg>
       </mg>
@@ -20473,8 +20473,8 @@ For the full license text, see the link above.</lic>
             <t pos="A">järjestelmällinen</t>
             <t pos="A">systemaattinen</t>
             <xg>
-               <x>Hun undersøkte saken systematisk.</x> <!-- oc -->
-               <xt>Hän tutki asiaa järjestelmällisesti.</xt> <!-- oc -->
+               <x>Hun undersøkte saken systematisk.</x> 
+               <xt>Hän tutki asiaa järjestelmällisesti.</xt> 
             </xg>
          </tg>
       </mg>
@@ -21880,21 +21880,21 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>slank om en person</re> <!-- oc -->
+            <re>slank om en person</re> 
             <t pos="A">hoikka</t>
             <xg>
-               <x>Han er høy og tynn.</x> <!-- oc -->
-               <xt>Hän on pitkä ja hoikka.</xt> <!-- oc -->
+               <x>Han er høy og tynn.</x> 
+               <xt>Hän on pitkä ja hoikka.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>med liten tykkelse</re> <!-- oc -->
+            <re>med liten tykkelse</re> 
             <t pos="A">ohut</t>
             <xg>
-               <x>Hun hadde på seg en tynn jakke.</x> <!-- oc -->
-               <xt>Hänellä oli ohut takki.</xt> <!-- oc -->
+               <x>Hun hadde på seg en tynn jakke.</x> 
+               <xt>Hänellä oli ohut takki.</xt> 
             </xg>
          </tg>
       </mg>
@@ -23945,8 +23945,8 @@ For the full license text, see the link above.</lic>
             <t pos="A">tavallinen</t>
             <t pos="A">tavanomainen</t>
             <xg>
-               <x>Dette er en vanlig feil.</x> <!-- oc -->
-               <xt>Tämä on tavallinen virhe.</xt> <!-- oc -->
+               <x>Dette er en vanlig feil.</x> 
+               <xt>Tämä on tavallinen virhe.</xt> 
             </xg>
          </tg>
       </mg>
@@ -25130,21 +25130,21 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>som gjelder tro eller religiøst liv</re> <!-- oc -->
+            <re>som gjelder tro eller religiøst liv</re> 
             <t pos="A">hengellinen</t>
             <xg>
-               <x>Hun ba om åndelig veiledning.</x> <!-- oc -->
-               <xt>Hän pyysi hengellistä ohjausta.</xt> <!-- oc -->
+               <x>Hun ba om åndelig veiledning.</x> 
+               <xt>Hän pyysi hengellistä ohjausta.</xt> 
             </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>som gjelder sinnet eller det indre livet</re> <!-- oc -->
+            <re>som gjelder sinnet eller det indre livet</re> 
             <t pos="A">henkinen</t>
             <xg>
-               <x>Lesing bidrar til åndelig utvikling.</x> <!-- oc -->
-               <xt>Lukeminen edistää henkistä kehitystä.</xt> <!-- oc -->
+               <x>Lesing bidrar til åndelig utvikling.</x> 
+               <xt>Lukeminen edistää henkistä kehitystä.</xt> 
             </xg>
          </tg>
       </mg>
