@@ -30,6 +30,30 @@ For the full license text, see the link above.</lic>
    </lics>
    <e>
       <lg>
+         <l pos="Interj">ja</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+           <t t_type="expl">bruk verbet som svar på ja/nei-spørsmål</t>
+	   <xg>
+	     <x>Kommer du? Ja.</x>
+	     <xt>Tuletko? Tulen</xt>
+	   </xg>
+         </tg>
+      </mg>
+      <mg>
+        <tg xml:lang="fin">
+	  <re>svar med ettertrykk</re>
+            <t pos="Interj">kyllä</t>
+	   <xg>
+	     <x>Kommer du? Ja, jeg kommer.</x>
+	     <xt>Tuletko? Kyllä, tulen</xt>
+	   </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Interj">ha det</l>
       </lg>
       <mg>
