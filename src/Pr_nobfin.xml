@@ -30,6 +30,45 @@ For the full license text, see the link above.</lic>
    </lics>
    <e>
       <lg>
+         <l pos="Pr">av</l>
+      </lg>
+      <mg>
+         <tg xml:lang="sme">
+            <re>bort fra; av et materiale</re>
+            <t t_type="grammar" href="https://www.worddive.com/se/grammar/finsk-grammatik/3-kasus/3-5-anvandning-av-lokalkasus/">Les om elativ</t>
+            <xg>
+               <x>Han datt av hesten.</x>
+               <xt>Hän putosi hevoksesta.</xt>
+            </xg>
+            <xg>
+               <x>Jeg laget et knivhylster av horn.</x>
+               <xt>Tein sarvesta veitsitupin.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="sme">
+            <re>om opphav</re>
+            <t t_type="grammar" href="https://oahpa.no/sme/gramm/substantiv.nob.html#Genitiv">Les om genitiv</t>
+            <xg>
+               <x>et maleri av Iver Jåks</x>
+               <xt>Iver Jåksin maalaus</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="sme">
+            <re>verb i passiv + av</re>
+            <t t_type="expl">snu til aktiv men med subjektet etter verbet</t>
+            <xg>
+               <x>Skuteren ble kjørt av Marit.</x>
+               <xt>Lumikelkan ajoi Marit.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Pr">(fra) ved siden av</l>
       </lg>
       <mg>

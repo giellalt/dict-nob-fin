@@ -1088,6 +1088,20 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
+         <l pos="Pron">man</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+           <t t_type="expl">bruk 3. person entall uten subjekt</t>
+	   <xg>
+	     <x>Om vinteren kan man gå på ski.</x>
+	     <xt>Talvella voi hiihtää.</xt>
+	   </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="Pron">mange</l>
       </lg>
       <mg>
