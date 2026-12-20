@@ -578,13 +578,511 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
-   <e>
+
+      <e>
       <lg>
-         <l pos="Pron">jeg</l>
+         <l pos="Pron" type="Pers">jeg</l>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <t pos="Pron">minä</t>
+            <t pos="Pron" type="Pers">minä</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>jeg har noe</re>
+            <t pos="Pron" type="Pers">minulla</t>
+            <xg>
+               <x>Jeg har en hund.</x>
+               <xt>Minulla on koira.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">du</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">sinä</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>du har noe</re>
+            <t pos="Pron" type="Pers">sinulla</t>
+            <xg>
+               <x>Du har sannelig en stor hund.</x>
+               <xt>Sinulla on kyllä iso koira..</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">han</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>om begge kjønn</re>
+            <t pos="Pron" type="Pers">hän</t>
+            <xg>
+               <x>Han hører ikke på meg.</x>
+               <xt>Hän ei kuuntele minua..</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>om begge kjønn, muntlig språk</re>
+            <t nr="Sg" pos="Pron" type="Dem">se</t>
+            <xg>
+               <x>Han kommer snart.</x>
+               <xt>Se tulee pian..</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>han har noe</re>
+            <t pos="Pron" type="Pers">hänellä</t>
+            <xg>
+               <x>Han har en hund.</x>
+               <xt>Hänellä on koira.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">hun</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>om begge kjønn</re>
+            <t pos="Pron" type="Pers">hän</t>
+            <xg>
+               <x>Hun hører ikke på meg.</x>
+               <xt>Hän ei kuuntele minua..</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>hun har noe, om begge kjønn</re>
+            <t pos="Pron" type="Pers">hänellä</t>
+            <xg>
+               <x>Hun har en hund.</x>
+               <xt>Hänellä on koira.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>om begge kjønn</re>
+            <t nr="Sg" pos="Pron" type="Dem">se</t>
+            <xg>
+               <x>Hun kommer snart.</x>
+               <xt>Se tulee pian.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">vi</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">me</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>vi har noe</re>
+            <t pos="Pron" type="Pers">meillä</t>
+            <xg>
+               <x>Vi har gode nyheter.</x>
+               <xt>Meillä on hyviä uutisia.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">dere</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">te</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>dere har noe</re>
+            <t pos="Pron" type="Pers">teillä</t>
+            <xg>
+               <x>Dere har et ungt lag i år, hvordan vil det slå ut på spillet?</x>
+               <xt>Teillä on nuori joukkue tänä vuonna, miten se tulee vaikuttamaan peliin?</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">meg</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">minut</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Poss">min</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">minun</t>
+            <t pos="Pron" type="Pers">mun</t>
+	    <xg>
+	      <x>Feilen var min.</x>
+	      <xt>Vika oli minun.</xt>
+	    </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="suff">-ni</t>
+            <xg>
+               <x>Jeg leker med vennen min.</x>
+               <xt>Mun stoagan iežan ustibiin.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Refl">iehčan</t>
+            <xg>
+               <x>Jeg leker med vennen min.</x>
+               <xt>Leikin ystäväni kanssa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">deg</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">sinut</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Poss">din</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">sinun</t>
+            <xg>
+	      <x>Feilen var min.</x>
+	      <xt>Vika oli minun.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="suff">-si</t>
+            <xg>
+               <x>Jeg leker med vennen min.</x>
+               <xt>Leikin ystäväni kanssa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Poss">dine</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">sinun</t>
+            <xg>
+               <x>Dette er dine bøker.</x>
+               <xt>Nämä ovat sinun kirjasi.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">ham</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">hänet</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">henne</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">hänet</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Poss">hans</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">hänen</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Poss">hennes</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">hänen</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Poss">dens</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Dem">sen</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Poss">vår</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">meidän</t>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>om to</re>
+            <t pos="suff">-mme</t>
+            <xg>
+               <x>Vi leker med vennen vår.</x>
+               <xt>Leikimme ystävämme kanssa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">oss</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">meidät</t>
+            <xg>
+               <x>Følg oss på Instagram.</x>
+               <xt>Seuraa meidät Instagramissa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Pers">dem</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Pers">heidän</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Refl">sjøl</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Refl">itse</t>
+            <xg>
+               <x>Jeg har gjort det sjøl.</x>
+               <xt>Olen tehnyt sen itse.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Refl">meg selv</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Refl">itseni</t>
+            <xg>
+               <x>Jeg ser meg selv i speilet.</x>
+               <xt>Näen itseni peilistä..</xt>
+            </xg>
+   <e>
+      <lg>
+         <l pos="Pron" type="Refl">deg selv</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Refl">itsesi</t>
+            <xg>
+               <x>Du ser deg selv i speilet.</x>
+               <xt>Näet itsesi peilistä.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Refl">seg selv</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Refl">itsensä</t>
+            <xg>
+               <x>Mor ser seg selv i speilet.</x>
+               <xt>Äiti näkee itsensä peilistä.</xt>
+            </xg>
+            <xg>
+               <x>De ser seg selv i speilet.</x>
+               <xt>He näkevät itsensä peilistä.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Poss">sin</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="suff">-nsa</t>
+            <t pos="suff">-nsä</t>
+            <xg>
+               <x>Lasse leker med vennen sin.</x>
+               <xt>Lasse leikkii ystävänsä kanssa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Refl">oss selv</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Refl">itsemme</t>
+            <xg>
+               <x>Vi ser oss selv i speilet.</x>
+               <xt>Näemme itsemme peilistä.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Refl">dere selv</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="Pron" type="Refl">itsenne</t>
+            <xg>
+               <x>Dere ser dere selv i speilet.</x>
+               <xt>Näette itsenne peilistä.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Poss">deres egen</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <t pos="suff">-nne</t>
+            <xg>
+               <x>Dere leker med vennen deres.</x>
+               <xt>Te leikitte ystävänne kanssa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="Pron" type="Refl">til .. selv</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>til meg selv</re>
+            <t pos="Pron" type="Refl">itselleni</t>
+            <xg>
+               <x>Jeg sa til meg selv.</x>
+               <xt>Sanoin itsellenni.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>til deg selv</re>
+            <t pos="Pron" type="Refl">itsellesi</t>
+            <xg>
+               <x>Du kjøper til deg selv.</x>
+               <xt>Ostat itsellesi.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>til seg selv</re>
+            <t pos="Pron" type="Refl">itselleen</t>
+            <xg>
+               <x>Mor kjøper til seg selv.</x>
+               <xt>Äiti ostaa itselleen.</xt>
+            </xg>
+            <xg>
+               <x>De kjøper til seg selv.</x>
+               <xt>He ostavat itselleen.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>til oss selv</re>
+            <t pos="Pron" type="Refl">itsellemme</t>
+            <xg>
+               <x>Vi sa til oss selv.</x>
+               <xt>Me sanoimme itsellemme.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>til dere selv</re>
+            <t pos="Pron" type="Refl">itsellenne</t>
+            <xg>
+               <x>Dere kjøper til dere selv.</x>
+               <xt>Ostatte itsellenne.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
