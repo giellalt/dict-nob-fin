@@ -33,8 +33,9 @@ For the full license text, see the link above.</lic>
          <l pos="Interj">ja</l>
       </lg>
       <mg>
-         <tg xml:lang="fin">
-           <t t_type="expl">bruk verbet som svar på ja/nei-spørsmål</t>
+        <tg xml:lang="fin">
+	  <re>svar på ja/nei-spørsmål</re>
+           <t t_type="expl">gjenta verbet i positiv form</t>
 	   <xg>
 	     <x>Kommer du? Ja.</x>
 	     <xt>Tuletko? Tulen</xt>
@@ -47,7 +48,7 @@ For the full license text, see the link above.</lic>
             <t pos="Interj">kyllä</t>
 	   <xg>
 	     <x>Kommer du? Ja, jeg kommer.</x>
-	     <xt>Tuletko? Kyllä, tulen</xt>
+	     <xt>Tuletko? Kyllä, tulen.</xt>
 	   </xg>
          </tg>
       </mg>
