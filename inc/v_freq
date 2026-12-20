@@ -584,7 +584,6 @@ kneble	V	suukapuloida	vaientaa
 sikle	V	kuolata
 hisse	V	kiihottaa	yllyttää
 favorisere	V	suosia
-infisere	V	tartuttaa	infektoida
 aksjonere	V	toimia	osoittaa mieltä
 rakke	V	panetella
 dale	V	laskeutua	alentua
@@ -933,7 +932,6 @@ skolere	V	kouluttaa
 strebe	V	pyrkiä	ponnistella
 inkorporere	V	sisällyttää	liittää
 oversvømme	V	tulvia	peittää vedellä
-influere	V	vaikuttaa
 snitte	V	viiltää	leikata	hipaista
 kreditere	V	hyvittää	kirjata kreditpuolelle
 hamstre	V	hamstrata
