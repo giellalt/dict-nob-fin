@@ -764,7 +764,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="fin">
-            <re>suge ut væske</re> 
+            <re>suge ut væske</re>
             <t pos="V">aspiroida</t>
             <xg>
                <x>Legen aspirerte væske fra leddet.</x>
@@ -7489,7 +7489,7 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="fin">
             <re>finne seg i noe</re>
-            <t pos="V">alistua</t> 
+            <t pos="V">alistua</t>
            <xg>
                <x>Han måtte forsone seg med nederlaget.</x>
                <xt>Hänen oli alistuttava tappioon.</xt>
@@ -19621,7 +19621,7 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="fin">
             <t pos="V">antaa vaste johonkin</t>
             <xg>
-               <x>Systemet responderte på signalet.</x> 
+               <x>Systemet responderte på signalet.</x>
                <xt>Järjestelmä antoi vasteen signaaliin.</xt>
             </xg>
          </tg>
@@ -28137,7 +28137,7 @@ For the full license text, see the link above.</lic>
       </mg>
       <mg>
          <tg xml:lang="fin">
-            <re>strekke eller vri lett</re> 
+            <re>strekke eller vri lett</re>
             <t pos="V">venäyttää</t>
             <t pos="V">keikuttaa</t>
             <xg>
@@ -28648,7 +28648,1782 @@ For the full license text, see the link above.</lic>
          </tg>
       </mg>
    </e>
+   <e>
+      <lg>
+         <l pos="V">hete</l> <!-- oc -->
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bære navn</re>
+            <t pos="V">olla nimeltään</t>
+            <xg>
+               <x>Gutten heter Aksel.</x>
+               <xt>Poika on nimeltään Aksel.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>uttrykkes med et ord</re>
+            <t pos="V">sanoa</t>
+            <xg>
+               <x>På norsk heter det hus, og på finsk talo.</x>
+               <xt>Norjaksi sanotaan hus ja suomeksi talo.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">søke</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>lete etter</re>
+            <t pos="V">etsiä</t>
+            <xg>
+               <x>Hun søker etter nøklene sine.</x>
+               <xt>Hän etsii avaimiaan.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>be om</re>
+            <t pos="V">hakea</t>
+            <xg>
+               <x>Han søker om støtte fra kommunen.</x>
+               <xt>Hän hakee tukea kunnalta.</xt>
+            </xg>
+            <xg>
+               <x>Jeg skal søke jobb etter studiene.</x>
+               <xt>Aion hakea työtä opintojen jälkeen.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>søke tilflukt</re>
+            <t pos="V">hakeutua</t>
+            <xg>
+               <x>De søkte ly for regnet.</x>
+               <xt>He hakeutuivat suojaan sateelta.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">håpe</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ønske</re>
+            <t pos="V">toivoa</t>
+            <xg>
+               <x>Vi håper på bedre vær.</x>
+               <xt>Toivomme parempaa säätä.</xt>
+            </xg>
+            <xg>
+               <x>Jeg håper at du kommer i morgen.</x>
+               <xt>Toivon, että tulet huomenna.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">prate</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>samtale uformelt</re>
+            <t pos="V">puhua</t>
+            <t pos="V">jutella</t>
+            <xg>
+               <x>Hun pratet om jobben med naboen.</x>
+               <xt>Hän puhui työstä naapurin kanssa.</xt>
+            </xg>
+            <xg>
+               <x>Jeg liker å prate med henne.</x>
+               <xt>Juttelen mielelläni hänen kanssaan.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">jobbe</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>arbeide</re>
+            <t pos="V">työskennellä</t>
+            <xg>
+               <x>Han jobber på sykehuset.</x>
+               <xt>Hän työskentelee sairaalassa.</xt>
+            </xg>
+            <xg>
+               <x>Vi jobber med et nytt prosjekt.</x>
+               <xt>Työskentelemme uuden hankkeen parissa.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bearbeide</re>
+            <t pos="V">työstää</t>
+            <xg>
+               <x>Hun jobber med teksten hver dag.</x>
+               <xt>Hän työstää tekstiä joka päivä.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">springe</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>løpe</re>
+            <t pos="V">juosta</t>
+            <xg>
+               <x>Barna springer til skolen.</x>
+               <xt>Lapset juoksevat kouluun.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>hoppe</re>
+            <t pos="V">hypätä</t>
+            <xg>
+               <x>Katten sprang opp på bordet.</x>
+               <xt>Kissa hyppäsi pöydälle.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>sprekke</re>
+            <t pos="V">haljeta</t>
+            <xg>
+               <x>Røret sprang i frosten.</x>
+               <xt>Putki halkesi pakkasessa.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ha sitt utspring</re>
+            <t pos="V">johtua</t>
+            <xg>
+               <x>Uenigheten springer ut av en misforståelse.</x>
+               <xt>Erimielisyys johtuu väärinkäsityksestä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>åpne seg</re>
+            <t pos="V">puhjeta</t>
+            <xg>
+               <x>Knoppene springer ut i mai.</x>
+               <xt>Nuput puhkeavat kukkaan toukokuussa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">dette</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>falle ned</re>
+            <t pos="V">pudota</t>
+            <xg>
+               <x>Eplet detter ned fra treet.</x>
+               <xt>Omena putoaa puusta.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>falle over ende</re>
+            <t pos="V">kaatua</t>
+            <xg>
+               <x>Han snublet og datt på isen.</x>
+               <xt>Hän kompastui ja kaatui jäälle.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">rydde</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjøre rent og ordentlig</re>
+            <t pos="V">siivota</t>
+            <xg>
+               <x>Vi må rydde kjøkkenet før gjestene kommer.</x>
+               <xt>Meidän täytyy siivota keittiö ennen vieraiden tuloa.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>fjerne hindringer</re>
+            <t pos="V">raivata</t>
+            <xg>
+               <x>De rydder snø fra veien.</x>
+               <xt>He raivaavat lunta tieltä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjøre plass</re>
+            <t pos="V">tehdä tilaa</t>
+            <xg>
+               <x>Vi ryddet plass til et større bord.</x>
+               <xt>Teimme tilaa suuremmalle pöydälle.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">lete</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>søke etter</re>
+            <t pos="V">etsiä</t>
+            <xg>
+               <x>Jeg leter etter brillene mine.</x>
+               <xt>Etsin silmälasejani.</xt>
+            </xg>
+            <xg>
+               <x>De lette etter barnet i skogen.</x>
+               <xt>He etsivät lasta metsästä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjennomsøke</re>
+            <t pos="V">penkoa</t>
+            <xg>
+               <x>Hun lette gjennom alle skuffene.</x>
+               <xt>Hän penkoi kaikki laatikot.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">jakte</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>drive jakt</re>
+            <t pos="V">metsästää</t>
+            <xg>
+               <x>De jakter på elg om høsten.</x>
+               <xt>He metsästävät hirviä syksyisin.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>forfølge</re>
+            <t pos="V">jahdata</t>
+            <xg>
+               <x>Politiet jaktet på rømlingen.</x>
+               <xt>Poliisi jahtasi karkuria.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>strebe etter</re>
+            <t pos="V">tavoitella</t>
+            <xg>
+               <x>Bedriften jakter på nye kunder.</x>
+               <xt>Yritys tavoittelee uusia asiakkaita.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">tore</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>våge</re>
+            <t pos="V">uskaltaa</t>
+            <xg>
+               <x>Han torde ikke motsi sjefen.</x>
+               <xt>Hän ei uskaltanut sanoa esimiehelleen vastaan.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">tippe</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjette</re>
+            <t pos="V">arvata</t>
+            <xg>
+               <x>Kan du tippe hvor gammel han er?</x>
+               <xt>Osaatko arvata, kuinka vanha hän on?</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>forutsi</re>
+            <t pos="V">veikata</t>
+            <xg>
+               <x>Ekspertene tipper at laget vinner.</x>
+               <xt>Asiantuntijat veikkaavat, että joukkue voittaa.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>velte</re>
+            <t pos="V">kaatua</t>
+            <xg>
+               <x>Båten tippet over i den sterke vinden.</x>
+               <xt>Vene kaatui kovassa tuulessa.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>tømme ved å vippe</re>
+            <t pos="V">kipata</t>
+            <xg>
+               <x>Sjåføren tippet grusen ut på gårdsplassen.</x>
+               <xt>Kuljettaja kippasi soran pihalle.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">lukke</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>stenge</re>
+            <t pos="V">sulkea</t>
+            <xg>
+               <x>Hun lukket døren etter seg.</x>
+               <xt>Hän sulki oven perässään.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bli stengt</re>
+            <t pos="V">sulkeutua</t>
+            <xg>
+               <x>Museet lukker klokken seks.</x>
+               <xt>Museo sulkeutuu kello kuusi.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>nekte å erkjenne</re>
+            <t pos="V">ummistaa</t>
+            <xg>
+               <x>Han lukker øynene for problemet.</x>
+               <xt>Hän ummistaa silmänsä ongelmalta.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">jogge</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>løpe rolig</re>
+            <t pos="V">hölkätä</t>
+            <xg>
+               <x>Hun jogger langs elva hver morgen.</x>
+               <xt>Hän hölkkää joen vartta joka aamu.</xt>
+            </xg>
+            <xg>
+               <x>Vi jogget til stasjonen.</x>
+               <xt>Hölkkäsimme asemalle.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">forvalte</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>administrere</re>
+            <t pos="V">hallinnoida</t>
+            <xg>
+               <x>Kommunen forvalter fondet.</x>
+               <xt>Kunta hallinnoi rahastoa.</xt>
+            </xg>
+            <xg>
+               <x>Styret forvalter eiendommene på vegne av eierne.</x>
+               <xt>Hallitus hallinnoi kiinteistöjä omistajien puolesta.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ta vare på</re>
+            <t pos="V">vaalia</t>
+            <xg>
+               <x>Museet forvalter en viktig kulturarv.</x>
+               <xt>Museo vaalii tärkeää kulttuuriperintöä.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">våres</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bli vår</re>
+            <t pos="V">keväistyä</t>
+            <xg>
+               <x>Nå våres det i dalen.</x>
+               <xt>Nyt sää keväistyy laaksossa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">utforske</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>undersøke</re>
+            <t pos="V">tutkia</t>
+            <xg>
+               <x>Forskerne utforsker havbunnen.</x>
+               <xt>Tutkijat tutkivat merenpohjaa.</xt>
+            </xg>
+            <xg>
+               <x>Vi vil utforske området til fots.</x>
+               <xt>Haluamme tutkia aluetta jalan.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bli kjent med</re>
+            <t pos="V">tutustua</t>
+            <xg>
+               <x>Barna fikk utforske museet på egen hånd.</x>
+               <xt>Lapset saivat tutustua museoon omin päin.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">ule</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>lage en lang klagende lyd</re>
+            <t pos="V">ulvoa</t>
+            <xg>
+               <x>Ulvene uler mot månen.</x>
+               <xt>Sudet ulvovat kuuta.</xt>
+            </xg>
+            <xg>
+               <x>Vinden ulte rundt huset hele natten.</x>
+               <xt>Tuuli ulvoi talon ympärillä koko yön.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">tvinne</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>sno rundt</re>
+            <t pos="V">kiertää</t>
+            <xg>
+               <x>Hun tvinner håret rundt fingeren.</x>
+               <xt>Hän kiertää hiuksiaan sormensa ympärille.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>flette sammen</re>
+            <t pos="V">punoa</t>
+            <xg>
+               <x>Hun tvinnet grenene til en krans.</x>
+               <xt>Hän punoi oksista seppeleen.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>sno seg</re>
+            <t pos="V">kiertyä</t>
+            <xg>
+               <x>Plantens røtter tvinner seg rundt røret.</x>
+               <xt>Kasvin juuret kiertyvät putken ympärille.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">trille</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>rulle av seg selv</re>
+            <t pos="V">vieriä</t>
+            <xg>
+               <x>Ballen triller ned bakken.</x>
+               <xt>Pallo vierii rinnettä alas.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>få til å rulle</re>
+            <t pos="V">vierittää</t>
+            <xg>
+               <x>Hun triller ballen til barnet.</x>
+               <xt>Hän vierittää pallon lapselle.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>skyve på hjul</re>
+            <t pos="V">työntää</t>
+            <xg>
+               <x>Han triller barnevognen gjennom parken.</x>
+               <xt>Hän työntää lastenvaunuja puiston halki.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>lage raske toner</re>
+            <t pos="V">liverrellä</t>
+            <xg>
+               <x>Lerka trillet høyt over jordet.</x>
+               <xt>Kiuru liverteli korkealla pellon yllä.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">tilsette</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ansette</re>
+            <t pos="V">palkata</t>
+            <xg>
+               <x>Kommunen vil tilsette en ny lege.</x>
+               <xt>Kunta aikoo palkata uuden lääkärin.</xt>
+            </xg>
+            <xg>
+               <x>De tilsatte henne i fast stilling.</x>
+               <xt>He palkkasivat hänet vakituiseen työsuhteeseen.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ha i som tillegg</re>
+            <t pos="V">lisätä</t>
+            <xg>
+               <x>Tilsett fløten i sausen litt etter litt.</x>
+               <xt>Lisää kerma kastikkeeseen vähitellen.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">svinne</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>forsvinne gradvis</re>
+            <t pos="V">kadota</t>
+            <xg>
+               <x>Håpet svant gradvis.</x>
+               <xt>Toivo katosi vähitellen.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bli mindre</re>
+            <t pos="V">huveta</t>
+            <xg>
+               <x>Lagerbeholdningen svinner raskt.</x>
+               <xt>Varasto hupenee nopeasti.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">speile</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjengi som i et speil</re>
+            <t pos="V">heijastaa</t>
+            <xg>
+               <x>Innsjøen speiler fjellene.</x>
+               <xt>Järvi heijastaa vuoria.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gi uttrykk for</re>
+            <t pos="V">kuvastaa</t>
+            <xg>
+               <x>Tallene speiler utviklingen i samfunnet.</x>
+               <xt>Luvut kuvastavat yhteiskunnan kehitystä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>se på seg selv i et speil</re>
+            <t pos="V">katsella itseään peilistä</t>
+            <xg>
+               <x>Hun speilet seg før hun gikk ut.</x>
+               <xt>Hän katseli itseään peilistä ennen lähtöään.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">sosialisere</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>tilpasse til et fellesskap</re>
+            <t pos="V">sosiaalistaa</t>
+            <xg>
+               <x>Barnehagen sosialiserer barna inn i fellesskapet.</x>
+               <xt>Päiväkoti sosiaalistaa lapsia yhteisön jäseniksi.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>omgås andre</re>
+            <t pos="V">seurustella</t>
+            <xg>
+               <x>Han sosialiserte med de andre gjestene.</x>
+               <xt>Hän seurusteli muiden vieraiden kanssa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">sløyfe</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>utelate</re>
+            <t pos="V">jättää pois</t>
+            <xg>
+               <x>Redaktøren sløyfet det siste avsnittet.</x>
+               <xt>Toimittaja jätti viimeisen kappaleen pois.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>avlyse</re>
+            <t pos="V">peruuttaa</t>
+            <xg>
+               <x>Teateret sløyfet kveldens forestilling.</x>
+               <xt>Teatteri peruutti illan esityksen.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">skreve</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>stå med beina fra hverandre</re>
+            <t pos="V">seistä hajareisin</t>
+            <xg>
+               <x>Han måtte skreve for å holde balansen.</x>
+               <xt>Hänen piti seistä hajareisin säilyttääkseen tasapainonsa.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ta et langt steg over</re>
+            <t pos="V">harpata jonkin yli</t>
+            <xg>
+               <x>Hun måtte skreve over bekken.</x>
+               <xt>Hänen piti harpata puron yli.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">skjerpe</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjøre skarp</re>
+            <t pos="V">teroittaa</t>
+            <xg>
+               <x>Han skjerpet kniven før jakten.</x>
+               <xt>Hän teroitti veitsen ennen metsästystä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjøre strengere</re>
+            <t pos="V">tiukentaa</t>
+            <xg>
+               <x>Myndighetene skjerpet kravene til utslipp.</x>
+               <xt>Viranomaiset tiukensivat päästövaatimuksia.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ta seg sammen</re>
+            <t pos="V">terästäytyä</t>
+            <xg>
+               <x>Laget må skjerpe seg før neste kamp.</x>
+               <xt>Joukkueen täytyy terästäytyä ennen seuraavaa ottelua.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">skanne</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>digitalisere</re>
+            <t pos="V">skannata</t>
+            <xg>
+               <x>Hun skannet dokumentet og sendte det på e-post.</x>
+               <xt>Hän skannasi asiakirjan ja lähetti sen sähköpostitse.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>undersøke med medisinsk bildediagnostikk</re>
+            <t pos="V">kuvata</t>
+            <xg>
+               <x>Legen skannet pasientens hjerne.</x>
+               <xt>Lääkäri kuvasi potilaan aivot.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>se raskt over</re>
+            <t pos="V">silmäillä</t>
+            <xg>
+               <x>Vakten skannet folkemengden etter mistenkelige personer.</x>
+               <xt>Vartija silmäili väkijoukkoa etsien epäilyttäviä henkilöitä.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">shoppa</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>muntlig: handle</re>
+            <t pos="V">shoppailla</t>
+            <xg>
+               <x>Hun shoppa klær på nettet.</x>
+               <xt>Hän shoppaili vaatteita verkossa.</xt>
+            </xg>
+            <xg>
+               <x>De shoppa i sentrum hele dagen.</x>
+               <xt>He shoppailivat keskustassa koko päivän.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">ramle</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>falle over ende</re>
+            <t pos="V">kaatua</t>
+            <xg>
+               <x>Han ramlet på den glatte veien.</x>
+               <xt>Hän kaatui liukkaalla tiellä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>falle ned eller ut</re>
+            <t pos="V">pudota</t>
+            <xg>
+               <x>Barnet ramlet av sykkelen.</x>
+               <xt>Lapsi putosi pyörän selästä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>falle sammen</re>
+            <t pos="V">romahtaa</t>
+            <xg>
+               <x>Den gamle hylla ramlet sammen.</x>
+               <xt>Vanha hylly romahti.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">pugge</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>lære utenat</re>
+            <t pos="V">opetella ulkoa</t>
+            <xg>
+               <x>Elevene pugget diktet utenat.</x>
+               <xt>Oppilaat opettelivat runon ulkoa.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>lese intensivt</re>
+            <t pos="V">päntätä</t>
+            <xg>
+               <x>Hun pugger til eksamen hver kveld.</x>
+               <xt>Hän pänttää tenttiin joka ilta.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">promenere</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>spasere</re>
+            <t pos="V">kävellä</t>
+            <xg>
+               <x>De promenerte langs elva etter middagen.</x>
+               <xt>He kävelivät joen vartta päivällisen jälkeen.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">overgå</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>være større enn</re>
+            <t pos="V">ylittää</t>
+            <xg>
+               <x>Resultatet overgikk alle forventninger.</x>
+               <xt>Tulos ylitti kaikki odotukset.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>være bedre enn</re>
+            <t pos="V">päihittää</t>
+            <xg>
+               <x>Hun overgår kollegene i nøyaktighet.</x>
+               <xt>Hän päihittää kollegansa tarkkuudessa.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>være vanskelig å forstå</re>
+            <t pos="V">mennä yli jonkun ymmärryksen</t>
+            <xg>
+               <x>Dette overgår min forstand.</x>
+               <xt>Tämä menee yli ymmärrykseni.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">oppsummere</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gi et kort sammendrag</re>
+            <t pos="V">tiivistää</t>
+            <xg>
+               <x>Ordstyreren oppsummerte diskusjonen i tre punkter.</x>
+               <xt>Puheenjohtaja tiivisti keskustelun kolmeen kohtaan.</xt>
+            </xg>
+            <xg>
+               <x>Kan du oppsummere hva rapporten konkluderer med?</x>
+               <xt>Voitko tiivistää, mihin raportissa päädytään?</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">omfavne</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>holde i armene</re>
+            <t pos="V">syleillä</t>
+            <xg>
+               <x>Hun omfavnet barnet da det kom hjem.</x>
+               <xt>Hän syleili lasta tämän palattua kotiin.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>godta og gjøre til sitt</re>
+            <t pos="V">omaksua</t>
+            <xg>
+               <x>Partiet omfavnet reformforslaget.</x>
+               <xt>Puolue omaksui uudistusehdotuksen.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">nærme</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>komme nærmere</re>
+            <t pos="V">lähestyä jotakin</t>
+            <xg>
+               <x>Toget nærmer seg stasjonen.</x>
+               <xt>Juna lähestyy asemaa.</xt>
+            </xg>
+            <xg>
+               <x>Vi nærmet oss fristen med raske skritt.</x>
+               <xt>Lähestyimme määräaikaa nopeasti.</xt>
+            </xg>
+            <xg>
+               <x>Stormen nærmer seg kysten.</x>
+               <xt>Myrsky lähestyy rannikkoa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">mane</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>oppfordre inntrengende</re>
+            <t pos="V">kehottaa</t>
+            <xg>
+               <x>Lederen manet de ansatte til ro.</x>
+               <xt>Johtaja kehotti työntekijöitä rauhoittumaan.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>framkalle</re>
+            <t pos="V">manata esiin</t>
+            <xg>
+               <x>Forfatteren maner fram en svunnen tid.</x>
+               <xt>Kirjailija manaa esiin menneen ajan.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">lyve</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>si noe som ikke er sant</re>
+            <t pos="V">valehdella</t>
+            <xg>
+               <x>Han løy for politiet om alibiet sitt.</x>
+               <xt>Hän valehteli poliisille alibistaan.</xt>
+            </xg>
+            <xg>
+               <x>Ikke lyv for meg.</x>
+               <xt>Älä valehtele minulle.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">lugge</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>dra i håret</re>
+            <t pos="V">tukistaa</t>
+            <xg>
+               <x>Hun lugget ham i håret.</x>
+               <xt>Hän tukisti häntä hiuksista.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gå ujevnt og rykkvis</re>
+            <t pos="V">nykiä</t>
+            <xg>
+               <x>Motoren lugger ved lav fart.</x>
+               <xt>Moottori nykii pienellä nopeudella.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">lene</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>støtte seg mot</re>
+            <t pos="V">nojata johonkin</t>
+            <xg>
+               <x>Hun lente seg mot veggen.</x>
+               <xt>Hän nojasi seinään.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>stille på skrå mot noe</re>
+            <t pos="V">asettaa nojaamaan jotakin vasten</t>
+            <xg>
+               <x>Han lente stigen mot huset.</x>
+               <xt>Hän asetti tikkaat nojaamaan taloa vasten.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">leie</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>betale for bruk</re>
+            <t pos="V">vuokrata</t>
+            <xg>
+               <x>Vi leier en leilighet av kommunen.</x>
+               <xt>Vuokraamme asuntoa kunnalta.</xt>
+            </xg>
+            <xg>
+               <x>De leide en bil for hele uka.</x>
+               <xt>He vuokrasivat auton koko viikoksi.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>engasjere mot betaling</re>
+            <t pos="V">palkata</t>
+            <xg>
+               <x>Museet leide inn en guide for dagen.</x>
+               <xt>Museo palkkasi oppaan päiväksi.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>føre ved hånden eller i et leietau</re>
+            <t pos="V">taluttaa</t>
+            <xg>
+               <x>Hun leide barnet over gaten.</x>
+               <xt>Hän talutti lapsen kadun yli.</xt>
+            </xg>
+            <xg>
+               <x>Han leide hesten inn i stallen.</x>
+               <xt>Hän talutti hevosen talliin.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">krype</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bevege seg tett mot underlaget</re>
+            <t pos="V">ryömiä</t>
+            <xg>
+               <x>Barnet krøp under bordet.</x>
+               <xt>Lapsi ryömi pöydän alle.</xt>
+            </xg>
+            <xg>
+               <x>Soldatene måtte krype gjennom tunnelen.</x>
+               <xt>Sotilaiden piti ryömiä tunnelin läpi.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bevege seg langsomt</re>
+            <t pos="V">madella</t>
+            <xg>
+               <x>Trafikken krøp framover i rushtiden.</x>
+               <xt>Liikenne mateli eteenpäin ruuhka-aikana.</xt>
+            </xg>
+            <xg>
+               <x>Viseren krøp sakte mot null.</x>
+               <xt>Osoitin mateli hitaasti kohti nollaa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">kravle</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>klatre med hender og føtter</re>
+            <t pos="V">kiivetä</t>
+            <xg>
+               <x>Hun kravlet opp den bratte skråningen.</x>
+               <xt>Hän kiipesi jyrkkää rinnettä ylös.</xt>
+            </xg>
+            <xg>
+               <x>Barna kravlet over gjerdet.</x>
+               <xt>Lapset kiipesivät aidan yli.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bevege seg på alle fire</re>
+            <t pos="V">kontata</t>
+            <xg>
+               <x>Han kravlet på alle fire over gulvet.</x>
+               <xt>Hän konttasi nelinkontin lattian poikki.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">kontakte</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ta kontakt med</re>
+            <t pos="V">ottaa yhteyttä</t>
+            <xg>
+               <x>Hun kontaktet politiet med en gang.</x>
+               <xt>Hän otti heti yhteyttä poliisiin.</xt>
+            </xg>
+            <xg>
+               <x>Vi kontakter leverandøren om problemet.</x>
+               <xt>Otamme ongelman vuoksi yhteyttä toimittajaan.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">hvelve</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>velte opp ned</re>
+            <t pos="V">kaataa kumoon</t>
+            <xg>
+               <x>Bølgen hvelvet den lille båten.</x>
+               <xt>Aalto kaatoi pienen veneen kumoon.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>kantre</re>
+            <t pos="V">kaatua</t>
+            <xg>
+               <x>Båten hvelvet da lasten forskjøv seg.</x>
+               <xt>Vene kaatui kuorman siirtyessä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>danne en bue</re>
+            <t pos="V">kaartua</t>
+            <xg>
+               <x>Taket hvelver seg høyt over salen.</x>
+               <xt>Katto kaartuu korkealla salin yllä.</xt>
+            </xg>
+            <xg>
+               <x>Grenene hvelvet seg over stien.</x>
+               <xt>Oksat kaartuivat polun ylle.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">helle</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>la væske renne</re>
+            <t pos="V">kaataa</t>
+            <xg>
+               <x>Hun helte kaffe i koppen.</x>
+               <xt>Hän kaatoi kahvia kuppiin.</xt>
+            </xg>
+            <xg>
+               <x>Han helte vannet ut av bøtta.</x>
+               <xt>Hän kaatoi veden pois ämpäristä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>holde på skrå</re>
+            <t pos="V">kallistaa</t>
+            <xg>
+               <x>Hun helte på hodet.</x>
+               <xt>Hän kallisti päätään.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>skråne</re>
+            <t pos="V">viettää</t>
+            <xg>
+               <x>Gulvet heller mot sluket.</x>
+               <xt>Lattia viettää lattiakaivoa kohti.</xt>
+            </xg>
+            <xg>
+               <x>Veien heller ned mot elva.</x>
+               <xt>Tie viettää joelle päin.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>være tilbøyelig til å mene</re>
+            <t pos="V">kallistua</t>
+            <xg>
+               <x>Flertallet heller mot den strengeste løsningen.</x>
+               <xt>Enemmistö kallistuu tiukimman ratkaisun kannalle.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">hagle</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>falle hagl</re>
+            <t pos="V">sataa rakeita</t>
+            <xg>
+               <x>Det haglet kraftig i går kveld.</x>
+               <xt>Eilen illalla satoi voimakkaasti rakeita.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>komme tett og raskt</re>
+            <t pos="V">sadella</t>
+            <xg>
+               <x>Etter talen haglet spørsmålene mot ministeren.</x>
+               <xt>Puheen jälkeen ministerille sateli kysymyksiä.</xt>
+            </xg>
+            <xg>
+               <x>Beskyldningene haglet fra begge sider.</x>
+               <xt>Syytöksiä sateli molemmilta puolilta.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">gjespe</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>trekke pusten med åpen munn</re>
+            <t pos="V">haukotella</t>
+            <xg>
+               <x>Hun gjespet av tretthet.</x>
+               <xt>Hän haukotteli väsymyksestä.</xt>
+            </xg>
+            <xg>
+               <x>Elevene begynte å gjespe mot slutten av timen.</x>
+               <xt>Oppilaat alkoivat haukotella tunnin loppupuolella.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">fullføre</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjøre ferdig</re>
+            <t pos="V">saattaa loppuun</t>
+            <xg>
+               <x>Teamet fullførte prosjektet i tide.</x>
+               <xt>Ryhmä saattoi hankkeen loppuun ajoissa.</xt>
+            </xg>
+            <xg>
+               <x>Hun fullfører arbeidet før fredag.</x>
+               <xt>Hän saattaa työn loppuun ennen perjantaita.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjennomføre et studium eller løp</re>
+            <t pos="V">suorittaa loppuun</t>
+            <xg>
+               <x>Hun fullførte medisinstudiet i fjor.</x>
+               <xt>Hän suoritti lääketieteen opintonsa loppuun viime vuonna.</xt>
+            </xg>
+            <xg>
+               <x>Alle deltakerne fullførte løpet.</x>
+               <xt>Kaikki osallistujat suorittivat kilpailun loppuun.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">forsyne</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>levere det som trengs</re>
+            <t pos="V">toimittaa</t>
+            <xg>
+               <x>Hjelpeorganisasjonen forsynte landsbyen med medisiner.</x>
+               <xt>Avustusjärjestö toimitti kylään lääkkeitä.</xt>
+            </xg>
+            <xg>
+               <x>Anlegget forsyner byen med strøm.</x>
+               <xt>Laitos toimittaa kaupungille sähköä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>utstyre med</re>
+            <t pos="V">varustaa</t>
+            <xg>
+               <x>De forsynte døren med en ny lås.</x>
+               <xt>He varustivat oven uudella lukolla.</xt>
+            </xg>
+            <xg>
+               <x>Skjemaet må forsynes med dato og underskrift.</x>
+               <xt>Lomake on varustettava päiväyksellä ja allekirjoituksella.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ta til seg</re>
+            <t pos="V">ottaa</t>
+            <xg>
+               <x>Gjestene forsynte seg med mat fra buffeen.</x>
+               <xt>Vieraat ottivat ruokaa noutopöydästä.</xt>
+            </xg>
+            <xg>
+               <x>Barna forsynte seg med epler fra kurven.</x>
+               <xt>Lapset ottivat korista omenoita.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">forsøke</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>prøve å gjøre</re>
+            <t pos="V">yrittää</t>
+            <xg>
+               <x>Hun forsøkte å åpne døren.</x>
+               <xt>Hän yritti avata oven.</xt>
+            </xg>
+            <xg>
+               <x>Vi forsøker å finne en bedre løsning.</x>
+               <xt>Yritämme löytää paremman ratkaisun.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>prøve ut</re>
+            <t pos="V">kokeilla</t>
+            <xg>
+               <x>Kokken forsøkte en ny oppskrift.</x>
+               <xt>Kokki kokeili uutta reseptiä.</xt>
+            </xg>
+            <xg>
+               <x>De forsøkte metoden på nytt.</x>
+               <xt>He kokeilivat menetelmää uudelleen.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">forbause</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjøre overrasket</re>
+            <t pos="V">hämmästyttää</t>
+            <xg>
+               <x>Nyheten forbauset oss alle.</x>
+               <xt>Uutinen hämmästytti meitä kaikkia.</xt>
+            </xg>
+            <xg>
+               <x>Resultatet forbauser ekspertene.</x>
+               <xt>Tulos hämmästyttää asiantuntijoita.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">fikse</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>reparere</re>
+            <t pos="V">korjata</t>
+            <xg>
+               <x>Mekanikeren fikset bremsene.</x>
+               <xt>Mekaanikko korjasi jarrut.</xt>
+            </xg>
+            <xg>
+               <x>Kan du fikse den ødelagte lampen?</x>
+               <xt>Voitko korjata rikkinäisen lampun?</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ordne</re>
+            <t pos="V">järjestää</t>
+            <xg>
+               <x>Hun fikset et møte med sjefen.</x>
+               <xt>Hän järjesti tapaamisen johtajan kanssa.</xt>
+            </xg>
+            <xg>
+               <x>Jeg fikser billetter til konserten.</x>
+               <xt>Järjestän liput konserttiin.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>klare</re>
+            <t pos="V">selvitä</t>
+            <xg>
+               <x>Dette fikser jeg selv.</x>
+               <xt>Selviän tästä itse.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>påvirke uredelig</re>
+            <t pos="V">manipuloida</t>
+            <xg>
+               <x>De fikset kampresultatet for å tjene penger.</x>
+               <xt>He manipuloivat ottelun tulosta ansaitakseen rahaa.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">ete</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>ta til seg føde</re>
+            <t pos="V">syödä</t>
+            <xg>
+               <x>Geitene eter bark av trærne.</x>
+               <xt>Vuohet syövät puista kuorta.</xt>
+            </xg>
+            <xg>
+               <x>Hesten åt opp alt høyet.</x>
+               <xt>Hevonen söi kaiken heinän.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bryte ned et materiale</re>
+            <t pos="V">syövyttää</t>
+            <t pos="V">pureutua</t>
+            <xg>
+               <x>Saltvannet eter metallet.</x>
+               <xt>Suolavesi syövyttää metallia.</xt>
+            </xg>
+            <xg>
+               <x>Syren eter seg inn i overflaten.</x>
+               <xt>Happo pureutuu pintaan.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">ene</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>føre sammen</re>
+            <t pos="V">yhdistää</t>
+            <xg>
+               <x>Krisen enet befolkningen.</x>
+               <xt>Kriisi yhdisti kansan.</xt>
+            </xg>
+            <xg>
+               <x>Det felles målet enet gruppene.</x>
+               <xt>Yhteinen tavoite yhdisti ryhmät.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">dvele</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bli værende</re>
+            <t pos="V">viipyä</t>
+            <xg>
+               <x>Hun dvelte lenge ved utgangen.</x>
+               <xt>Hän viipyi pitkään uloskäynnin luona.</xt>
+            </xg>
+            <xg>
+               <x>Blikket hans dvelte ved fotografiet.</x>
+               <xt>Hänen katseensa viipyi valokuvassa.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>behandle grundig</re>
+            <t pos="V">paneutua</t>
+            <xg>
+               <x>Taleren dvelte ved ett bestemt spørsmål.</x>
+               <xt>Puhuja paneutui yhteen tiettyyn kysymykseen.</xt>
+            </xg>
+            <xg>
+               <x>Rapporten dveler ved årsakene til krisen.</x>
+               <xt>Raportissa paneudutaan kriisin syihin.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">bortføre</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>kidnappe</re>
+            <t pos="V">siepata</t>
+            <xg>
+               <x>Mennene bortførte turisten fra hotellet.</x>
+               <xt>Miehet sieppasivat turistin hotellista.</xt>
+            </xg>
+            <xg>
+               <x>Gruppen planla å bortføre ambassadøren.</x>
+               <xt>Ryhmä suunnitteli sieppaavansa suurlähettilään.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>transportere vekk</re>
+            <t pos="V">kuljettaa pois</t>
+            <xg>
+               <x>Elva bortfører sand fra elvebredden.</x>
+               <xt>Joki kuljettaa hiekkaa pois rannalta.</xt>
+            </xg>
+            <xg>
+               <x>Ventilasjonen bortfører varme fra rommet.</x>
+               <xt>Ilmanvaihto kuljettaa lämpöä pois huoneesta.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">befeste</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>bygge forsvarsverk</re>
+            <t pos="V">linnoittaa</t>
+            <xg>
+               <x>Soldatene befester høyden.</x>
+               <xt>Sotilaat linnoittavat kukkulaa.</xt>
+            </xg>
+            <xg>
+               <x>Hæren befestet byen før angrepet.</x>
+               <xt>Armeija linnoitti kaupungin ennen hyökkäystä.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>gjøre sterkere eller sikrere</re>
+            <t pos="V">vahvistaa</t>
+            <xg>
+               <x>Seieren befester lagets ledelse.</x>
+               <xt>Voitto vahvistaa joukkueen johtoasemaa.</xt>
+            </xg>
+            <xg>
+               <x>Avtalen befestet samarbeidet mellom landene.</x>
+               <xt>Sopimus vahvisti maiden välistä yhteistyötä.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">bane</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>rydde en vei</re>
+            <t pos="V">raivata</t>
+            <xg>
+               <x>Brannfolkene banet seg vei gjennom ruinene.</x>
+               <xt>Palomiehet raivasivat tiensä raunioiden läpi.</xt>
+            </xg>
+            <xg>
+               <x>Hun banet seg vei fram til døren.</x>
+               <xt>Hän raivasi tiensä ovelle.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>legge til rette for</re>
+            <t pos="V">tasoittaa tietä</t>
+            <xg>
+               <x>Oppdagelsen banet vei for en ny behandling.</x>
+               <xt>Löytö tasoitti tietä uudelle hoidolle.</xt>
+            </xg>
+            <xg>
+               <x>Reformen banet vei for senere endringer.</x>
+               <xt>Uudistus tasoitti tietä myöhemmille muutoksille.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">angå</l>
+      </lg>
+      <mg>
+         <tg xml:lang="fin">
+            <re>vedkomme</re>
+            <t pos="V">koskea</t>
+            <xg>
+               <x>Dette angår oss alle.</x>
+               <xt>Tämä koskee meitä kaikkia.</xt>
+            </xg>
+            <xg>
+               <x>Reglene angår bare nye søkere.</x>
+               <xt>Säännöt koskevat vain uusia hakijoita.</xt>
+            </xg>
+            <xg>
+               <x>Saken angår ikke meg.</x>
+               <xt>Asia ei koske minua.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
 </r>
-
-
- 
